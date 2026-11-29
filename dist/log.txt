@@ -3,7 +3,7 @@
 🚫 去掉注释行: ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 🚫 去掉注释行: ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 🚫 去掉注释行: ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-🚫 去掉注释行: ! Last modified: 2026-11-28T22:08:18.344Z
+🚫 去掉注释行: ! Last modified: 2026-11-29T06:16:01.025Z
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Compiled by @adguard/hostlist-compiler v2.1.0
 🚫 去掉注释行: !
@@ -1677,10 +1677,10 @@
 🚫 去掉注释行: !!!note! If you are using "AdGuard", please load https://anti-ad.net/adguard.txt
 🚫 去掉注释行: !!!This list only applies to "AdGuard Home".
 🚫 去掉注释行: !Total lines: 94427
-🚫 去掉注释行: ! Checksum: LcuoydnHyMujDmqBLzhTtQ
-🚫 去掉注释行: ! Version: 202611290012
+🚫 去掉注释行: ! Checksum: qgKw23kUoQXxkUuPxKCjFg
+🚫 去掉注释行: ! Version: 202611290732
 🚫 去掉注释行: ! Title: EasyList
-🚫 去掉注释行: ! Last modified: 29 Nov 2026 00:12 UTC
+🚫 去掉注释行: ! Last modified: 29 Nov 2026 07:32 UTC
 🚫 去掉注释行: ! Expires: 12 hours (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! Licence: https://easylist.to/pages/licence.html
@@ -20654,10 +20654,11 @@
     → |radiotunes.com##.sidewall-ad-component
     → |rockradio.com##.sidewall-ad-component
     → |zenradio.com##.sidewall-ad-component
-✅ 多域名拆分: gizza.ai,mixonline.com,radioworld.com##.site-ad
+✅ 多域名拆分: gizza.ai,mixonline.com,radioworld.com,thedaddy.li##.site-ad
     → |gizza.ai##.site-ad
     → |mixonline.com##.site-ad
     → |radioworld.com##.site-ad
+    → |thedaddy.li##.site-ad
 ✅ 多域名拆分: canadianbusiness.com,torontolife.com##.sjm-dfp-wrapper
     → |canadianbusiness.com##.sjm-dfp-wrapper
     → |torontolife.com##.sjm-dfp-wrapper
@@ -25415,10 +25416,10 @@
 🚫 去掉注释行: ! xhamster
 🚫 去掉注释行: ! Anti-Adblock
 🚫 去掉注释行: ! *** easylist:easylist_adult/adult_allowlist_popup.txt ***
-🚫 去掉注释行: ! Checksum: 8SgN6hZdI7rhHLa0oAL5Wg
-🚫 去掉注释行: ! Version: 202611290012
+🚫 去掉注释行: ! Checksum: r/ONl92G+TTNafE8mACYFg
+🚫 去掉注释行: ! Version: 202611290732
 🚫 去掉注释行: ! Title: EasyList China
-🚫 去掉注释行: ! Last modified: 29 Nov 2026 00:12 UTC
+🚫 去掉注释行: ! Last modified: 29 Nov 2026 07:32 UTC
 🚫 去掉注释行: ! Expires: 1 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://github.com/easylist/easylistchina/
 🚫 去掉注释行: !
@@ -28766,10 +28767,10 @@
 🚫 去掉注释行: !-------------------------------Fixed EasyPrivacy-----------------------------!
 🚫 去掉注释行: !---------------------------------Temporary-----------------------------------!
 🚫 去掉注释行: !----------------------------------The End------------------------------------!
-🚫 去掉注释行: ! Checksum: U3FEqxERbULvlfYAP5jB5Q
-🚫 去掉注释行: ! Version: 202611290012
+🚫 去掉注释行: ! Checksum: yIv+TjOOEKx7ZsrS5iXzcQ
+🚫 去掉注释行: ! Version: 202611290732
 🚫 去掉注释行: ! Title: EasyPrivacy
-🚫 去掉注释行: ! Last modified: 29 Nov 2026 00:12 UTC
+🚫 去掉注释行: ! Last modified: 29 Nov 2026 07:32 UTC
 🚫 去掉注释行: ! Expires: 1 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! Licence: https://easylist.to/pages/licence.html
@@ -29450,11 +29451,11 @@
 🚫 去掉注释行: !
 🚫 去掉注释行: !---------- Anti-Adblock ----------
 🚫 去掉注释行: !
-🚫 去掉注释行: ! Version: 202611290009
+🚫 去掉注释行: ! Version: 202611290730
 🚫 去掉注释行: ! Title: EasyList
-🚫 去掉注释行: ! Last modified: 29 Nov 2026 00:09 UTC
+🚫 去掉注释行: ! Last modified: 29 Nov 2026 07:30 UTC
 🚫 去掉注释行: ! Expires: 4 days (update frequency)
-🚫 去掉注释行: ! Commit: 280a013d1c183fcd3e944daff4306780d45c0de2
+🚫 去掉注释行: ! Commit: d045edd0e7993d5cb10cb2c661435f393939c370
 🚫 去掉注释行: ! *** easylist:template_header.txt ***
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Please report any unblocked adverts or problems
@@ -48437,10 +48438,11 @@
     → |radiotunes.com##.sidewall-ad-component
     → |rockradio.com##.sidewall-ad-component
     → |zenradio.com##.sidewall-ad-component
-✅ 多域名拆分: gizza.ai,mixonline.com,radioworld.com##.site-ad
+✅ 多域名拆分: gizza.ai,mixonline.com,radioworld.com,thedaddy.li##.site-ad
     → |gizza.ai##.site-ad
     → |mixonline.com##.site-ad
     → |radioworld.com##.site-ad
+    → |thedaddy.li##.site-ad
 ✅ 多域名拆分: canadianbusiness.com,torontolife.com##.sjm-dfp-wrapper
     → |canadianbusiness.com##.sjm-dfp-wrapper
     → |torontolife.com##.sjm-dfp-wrapper
@@ -53224,11 +53226,11 @@
 🚫 去掉注释行: ! xhamster
 🚫 去掉注释行: ! Anti-Adblock
 🚫 去掉注释行: ! *** easylist:easylist_adult/adult_allowlist_popup.txt ***
-🚫 去掉注释行: ! Version: 202611290009
+🚫 去掉注释行: ! Version: 202611290732
 🚫 去掉注释行: ! Title: Fanboy's Social Blocking List
-🚫 去掉注释行: ! Last modified: 29 Nov 2026 00:09 UTC
+🚫 去掉注释行: ! Last modified: 29 Nov 2026 07:32 UTC
 🚫 去掉注释行: ! Expires: 4 days (update frequency)
-🚫 去掉注释行: ! Commit: 280a013d1c183fcd3e944daff4306780d45c0de2
+🚫 去掉注释行: ! Commit: 1391b14ece84b3cac0fbed7804ba4f7af6909943
 🚫 去掉注释行: ! *** easylist:template_header.txt ***
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Please report any unblocked adverts or problems
@@ -69735,8 +69737,8 @@
 🚫 去掉注释行: !Homepage: https://github.com/REIJI007/Adblock-Rule-Collection
 🚫 去掉注释行: !LICENSE1: https://github.com/REIJI007/Adblock-Rule-Collection/blob/main/LICENSE-GPL%203.0
 🚫 去掉注释行: !LICENSE2: https://github.com/REIJI007/Adblock-Rule-Collection/blob/main/LICENSE-CC-BY-NC-SA%204.0
-🚫 去掉注释行: !Generated: 2026-11-29 06:15:15 +08
-🚫 去掉注释行: !RuleCount: 884033
+🚫 去掉注释行: !Generated: 2026-11-29 11:06:26 +08
+🚫 去掉注释行: !RuleCount: 884125
 🚫 去掉注释行: # Title: StevenBlack/hosts
 🚫 去掉注释行: #
 🚫 去掉注释行: # This hosts file is a merged collection of hosts from reputable sources,
@@ -155709,10 +155711,10 @@
 🚫 去掉注释行: ! Blocked domains: 8480
 🚫 去掉注释行: ! unBlocked domains: 16
 🚫 去掉注释行: !
-🚫 去掉注释行: ! Checksum: myoEnPs+osSepeju44G83w
-🚫 去掉注释行: ! Version: 202611282135
+🚫 去掉注释行: ! Checksum: mDLSeuyb6U/2llE/HXTm4Q
+🚫 去掉注释行: ! Version: 202611290700
 🚫 去掉注释行: ! Title: Fanboy's Annoyance List
-🚫 去掉注释行: ! Last modified: 2026-11-28 21:35 UTC
+🚫 去掉注释行: ! Last modified: 2026-11-29 07:00 UTC
 🚫 去掉注释行: ! Expires: 9 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! License: http://creativecommons.org/licenses/by/3.0/
@@ -199086,13 +199088,14 @@
     → |zerofox.com##.bottom-4
 🚫 去掉注释行: !! .bottom-40
 🚫 去掉注释行: !! .bottom-3
-✅ 多域名拆分: accu-components.com,accu.co.uk,clashreport.com,faivelo.com,knock.app,smartreplypro.ai##.bottom-3
+✅ 多域名拆分: accu-components.com,accu.co.uk,clashreport.com,faivelo.com,knock.app,smartreplypro.ai,zonatmo.net##.bottom-3
     → |accu-components.com##.bottom-3
     → |accu.co.uk##.bottom-3
     → |clashreport.com##.bottom-3
     → |faivelo.com##.bottom-3
     → |knock.app##.bottom-3
     → |smartreplypro.ai##.bottom-3
+    → |zonatmo.net##.bottom-3
 🚫 去掉注释行: !! .bottom-12
 ✅ 多域名拆分: fotoregistro.com.br,timnews.com.br##.bottom-12
     → |fotoregistro.com.br##.bottom-12
@@ -223192,9 +223195,9 @@
 🚫 去掉注释行: ! 5kporn.com
 🚫 去掉注释行: ! royalunibrew.dk
 🚫 去掉注释行: ! fanboy_agegate_allowlist.txt
-🚫 去掉注释行: ! Checksum: 42uFBU8NoStbssfPUc8Lyg
+🚫 去掉注释行: ! Checksum: jGQucCZmZg2Rwy+TICmt/w
 🚫 去掉注释行: ! Title: Easylist Cookie List
-🚫 去掉注释行: ! Last modified: 2026-11-28 21:35 UTC
+🚫 去掉注释行: ! Last modified: 2026-11-29 07:00 UTC
 🚫 去掉注释行: ! Expires: 9 days (update frequency)
 🚫 去掉注释行: ! License: http://creativecommons.org/licenses/by/3.0/
 🚫 去掉注释行: ! Please report any unblocked content or problems by email or in our forums
@@ -248484,13 +248487,14 @@
     → |zerofox.com##.bottom-4
 🚫 去掉注释行: !! .bottom-40
 🚫 去掉注释行: !! .bottom-3
-✅ 多域名拆分: accu-components.com,accu.co.uk,clashreport.com,faivelo.com,knock.app,smartreplypro.ai##.bottom-3
+✅ 多域名拆分: accu-components.com,accu.co.uk,clashreport.com,faivelo.com,knock.app,smartreplypro.ai,zonatmo.net##.bottom-3
     → |accu-components.com##.bottom-3
     → |accu.co.uk##.bottom-3
     → |clashreport.com##.bottom-3
     → |faivelo.com##.bottom-3
     → |knock.app##.bottom-3
     → |smartreplypro.ai##.bottom-3
+    → |zonatmo.net##.bottom-3
 🚫 去掉注释行: !! .bottom-12
 ✅ 多域名拆分: fotoregistro.com.br,timnews.com.br##.bottom-12
     → |fotoregistro.com.br##.bottom-12
@@ -257849,5 +257853,5 @@
 ✅ HOSTS 转换: 127.0.0.1 zqtk.net → |zqtk.net^
 ✅ HOSTS 转换: 127.0.0.1 zzhc.vnet.cn → |zzhc.vnet.cn^
 🚫 去掉注释行: ! 生成时间: 自动构建
-🚫 去掉注释行: ! 原始规则数: 102599
-🚫 去掉注释行: ! 压缩后规则数: 102599
+🚫 去掉注释行: ! 原始规则数: 100540
+🚫 去掉注释行: ! 压缩后规则数: 100540
