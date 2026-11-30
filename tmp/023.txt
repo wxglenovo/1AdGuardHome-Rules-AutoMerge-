@@ -5971,6 +5971,7 @@ mustsharenews.com##.code-block-18
 thenationalpulse.com##.code-block-3
 thenationalpulse.com##.code-block-8
 neatorama.com##.col-4
+theretailbulletin.com##.col2socials
 sciencenorway.no##.color_mobile_bg-forskersonen-primary
 stuff.co.nz##.comment-and-share
 citybeat.com##.comp-content-sharetools
@@ -7544,6 +7545,7 @@ thehealthsite.com##.socialsIconBlackWhite
 ntvkenya.co.ke##.socials_bar
 thepopverse.com##.socials_promo
 eatwell101.com##.socialsaveur
+theretailbulletin.com##.socialsfooter
 traveltriangle.com##.socialshare_box
 labrujulaverde.com##.socialsvgul
 citizen.digital##.socilamedia-share-btns
@@ -8354,6 +8356,7 @@ miruro.*##section[class^="_noticeSection_"]
 |tenor.com##.share-buttons
 |the-scientist.com##.share-buttons
 |thecradle.co##.share-buttons
+|theretailbulletin.com##.share-buttons
 |tiempodesanjuan.com##.share-buttons
 |torquenews.com##.share-buttons
 |vlaamskijken.nl##.share-buttons
@@ -9012,6 +9015,7 @@ miruro.*##section[class^="_noticeSection_"]
 |411mania.com##.share
 |9gag.com##.share
 |about.gitlab.com##.share
+|aboutamazon.com##.share
 |abril.com.br##.share
 |actiefwonen.be##.share
 |administradores.com.br##.share
@@ -18016,6 +18020,7 @@ simpleswap.io##.styles_card__6n7j6
 filmelier.com##.styles_container-lgpd__EXxgA
 aave.com##.styles_container__Ed7_3
 hyperact.co.uk##.styles_cookie-banner__EOJhb
+manilatimes.net##.styles_cookieBar__TqiiA
 chumbacasino.com##.styles_cookieContainer__jdEqr
 cornucopias.io##.styles_cookie_consent__vjoiX
 cifraclub.com##.styles_snackbar__EwSJ_
@@ -24095,6 +24100,7 @@ cancerfonden.se##div[class^="CookieDisclaimer"]
 |opyn.co##.CookieConsent
 |pango.education##.CookieConsent
 |pcsx2.net##.CookieConsent
+|periodic-table.app##.CookieConsent
 |pichau.com.br##.CookieConsent
 |pixme.co.uk##.CookieConsent
 |pod.space##.CookieConsent
@@ -25253,6 +25259,7 @@ naylorsfinance.com###gdproverlay
 |hotelaster.com###klaro
 |htgf.de###klaro
 |husqvarna-events.com###klaro
+|idw-online.de###klaro
 |iucn.org###klaro
 |kathpress.at###klaro
 |kaufbei.de###klaro
@@ -46170,6 +46177,7 @@ yoigo.com#@#thor-cookies
 @@||kalaydo.de^*/cookie-consent.jsc.js$domain=kalaydo.de
 @@||kallidus.com/wp-content/plugins/webtoffee-gdpr-cookie-consent/$stylesheet,~third-party
 @@||kjellmann.no^*/cookielaw/css/cookielaw.css$stylesheet
+@@||kokuyo.com/themes/custom/kokuyo_theme/assets/js/assets/CookieConsent.js$~third-party
 @@||learner.mycreds.ca/assets/js/services/cookiesConsent.min.js$~third-party
 @@||learner.mycreds.ca/r/assets/*/cookiesConsent.json$~third-party
 @@||maloja.de/collection/js/bootstrap-cookie-consent-settings.js$~third-party
@@ -46695,6 +46703,7 @@ hevodata.com###multi-type-downloadable-resource-exit-intent-backdrop
 |upolitics.com###myNewsModal
 |usports.org###myNewsModal
 |utrips.com###myNewsModal
+aboutamazon.com###myNewsletterContainer
 visualistan.com###na-wrapper
 nationalgeographic.com###natgeo-marketing-inline-email-footer-frame1-module2
 nascar.ca###ndms-newsletter_widget
@@ -46850,6 +46859,7 @@ kyivindependent.com###popup-banner-subscription-store
 inhope.org###popup-home
 getvitaminlab.com###popup-mask
 timeout.com###popup-newsletter
+emarketer.com###popup-with-sfdc-iframe-wrapper
 peoplesworld.org###popupModal
 vax-before-travel.com###popupSurvey_background
 vax-before-travel.com###popupSurvey_wrapper
@@ -46969,6 +46979,7 @@ not-ship.com###sub-box
 |theroar.com.au###subForm
 soundandvision.com###sub_pop
 dynomight.net###submitForm
+theretailbulletin.com###subs-banner-wrap
 screendaily.com###subs-ribbon
 |beforeitsnews.com###subscribe
 |celebrity.red###subscribe
@@ -46995,6 +47006,7 @@ thefabricator.com###subscribe-pop-wrapper
 |crisisgroup.org###subscribe-popup
 |every.to###subscribe-popup
 californiawaterblog.com###subscribe-submit
+theretailbulletin.com###subscribe-teaser
 githubstatus.com###subscribe-to-newsletter
 intomore.com###subscribe-wide-side
 fivebooks.com###subscribeButton
@@ -50267,6 +50279,7 @@ digg.com##[data-cy="namespace-home-newsletter"]
 nationalpost.com##[data-evt-val*="author_newsletter"]
 psyche.co##[data-ga-view-prompt="psyche_cta_pop_up_subscribe"]
 nytimes.com##[data-gtm-element="newsletter_loaf_form"]
+health.clevelandclinic.org##[data-identity="subscription-card"]
 wsj.com##[data-inset_type="newsletterinset"]
 insideottawavalley.com##[data-lpos="headlines-newsletter"]
 theringer.com##[data-module="newsletter"]
@@ -52688,6 +52701,8 @@ foreignaffairs.com##.newsletter-backdrop
 foreignaffairs.com##body,html:style(overflow: auto !important; position: initial !important;)
 newrepublic.com##.blink-sdk-widget-container
 newrepublic.com##html:style(overflow: auto !important)
+aboutamazon.com###notifications-banner
+aboutamazon.com###notifications-banner-wrapper:style(height:0 !important)
 publish0x.com###registerPopup
 publish0x.com##body:style(position: static !important; overflow: auto !important; width: auto !important;)
 brighteon.com##.overlay
@@ -55790,6 +55805,7 @@ motitown.com##.mt-sticky
 google.*##.nWi0wf.kDTz5c
 audacy.com##.national-footer__app-stores
 skynews.com.au##.nca-et-rendered
+app.dealroom.co##.new-app-banner
 mobile.here.com##.newbanner
 myvi.in##.newgetAppsec
 geekdashboard.com##.not-gd-typography.gap-3
