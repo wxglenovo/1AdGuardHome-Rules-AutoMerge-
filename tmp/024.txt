@@ -2635,6 +2635,7 @@ wpbakery.com###vcv-top-banner
 amazon.jobs###versionized-cookie-banner
 factmag.com###vf-pop
 vive.com###vive-cookie-notice
+vpnjantit.com###vj-consent
 aliexpress.com###voyager-gdpr-2025
 naturalpractitionermag.com###vrm-cookie-consent
 ritdye.com###vue-app > .v_bg\:peach-300
@@ -2739,7 +2740,6 @@ christianbook.com##.CCPA-Drawer
 classicalarchives.com##.Cdiv
 |2nt.com##.CoZ9Nu8Z
 |say-move.org##.CoZ9Nu8Z
-anthropic.com##.ConsentBanner-module-scss-module__0uauWW__container
 sportsnet.ca##.ConsentModal-module_consent-modal-container__nDtVX
 |nordpass.com##.ConsentWidget__container
 |support.nordvpn.com##.ConsentWidget__container
@@ -5447,8 +5447,9 @@ reelshort.com##[class*="CookiesModal_container"]
 plente.com##[class*="SnackbarMessages__snackbar_"]
 noovo.ca##[class*="modalstyles__StyledModalContainer-"]
 weedmaps.com##[class*="styles__BannerContainer-"]
+|anthropic.com##[class^="ConsentBanner"]
+|olympusheroes.com##[class^="ConsentBanner"]
 point.md##[class^="ConsentBanner-module__"]
-anthropic.com##[class^="ConsentBanner_"]
 donnabskitchen.com##[class^="CookieBanner_positionContainer"]
 sunmi.com##[class^="CookieCard_cookie-card"]
 kupujemprodajem.com##[class^="CookieConsent-module"]
@@ -7640,6 +7641,7 @@ nawozy.eu##[class^="CookieBox"]
 |speicherguide.de##.consent
 |therisecalifornia.com##.consent
 |uio.no##.consent
+|vpnjantit.com##.consent
 |2pdfconverter.com##.consent-overlay
 |allradio.nl##.consent-overlay
 |changefaces.com##.consent-overlay
@@ -12953,6 +12955,7 @@ onassis.org##.bottom-0.relative
 |spotlighttheatres.com##.bottom-0.fixed
 |ssrchat.com##.bottom-0.fixed
 |standwithcrypto.org##.bottom-0.fixed
+|startuphub.ai##.bottom-0.fixed
 |stopkillingtheinternet.com##.bottom-0.fixed
 |store.ligonier.org##.bottom-0.fixed
 |store.playsum.live##.bottom-0.fixed
