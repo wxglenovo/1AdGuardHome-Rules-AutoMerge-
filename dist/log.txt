@@ -3,7 +3,7 @@
 🚫 去掉注释行: ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 🚫 去掉注释行: ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 🚫 去掉注释行: ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-🚫 去掉注释行: ! Last modified: 2026-12-04T18:12:10.754Z
+🚫 去掉注释行: ! Last modified: 2026-12-05T00:23:55.595Z
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Compiled by @adguard/hostlist-compiler v2.1.0
 🚫 去掉注释行: !
@@ -1671,15 +1671,15 @@
 🚫 去掉注释行: ! Watson News App for iOS https://github.com/AdguardTeam/AdguardFilters/issues/4524
 🚫 去掉注释行: ! Fixing Walmart
 🚫 去掉注释行: !Title: anti-AD
-🚫 去掉注释行: !Version: 20261202231204
+🚫 去掉注释行: !Version: 20261205090820
 🚫 去掉注释行: !Homepage: https://github.com/privacy-protection-tools/anti-AD
 🚫 去掉注释行: !!!note! If you are using "AdGuard", please load https://anti-ad.net/adguard.txt
 🚫 去掉注释行: !!!This list only applies to "AdGuard Home".
-🚫 去掉注释行: !Total lines: 94449
-🚫 去掉注释行: ! Checksum: 7Xq42ZVWLe2pM2qzYwDA6g
-🚫 去掉注释行: ! Version: 202612041922
+🚫 去掉注释行: !Total lines: 95088
+🚫 去掉注释行: ! Checksum: FTYSuuSM+68YGLBz9iwGCA
+🚫 去掉注释行: ! Version: 202612050151
 🚫 去掉注释行: ! Title: EasyList
-🚫 去掉注释行: ! Last modified: 04 Dec 2026 19:22 UTC
+🚫 去掉注释行: ! Last modified: 05 Dec 2026 01:51 UTC
 🚫 去掉注释行: ! Expires: 1 hours (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! Licence: https://easylist.to/pages/licence.html
@@ -22323,9 +22323,6 @@
 ✅ 多域名拆分: askdifference.com,online-calculator.org##div[style="min-height:280px;"]
     → |askdifference.com##div[style="min-height:280px;"]
     → |online-calculator.org##div[style="min-height:280px;"]
-✅ 多域名拆分: etvbharat.com,flotrack.org##div[style="min-width: 300px; min-height: 250px;"]
-    → |etvbharat.com##div[style="min-width: 300px; min-height: 250px;"]
-    → |flotrack.org##div[style="min-width: 300px; min-height: 250px;"]
 ✅ 多域名拆分: apkdone.com,crazygames.com,english-hindi.net,livesoccertv.com,malaysiakini.com,sporticos.com##div[style^="height:250px"]
     → |apkdone.com##div[style^="height:250px"]
     → |crazygames.com##div[style^="height:250px"]
@@ -25423,10 +25420,10 @@
 🚫 去掉注释行: ! xhamster
 🚫 去掉注释行: ! Anti-Adblock
 🚫 去掉注释行: ! *** easylist:easylist_adult/adult_allowlist_popup.txt ***
-🚫 去掉注释行: ! Checksum: 2zCeBCG5NTYDjJGUcnmCjA
-🚫 去掉注释行: ! Version: 202612041922
+🚫 去掉注释行: ! Checksum: wO2APbbGTMliH9Sw711j4A
+🚫 去掉注释行: ! Version: 202612050151
 🚫 去掉注释行: ! Title: EasyList China
-🚫 去掉注释行: ! Last modified: 04 Dec 2026 19:22 UTC
+🚫 去掉注释行: ! Last modified: 05 Dec 2026 01:51 UTC
 🚫 去掉注释行: ! Expires: 1 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://github.com/easylist/easylistchina/
 🚫 去掉注释行: !
@@ -28774,10 +28771,10 @@
 🚫 去掉注释行: !-------------------------------Fixed EasyPrivacy-----------------------------!
 🚫 去掉注释行: !---------------------------------Temporary-----------------------------------!
 🚫 去掉注释行: !----------------------------------The End------------------------------------!
-🚫 去掉注释行: ! Checksum: /jD+Hm/CC4aBhFxBPHBx1w
-🚫 去掉注释行: ! Version: 202612041922
+🚫 去掉注释行: ! Checksum: hOJobFZS2yA4oxCQ4GJU/Q
+🚫 去掉注释行: ! Version: 202612050151
 🚫 去掉注释行: ! Title: EasyPrivacy
-🚫 去掉注释行: ! Last modified: 04 Dec 2026 19:22 UTC
+🚫 去掉注释行: ! Last modified: 05 Dec 2026 01:51 UTC
 🚫 去掉注释行: ! Expires: 1 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! Licence: https://easylist.to/pages/licence.html
@@ -29458,11 +29455,11 @@
 🚫 去掉注释行: !
 🚫 去掉注释行: !---------- Anti-Adblock ----------
 🚫 去掉注释行: !
-🚫 去掉注释行: ! Version: 202612041916
+🚫 去掉注释行: ! Version: 202612050156
 🚫 去掉注释行: ! Title: EasyList
-🚫 去掉注释行: ! Last modified: 04 Dec 2026 19:16 UTC
+🚫 去掉注释行: ! Last modified: 05 Dec 2026 01:56 UTC
 🚫 去掉注释行: ! Expires: 4 days (update frequency)
-🚫 去掉注释行: ! Commit: eb37bd373d126b1908f0783b640fcbc8321856c6
+🚫 去掉注释行: ! Commit: 35adf3ab098fec96984ec9d75cb35004911fc0b5
 🚫 去掉注释行: ! *** easylist:template_header.txt ***
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Please report any unblocked adverts or problems
@@ -50115,9 +50112,6 @@
 ✅ 多域名拆分: askdifference.com,online-calculator.org##div[style="min-height:280px;"]
     → |askdifference.com##div[style="min-height:280px;"]
     → |online-calculator.org##div[style="min-height:280px;"]
-✅ 多域名拆分: etvbharat.com,flotrack.org##div[style="min-width: 300px; min-height: 250px;"]
-    → |etvbharat.com##div[style="min-width: 300px; min-height: 250px;"]
-    → |flotrack.org##div[style="min-width: 300px; min-height: 250px;"]
 ✅ 多域名拆分: apkdone.com,crazygames.com,english-hindi.net,livesoccertv.com,malaysiakini.com,sporticos.com##div[style^="height:250px"]
     → |apkdone.com##div[style^="height:250px"]
     → |crazygames.com##div[style^="height:250px"]
@@ -53241,11 +53235,11 @@
 🚫 去掉注释行: ! xhamster
 🚫 去掉注释行: ! Anti-Adblock
 🚫 去掉注释行: ! *** easylist:easylist_adult/adult_allowlist_popup.txt ***
-🚫 去掉注释行: ! Version: 202612041916
+🚫 去掉注释行: ! Version: 202612050156
 🚫 去掉注释行: ! Title: Fanboy's Social Blocking List
-🚫 去掉注释行: ! Last modified: 04 Dec 2026 19:16 UTC
+🚫 去掉注释行: ! Last modified: 05 Dec 2026 01:56 UTC
 🚫 去掉注释行: ! Expires: 4 days (update frequency)
-🚫 去掉注释行: ! Commit: eb37bd373d126b1908f0783b640fcbc8321856c6
+🚫 去掉注释行: ! Commit: 35adf3ab098fec96984ec9d75cb35004911fc0b5
 🚫 去掉注释行: ! *** easylist:template_header.txt ***
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Please report any unblocked adverts or problems
@@ -69522,9 +69516,9 @@
 ✅ 多域名拆分: baidu.com,youdao.com#@#.share-content
     → |baidu.com#@#.share-content
     → |youdao.com#@#.share-content
-🚫 去掉注释行: ! Version: 202610011010
+🚫 去掉注释行: ! Version: 202612050824
 🚫 去掉注释行: ! Title: CJX's Annoyance List
-🚫 去掉注释行: ! Last modified: 2026/10/01 10:10 +0800
+🚫 去掉注释行: ! Last modified: 2026/12/05 08:24 +0800
 🚫 去掉注释行: ! Expires: 4 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://github.com/cjx82630/cjxlist
 🚫 去掉注释行: !
@@ -69604,39 +69598,9 @@
 ✅ 多域名拆分: haosou.com,so.com###bottom_ask
     → |haosou.com###bottom_ask
     → |so.com###bottom_ask
-✅ 多域名拆分: 1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###forum_recommend
-    → |1111.baidu.com###forum_recommend
-    → |jump.bdimg.com###forum_recommend
-    → |tieba.baidu.com###forum_recommend
-    → |tieba.com###forum_recommend
-    → |xingqu.baidu.com###forum_recommend
 ✅ 多域名拆分: goodcome.com.tw,sporttery.cn###mask
     → |goodcome.com.tw###mask
     → |sporttery.cn###mask
-✅ 多域名拆分: 1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###pagelet_frs-aside\/pagelet\/hottopic
-    → |1111.baidu.com###pagelet_frs-aside\/pagelet\/hottopic
-    → |jump.bdimg.com###pagelet_frs-aside\/pagelet\/hottopic
-    → |tieba.baidu.com###pagelet_frs-aside\/pagelet\/hottopic
-    → |tieba.com###pagelet_frs-aside\/pagelet\/hottopic
-    → |xingqu.baidu.com###pagelet_frs-aside\/pagelet\/hottopic
-✅ 多域名拆分: 1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###questionnaire_bg
-    → |1111.baidu.com###questionnaire_bg
-    → |jump.bdimg.com###questionnaire_bg
-    → |tieba.baidu.com###questionnaire_bg
-    → |tieba.com###questionnaire_bg
-    → |xingqu.baidu.com###questionnaire_bg
-✅ 多域名拆分: 1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###questionnaire_contianer
-    → |1111.baidu.com###questionnaire_contianer
-    → |jump.bdimg.com###questionnaire_contianer
-    → |tieba.baidu.com###questionnaire_contianer
-    → |tieba.com###questionnaire_contianer
-    → |xingqu.baidu.com###questionnaire_contianer
-✅ 多域名拆分: 1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com###video_aside
-    → |1111.baidu.com###video_aside
-    → |jump.bdimg.com###video_aside
-    → |tieba.baidu.com###video_aside
-    → |tieba.com###video_aside
-    → |xingqu.baidu.com###video_aside
 ✅ 多域名拆分: ithome.com,zhihu.com##.AdblockBanner
     → |ithome.com##.AdblockBanner
     → |zhihu.com##.AdblockBanner
@@ -69647,24 +69611,6 @@
     → |51cto.com##.banner
     → |chinaacc.com##.banner
     → |yidianzixun.com##.banner
-✅ 多域名拆分: 1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.bonus_forum_aside
-    → |1111.baidu.com##.bonus_forum_aside
-    → |jump.bdimg.com##.bonus_forum_aside
-    → |tieba.baidu.com##.bonus_forum_aside
-    → |tieba.com##.bonus_forum_aside
-    → |xingqu.baidu.com##.bonus_forum_aside
-✅ 多域名拆分: 1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.dialogJ.umoney-promotion-dialog
-    → |1111.baidu.com##.dialogJ.umoney-promotion-dialog
-    → |jump.bdimg.com##.dialogJ.umoney-promotion-dialog
-    → |tieba.baidu.com##.dialogJ.umoney-promotion-dialog
-    → |tieba.com##.dialogJ.umoney-promotion-dialog
-    → |xingqu.baidu.com##.dialogJ.umoney-promotion-dialog
-✅ 多域名拆分: 1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.dialogJmodal
-    → |1111.baidu.com##.dialogJmodal
-    → |jump.bdimg.com##.dialogJmodal
-    → |tieba.baidu.com##.dialogJmodal
-    → |tieba.com##.dialogJmodal
-    → |xingqu.baidu.com##.dialogJmodal
 ✅ 多域名拆分: 1kkk.com,dm5.com##.guide
     → |1kkk.com##.guide
     → |dm5.com##.guide
@@ -69683,21 +69629,9 @@
 ✅ 多域名拆分: miaopai.com,renren.com##.swiper-container
     → |miaopai.com##.swiper-container
     → |renren.com##.swiper-container
-✅ 多域名拆分: 1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.thread_recommend
-    → |1111.baidu.com##.thread_recommend
-    → |jump.bdimg.com##.thread_recommend
-    → |tieba.baidu.com##.thread_recommend
-    → |tieba.com##.thread_recommend
-    → |xingqu.baidu.com##.thread_recommend
 ✅ 多域名拆分: 163.com,zybang.com##.top-banner
     → |163.com##.top-banner
     → |zybang.com##.top-banner
-✅ 多域名拆分: 1111.baidu.com,jump.bdimg.com,tieba.baidu.com,tieba.com,xingqu.baidu.com##.topic_list_box
-    → |1111.baidu.com##.topic_list_box
-    → |jump.bdimg.com##.topic_list_box
-    → |tieba.baidu.com##.topic_list_box
-    → |tieba.com##.topic_list_box
-    → |xingqu.baidu.com##.topic_list_box
 ✅ 多域名拆分: kdslife.com,pchome.net##.weixin
     → |kdslife.com##.weixin
     → |pchome.net##.weixin
@@ -69732,32 +69666,32 @@
 🚫 去掉注释行: ! Issues: https://github.com/hagezi/dns-blocklists/issues
 🚫 去掉注释行: ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 🚫 去掉注释行: ! Expires: 8 hours
-🚫 去掉注释行: ! Last modified: 04 Dec 2026 15:01 UTC
-🚫 去掉注释行: ! Version: 2026.1204.1501.57
+🚫 去掉注释行: ! Last modified: 04 Dec 2026 22:40 UTC
+🚫 去掉注释行: ! Version: 2026.1204.2240.59
 🚫 去掉注释行: ! Syntax: AdBlock
-🚫 去掉注释行: ! Number of entries: 87882
+🚫 去掉注释行: ! Number of entries: 87888
 🚫 去掉注释行: !
 🚫 去掉注释行: !Title: anti-AD for AdGuard
-🚫 去掉注释行: !Version: 20261202151205134507740
-🚫 去掉注释行: !Last modified: Wed Dec  2 15:12:05 UTC 2026
-🚫 去掉注释行: !Updated: 2026-12-02T15:12:05+00:00
+🚫 去掉注释行: !Version: 20261205010822248241883
+🚫 去掉注释行: !Last modified: Sat Dec  5 01:08:22 UTC 2026
+🚫 去掉注释行: !Updated: 2026-12-05T01:08:22+00:00
 🚫 去掉注释行: !Expires: 4 days
 🚫 去掉注释行: !Homepage: https://anti-ad.net/
 🚫 去掉注释行: !!!note! If you are using "AdGuard Home", please load https://anti-ad.net/easylist.txt
-🚫 去掉注释行: !Total lines: 100032
+🚫 去掉注释行: !Total lines: 100670
 🚫 去掉注释行: !Title: anti-AD
-🚫 去掉注释行: !Version: 20261202231204
+🚫 去掉注释行: !Version: 20261205090820
 🚫 去掉注释行: !Homepage: https://github.com/privacy-protection-tools/anti-AD
 🚫 去掉注释行: !!!note! If you are using "AdGuard", please load https://anti-ad.net/adguard.txt
 🚫 去掉注释行: !!!This list only applies to "AdGuard Home".
-🚫 去掉注释行: !Total lines: 94449
+🚫 去掉注释行: !Total lines: 95088
 🚫 去掉注释行: !Title: Adblock-Rule-Collection-DNS
 🚫 去掉注释行: !Description: 一个汇总了多个DNS过滤器规则的DNS过滤器，每20分钟更新一次，确保即时同步上游减少误杀
 🚫 去掉注释行: !Homepage: https://github.com/REIJI007/Adblock-Rule-Collection
 🚫 去掉注释行: !LICENSE1: https://github.com/REIJI007/Adblock-Rule-Collection/blob/main/LICENSE-GPL%203.0
 🚫 去掉注释行: !LICENSE2: https://github.com/REIJI007/Adblock-Rule-Collection/blob/main/LICENSE-CC-BY-NC-SA%204.0
-🚫 去掉注释行: !Generated: 2026-12-05 02:09:40 +08
-🚫 去掉注释行: !RuleCount: 907725
+🚫 去掉注释行: !Generated: 2026-12-05 09:06:24 +08
+🚫 去掉注释行: !RuleCount: 907834
 🚫 去掉注释行: # Title: StevenBlack/hosts
 🚫 去掉注释行: #
 🚫 去掉注释行: # This hosts file is a merged collection of hosts from reputable sources,
@@ -154657,10 +154591,10 @@
 🚫 去掉注释行: ! Blocked domains: 8480
 🚫 去掉注释行: ! unBlocked domains: 16
 🚫 去掉注释行: !
-🚫 去掉注释行: ! Checksum: ZJjwVzorHZM9Eo/FYv/FPQ
-🚫 去掉注释行: ! Version: 202612041100
+🚫 去掉注释行: ! Checksum: gpx43+sU6P9r02QEavcjhQ
+🚫 去掉注释行: ! Version: 202612050135
 🚫 去掉注释行: ! Title: Fanboy's Annoyance List
-🚫 去掉注释行: ! Last modified: 2026-12-04 11:00 UTC
+🚫 去掉注释行: ! Last modified: 2026-12-05 01:35 UTC
 🚫 去掉注释行: ! Expires: 9 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! License: http://creativecommons.org/licenses/by/3.0/
@@ -197668,7 +197602,7 @@
     → |rshb.ru##.bottom-0.right-0
 🚫 去掉注释行: !! .bottom-0.relative
 🚫 去掉注释行: !! .bottom-0.fixed
-✅ 多域名拆分: 1password.com,70mai.com,99app.com,aberrant.io,aci.dev,actievandedag.nl,adaptlypost.com,adspower.com,adspower.net,aksam.com.tr,androidide.com,animalpolitico.com,anjunadeep.com,aplikuj.pl,app.daily.dev,archestra.ai,archive.ics.uci.edu,auf1.info,auf1.tv,auroracloud.dev,ausbildung-in-der-it.de,autodiiler.ee,avemaria.edu,avislease.sk,back4app.com,ballonvaartcentrumvanmanen.nl,bbcrewind.co.uk,bcfc.com,bellevue-hamburg.de,bestsellers.hu,betterhome.com,betway.com.gh,bigcommerce.com,biggerthanallofus.com,biljardihuolto.fi,blickers.com,blog.appsignal.com,blomus.com,bookiply.com,boords.com,bouncecheck.email,bri.co.id,britishrenewables.com,bsbfashion.com,bulldogjob.com,bulldogjob.pl,business.x.com,canal1.com.co,canaries.co.uk,carzone.co.il,chat.inceptionlabs.ai,chipcitycookies.com,clickz.com,clipfarm.watch,clubmed.co.nz,clubmed.co.uk,clubmed.com.ar,clubmed.com.mx,clubmed.ru,clubmed.se,clubmed.us,codeanlabs.com,codeclimate.com,combokit.net,confi.com.vc,count.co,crosshairhub.com,cryptomaan.eu,curator.io,curiositystream.com,czepeku.com,delio.com.pl,dhakapost.com,discords.com,ditjesendatjes.nl,divvydiary.com,doctorweb.id,drank.nl,drweb-av.de,drweb-av.es,drweb-av.it,drweb-av.pl,drweb.by,drweb.cn,drweb.co.jp,drweb.com,drweb.fr,drweb.kz,drweb.ru,drweb.uz,easyswitch.co.il,elclasificado.com,elo7.com.br,eluniverso.com,elvah.de,emergency.wa.gov.au,emiratespost.ae,epic.com,epochtimes.se,espres.so,euroncap.com,everifin.com,eversafe.id.telus.com,evolutionary-insights.com,faceiqlabs.com,fakings.com,fanzo.com,femometer.com,fetch.ai,financestrategists.com,findaport.com,fireani.me,first-law.com,flakehub.com,fluxaiimagegenerator.com,focus-entmt.com,food52.com,form3.tech,fvd.nl,garbanzo.io,gauss.hr,glasp.co,glideapps.com,goafricaonline.com,goflink.com,greenmatch.co.uk,ground.news,gurusup.com,haproxy.com,hendy.co.uk,hrt.hr,icecat.biz,ideo.com,idprotect.trendmicro.com,inewi.pl,institute.global,institutoaocp.org.br,interdiscount.ch,invezz.com,iotworldtoday.com,ipon.hu,issf-sports.org,jdoodle.com,jimejinak.cz,jobicon.pracuj.pl,jobyaviation.com,kanobu.ru,keeb-finder.com,klipy.com,kode.diy,kyero.com,licenseglobal.com,liverpool.com.mx,lorde.co.nz,lounges.tv,luqee.net,madlifes.com,majorfood.com,makeship.com,mashiach-tech-build.com,matkakeisari.fi,mclarenstore.com,medimagazin.com.tr,mein-apothekenmanager.de,meyka.com,mintegral.com,mitec.net,mod.gov.ua,moises.ai,mybricklog.com,mynrma.com.au,nanobananas.ai,nationalprivacytest.org,nbg.gov.ge,nedicom.ru,newschecker.in,nigged.com,nis2vision.eu,nitronationworldtour.com,npistanbul.com,ntv.com.tr,numerologist.com,oberlo.com,oko.press,oldspitalfieldsmarket.com,onsk.no,opening-hours.today,parqet.com,payplus.co.il,penger.no,peoplematters.in,pepeporn.com,peppagame.com,perille.fi,pimax.com,podsqueeze.com,pornermates.com,postgrespro.ru,precysil.com,prettylittlething.com,pricempire.com,prime-bulk.com,procrosshairs.com,productpine.com,prographers.com,propello.bike,propelmusic.co.nz,publicsquare.com,puma.com,pump.fun,qogita.com,qr.nspk.ru,quartoideal.com,qwertee.com,qwickbirr.com,ranzijn.nl,raport.pse.pl,redcross.ee,regiojet.at,regiojet.com,regiojet.de,regiojet.hu,regiojet.pl,regiojet.sk,regiojet.ua,regiojethotels.at,regiojethotels.com,remarkable.com,runmercury.com,runtimewire.com,selfstock.com,shakuro.com,shopflavcity.com,sistic.com.sg,sitecore.com,skinsrestorer.net,skrtica.hr,skyfi.com,skynet.ru,sleep.me,slimsaas.com,smarticket.co.il,smartthingsfind.samsung.com,snoop.app,soniox.com,splav.ru,spletnik.ru,spotlighttheatres.com,ssrchat.com,standwithcrypto.org,startuphub.ai,stopkillingtheinternet.com,store.ligonier.org,store.playsum.live,streamawards.de,streamusk.com,stylesandpartners.com,suchef.co.il,summitward.com,surnamedb.com,symphony.is,synapse.patsnap.com,tekninen.fi,telescoped.com,teltonika-gps.com,teltonika-networks.com,tempgbox.net,temporal.io,thehappytoolbox.com,thewinner.co.il,threatlandscape.io,tierschutzverein-muenchen.de,tina.io,tinybird.co,trixit.cz,truthsocial.com,tweetyai.com,twitchcon.com,uc.pt,unikriviera.com.br,unox.com,vantilburgonline.nl,vaultcinemas.co.uk,vegetology.com,veryfront.com,voyageai.com,wcareviews.com,wizzair.com,wyylde.com,yunexpress.com,zehut.org.il,zubi.swiss##.bottom-0.fixed
+✅ 多域名拆分: 1password.com,70mai.com,99app.com,aberrant.io,aci.dev,actievandedag.nl,adaptlypost.com,adspower.com,adspower.net,aksam.com.tr,androidide.com,animalpolitico.com,anjunadeep.com,aplikuj.pl,app.daily.dev,archestra.ai,archive.ics.uci.edu,auf1.info,auf1.tv,auroracloud.dev,ausbildung-in-der-it.de,autodiiler.ee,avemaria.edu,avislease.sk,back4app.com,ballonvaartcentrumvanmanen.nl,bbcrewind.co.uk,bcfc.com,bellevue-hamburg.de,bestsellers.hu,betterhome.com,betway.com.gh,bigcommerce.com,biggerthanallofus.com,biljardihuolto.fi,blickers.com,blog.appsignal.com,blomus.com,bookiply.com,boords.com,bouncecheck.email,bri.co.id,britishrenewables.com,bsbfashion.com,bulldogjob.com,bulldogjob.pl,business.x.com,canal1.com.co,canaries.co.uk,carzone.co.il,chat.inceptionlabs.ai,chipcitycookies.com,clickz.com,clipfarm.watch,clubmed.co.nz,clubmed.co.uk,clubmed.com.ar,clubmed.com.mx,clubmed.ru,clubmed.se,clubmed.us,codeanlabs.com,codeclimate.com,combokit.net,confi.com.vc,count.co,crosshairhub.com,cryptomaan.eu,curator.io,curiositystream.com,czepeku.com,delio.com.pl,dhakapost.com,discords.com,ditjesendatjes.nl,divvydiary.com,doctorweb.id,drank.nl,drweb-av.de,drweb-av.es,drweb-av.it,drweb-av.pl,drweb.by,drweb.cn,drweb.co.jp,drweb.com,drweb.fr,drweb.kz,drweb.ru,drweb.uz,easyswitch.co.il,elclasificado.com,elo7.com.br,eluniverso.com,elvah.de,emergency.wa.gov.au,emiratespost.ae,epic.com,epochtimes.se,espres.so,euroncap.com,everifin.com,eversafe.id.telus.com,evolutionary-insights.com,faceiqlabs.com,fakings.com,fanzo.com,femometer.com,fetch.ai,financestrategists.com,findaport.com,fireani.me,first-law.com,flakehub.com,fluxaiimagegenerator.com,focus-entmt.com,food52.com,form3.tech,fvd.nl,garbanzo.io,gauss.hr,glasp.co,glideapps.com,goafricaonline.com,goflink.com,greenmatch.co.uk,ground.news,gurusup.com,haproxy.com,hendy.co.uk,hrt.hr,icecat.biz,ideo.com,idprotect.trendmicro.com,inewi.pl,institute.global,institutoaocp.org.br,interdiscount.ch,invezz.com,iotworldtoday.com,ipon.hu,issf-sports.org,jdoodle.com,jimejinak.cz,jobicon.pracuj.pl,jobyaviation.com,kanobu.ru,keeb-finder.com,klipy.com,kode.diy,kyero.com,licenseglobal.com,liverpool.com.mx,lorde.co.nz,lounges.tv,luqee.net,madlifes.com,majorfood.com,makeship.com,mashiach-tech-build.com,matkakeisari.fi,mclarenstore.com,medimagazin.com.tr,mein-apothekenmanager.de,meyka.com,mintegral.com,mitec.net,mod.gov.ua,moises.ai,mybricklog.com,mynrma.com.au,nanobananas.ai,nationalprivacytest.org,nbg.gov.ge,nedicom.ru,newschecker.in,nigged.com,nis2vision.eu,nitronationworldtour.com,npistanbul.com,ntv.com.tr,numerologist.com,oberlo.com,oko.press,oldspitalfieldsmarket.com,onsk.no,opening-hours.today,parqet.com,payplus.co.il,penger.no,peoplematters.in,pepeporn.com,peppagame.com,perille.fi,pimax.com,podsqueeze.com,pornermates.com,postgrespro.ru,precysil.com,prettylittlething.com,pricempire.com,prime-bulk.com,procrosshairs.com,productpine.com,prographers.com,propello.bike,propelmusic.co.nz,publicsquare.com,puma.com,pump.fun,qogita.com,qr.nspk.ru,quartoideal.com,qwertee.com,qwickbirr.com,ranzijn.nl,raport.pse.pl,redcross.ee,regiojet.at,regiojet.com,regiojet.de,regiojet.hu,regiojet.pl,regiojet.sk,regiojet.ua,regiojethotels.at,regiojethotels.com,remarkable.com,runmercury.com,runtimewire.com,secalerts.co,selfstock.com,shakuro.com,shopflavcity.com,sistic.com.sg,sitecore.com,skinsrestorer.net,skrtica.hr,skyfi.com,skynet.ru,sleep.me,slimsaas.com,smarticket.co.il,smartthingsfind.samsung.com,snoop.app,soniox.com,splav.ru,spletnik.ru,spotlighttheatres.com,ssrchat.com,standwithcrypto.org,startuphub.ai,stopkillingtheinternet.com,store.ligonier.org,store.playsum.live,streamawards.de,streamusk.com,stylesandpartners.com,suchef.co.il,summitward.com,surnamedb.com,symphony.is,synapse.patsnap.com,tekninen.fi,telescoped.com,teltonika-gps.com,teltonika-networks.com,tempgbox.net,temporal.io,thehappytoolbox.com,thewinner.co.il,threatlandscape.io,tierschutzverein-muenchen.de,tina.io,tinybird.co,trixit.cz,truthsocial.com,tweetyai.com,twitchcon.com,uc.pt,unikriviera.com.br,unox.com,vantilburgonline.nl,vaultcinemas.co.uk,vegetology.com,veryfront.com,voyageai.com,wcareviews.com,wizzair.com,wyylde.com,yunexpress.com,zehut.org.il,zubi.swiss##.bottom-0.fixed
     → |1password.com##.bottom-0.fixed
     → |70mai.com##.bottom-0.fixed
     → |99app.com##.bottom-0.fixed
@@ -197899,6 +197833,7 @@
     → |remarkable.com##.bottom-0.fixed
     → |runmercury.com##.bottom-0.fixed
     → |runtimewire.com##.bottom-0.fixed
+    → |secalerts.co##.bottom-0.fixed
     → |selfstock.com##.bottom-0.fixed
     → |shakuro.com##.bottom-0.fixed
     → |shopflavcity.com##.bottom-0.fixed
@@ -221834,6 +221769,12 @@
     → |lubed.com###disclaimer
     → |pornpros.com###disclaimer
     → |spyfam.com###disclaimer
+✅ 多域名拆分: amateurtvx.com,milftvx.com,sextvx.com,teentvx.com,titstvx.com###disclaimer_background
+    → |amateurtvx.com###disclaimer_background
+    → |milftvx.com###disclaimer_background
+    → |sextvx.com###disclaimer_background
+    → |teentvx.com###disclaimer_background
+    → |titstvx.com###disclaimer_background
 ✅ 多域名拆分: pornogratisdiario.com,videospornogratisx.net###html_edad
     → |pornogratisdiario.com###html_edad
     → |videospornogratisx.net###html_edad
@@ -221938,23 +221879,46 @@
 🚫 去掉注释行: !
 🚫 去掉注释行: ! General
 🚫 去掉注释行: ! Porn/xxx
-✅ 多域名拆分: fullxh.com,xhtotal.com,megaxh.com,xhbig.com,buktube.com,xhchannel.com,xhbranch5.com,xhaccess.com,xhamster.com,xhamster.desi,xhspot.com,xhamster2.com,xhofficial.com,xhopen.com,xhmoon5.com,xhamster3.com,xhwebsite5.com##+js(set-cookie, parental-control, yes, , reload, 1)
-    → |fullxh.com##+js(set-cookie, parental-control, yes, , reload, 1)
-    → |xhtotal.com##+js(set-cookie, parental-control, yes, , reload, 1)
-    → |megaxh.com##+js(set-cookie, parental-control, yes, , reload, 1)
-    → |xhbig.com##+js(set-cookie, parental-control, yes, , reload, 1)
+✅ 多域名拆分: amateur.tv,placercams.com##+js(set-cookie, AdultContent, 1, , reload, 1)
+    → |amateur.tv##+js(set-cookie, AdultContent, 1, , reload, 1)
+    → |placercams.com##+js(set-cookie, AdultContent, 1, , reload, 1)
+✅ 多域名拆分: chaturbate.com,vip-cam.xyz##+js(set-cookie, agreeterms, 1, , reload, 1)
+    → |chaturbate.com##+js(set-cookie, agreeterms, 1, , reload, 1)
+    → |vip-cam.xyz##+js(set-cookie, agreeterms, 1, , reload, 1)
+✅ 多域名拆分: celebjihad.live,hplives.com,imagetwistcams.com,strip.chat,stripchat.com,xhamsterlive.com##+js(set-cookie, isVisitorsAgreementAccepted, 1, , reload, 1)
+    → |celebjihad.live##+js(set-cookie, isVisitorsAgreementAccepted, 1, , reload, 1)
+    → |hplives.com##+js(set-cookie, isVisitorsAgreementAccepted, 1, , reload, 1)
+    → |imagetwistcams.com##+js(set-cookie, isVisitorsAgreementAccepted, 1, , reload, 1)
+    → |strip.chat##+js(set-cookie, isVisitorsAgreementAccepted, 1, , reload, 1)
+    → |stripchat.com##+js(set-cookie, isVisitorsAgreementAccepted, 1, , reload, 1)
+    → |xhamsterlive.com##+js(set-cookie, isVisitorsAgreementAccepted, 1, , reload, 1)
+✅ 多域名拆分: bigtitslust.com,camwhores.info,camwhores.tv,camwhores.video##+js(set-cookie, kt_agecheck, 1)
+    → |bigtitslust.com##+js(set-cookie, kt_agecheck, 1)
+    → |camwhores.info##+js(set-cookie, kt_agecheck, 1)
+    → |camwhores.tv##+js(set-cookie, kt_agecheck, 1)
+    → |camwhores.video##+js(set-cookie, kt_agecheck, 1)
+✅ 多域名拆分: loverfans.com,nigged.com,pepeporn.com,pornermates.com##+js(set-cookie, mayor_edad, 1)
+    → |loverfans.com##+js(set-cookie, mayor_edad, 1)
+    → |nigged.com##+js(set-cookie, mayor_edad, 1)
+    → |pepeporn.com##+js(set-cookie, mayor_edad, 1)
+    → |pornermates.com##+js(set-cookie, mayor_edad, 1)
+✅ 多域名拆分: buktube.com,fullxh.com,megaxh.com,xhaccess.com,xhamster.com,xhamster.desi,xhamster2.com,xhamster3.com,xhbig.com,xhbranch5.com,xhchannel.com,xhmoon5.com,xhofficial.com,xhopen.com,xhspot.com,xhtotal.com,xhwebsite5.com##+js(set-cookie, parental-control, yes, , reload, 1)
     → |buktube.com##+js(set-cookie, parental-control, yes, , reload, 1)
-    → |xhchannel.com##+js(set-cookie, parental-control, yes, , reload, 1)
-    → |xhbranch5.com##+js(set-cookie, parental-control, yes, , reload, 1)
+    → |fullxh.com##+js(set-cookie, parental-control, yes, , reload, 1)
+    → |megaxh.com##+js(set-cookie, parental-control, yes, , reload, 1)
     → |xhaccess.com##+js(set-cookie, parental-control, yes, , reload, 1)
     → |xhamster.com##+js(set-cookie, parental-control, yes, , reload, 1)
     → |xhamster.desi##+js(set-cookie, parental-control, yes, , reload, 1)
-    → |xhspot.com##+js(set-cookie, parental-control, yes, , reload, 1)
     → |xhamster2.com##+js(set-cookie, parental-control, yes, , reload, 1)
+    → |xhamster3.com##+js(set-cookie, parental-control, yes, , reload, 1)
+    → |xhbig.com##+js(set-cookie, parental-control, yes, , reload, 1)
+    → |xhbranch5.com##+js(set-cookie, parental-control, yes, , reload, 1)
+    → |xhchannel.com##+js(set-cookie, parental-control, yes, , reload, 1)
+    → |xhmoon5.com##+js(set-cookie, parental-control, yes, , reload, 1)
     → |xhofficial.com##+js(set-cookie, parental-control, yes, , reload, 1)
     → |xhopen.com##+js(set-cookie, parental-control, yes, , reload, 1)
-    → |xhmoon5.com##+js(set-cookie, parental-control, yes, , reload, 1)
-    → |xhamster3.com##+js(set-cookie, parental-control, yes, , reload, 1)
+    → |xhspot.com##+js(set-cookie, parental-control, yes, , reload, 1)
+    → |xhtotal.com##+js(set-cookie, parental-control, yes, , reload, 1)
     → |xhwebsite5.com##+js(set-cookie, parental-control, yes, , reload, 1)
 ✅ 多域名拆分: redtube.com,redtube.com.br##+js(set-cookie, showAgeDisclaimer, 1)
     → |redtube.com##+js(set-cookie, showAgeDisclaimer, 1)
@@ -221963,112 +221927,96 @@
     → |tube8.com##+js(set-cookie, t8disclaimer, 1)
     → |tube8.es##+js(set-cookie, t8disclaimer, 1)
     → |tube8.fr##+js(set-cookie, t8disclaimer, 1)
-✅ 多域名拆分: bigtitslust.com,camwhores.info,camwhores.tv,camwhores.video##+js(set-cookie, kt_agecheck, 1)
-    → |bigtitslust.com##+js(set-cookie, kt_agecheck, 1)
-    → |camwhores.info##+js(set-cookie, kt_agecheck, 1)
-    → |camwhores.tv##+js(set-cookie, kt_agecheck, 1)
-    → |camwhores.video##+js(set-cookie, kt_agecheck, 1)
-✅ 多域名拆分: imagetwistcams.com,strip.chat,stripchat.com,xhamsterlive.com,celebjihad.live,hplives.com##+js(set-cookie, isVisitorsAgreementAccepted, 1, , reload, 1)
-    → |imagetwistcams.com##+js(set-cookie, isVisitorsAgreementAccepted, 1, , reload, 1)
-    → |strip.chat##+js(set-cookie, isVisitorsAgreementAccepted, 1, , reload, 1)
-    → |stripchat.com##+js(set-cookie, isVisitorsAgreementAccepted, 1, , reload, 1)
-    → |xhamsterlive.com##+js(set-cookie, isVisitorsAgreementAccepted, 1, , reload, 1)
-    → |celebjihad.live##+js(set-cookie, isVisitorsAgreementAccepted, 1, , reload, 1)
-    → |hplives.com##+js(set-cookie, isVisitorsAgreementAccepted, 1, , reload, 1)
-✅ 多域名拆分: vip-cam.xyz,chaturbate.com##+js(set-cookie, agreeterms, 1, , reload, 1)
-    → |vip-cam.xyz##+js(set-cookie, agreeterms, 1, , reload, 1)
-    → |chaturbate.com##+js(set-cookie, agreeterms, 1, , reload, 1)
-✅ 多域名拆分: nigged.com,pornermates.com,loverfans.com,pepeporn.com##+js(set-cookie, mayor_edad, 1)
-    → |nigged.com##+js(set-cookie, mayor_edad, 1)
-    → |pornermates.com##+js(set-cookie, mayor_edad, 1)
-    → |loverfans.com##+js(set-cookie, mayor_edad, 1)
-    → |pepeporn.com##+js(set-cookie, mayor_edad, 1)
 🚫 去掉注释行: ! hitbdsm.com##+js(trusted-set-cookie, ageGateDetails, '{"showExplicitContent":true,"ageVerifier":null}')
 🚫 去掉注释行: ! Liquor
-✅ 多域名拆分: arthurcantina.com,mybevstore.com,kakaakowine.com,harmanswineandspirits.com,threesistersbrewery.store,taxfreespirits.nz,winesonline.co.nz,alphabottleshop.co.uk,thehopvault.com,fugglesbottleshop.co.uk,drinkstore.ie,liquormart.co.nz,thebeerlibrary.co.nz,goodgeorge.kiwi.nz,francosliquorstore.com,regionalwines.co.nz,beerandwine.co.nz,spearheadbeer.com,store.wellingtonbrewery.ca,sidelaunchbrewing.com,ridgerockbrewco.ca,folsomwinespirits.com,beercellar.co.nz,liquorstaronline.co.nz,theonenz.co.nz##+js(set-cookie, isAnAdult, true)
-    → |arthurcantina.com##+js(set-cookie, isAnAdult, true)
-    → |mybevstore.com##+js(set-cookie, isAnAdult, true)
-    → |kakaakowine.com##+js(set-cookie, isAnAdult, true)
-    → |harmanswineandspirits.com##+js(set-cookie, isAnAdult, true)
-    → |threesistersbrewery.store##+js(set-cookie, isAnAdult, true)
-    → |taxfreespirits.nz##+js(set-cookie, isAnAdult, true)
-    → |winesonline.co.nz##+js(set-cookie, isAnAdult, true)
-    → |alphabottleshop.co.uk##+js(set-cookie, isAnAdult, true)
-    → |thehopvault.com##+js(set-cookie, isAnAdult, true)
-    → |fugglesbottleshop.co.uk##+js(set-cookie, isAnAdult, true)
-    → |drinkstore.ie##+js(set-cookie, isAnAdult, true)
-    → |liquormart.co.nz##+js(set-cookie, isAnAdult, true)
-    → |thebeerlibrary.co.nz##+js(set-cookie, isAnAdult, true)
-    → |goodgeorge.kiwi.nz##+js(set-cookie, isAnAdult, true)
-    → |francosliquorstore.com##+js(set-cookie, isAnAdult, true)
-    → |regionalwines.co.nz##+js(set-cookie, isAnAdult, true)
-    → |beerandwine.co.nz##+js(set-cookie, isAnAdult, true)
-    → |spearheadbeer.com##+js(set-cookie, isAnAdult, true)
-    → |store.wellingtonbrewery.ca##+js(set-cookie, isAnAdult, true)
-    → |sidelaunchbrewing.com##+js(set-cookie, isAnAdult, true)
-    → |ridgerockbrewco.ca##+js(set-cookie, isAnAdult, true)
-    → |folsomwinespirits.com##+js(set-cookie, isAnAdult, true)
-    → |beercellar.co.nz##+js(set-cookie, isAnAdult, true)
-    → |liquorstaronline.co.nz##+js(set-cookie, isAnAdult, true)
-    → |theonenz.co.nz##+js(set-cookie, isAnAdult, true)
-✅ 多域名拆分: vinopolitan.sk,heureka.sk##+js(set-cookie, h_adult, 1, , reload, 1)
-    → |vinopolitan.sk##+js(set-cookie, h_adult, 1, , reload, 1)
-    → |heureka.sk##+js(set-cookie, h_adult, 1, , reload, 1)
-✅ 多域名拆分: bottle-store.sk,dobrepitie.sk,walperdrinks.sk,bumbaj.sk##+js(set-cookie, site-agreement, 1)
-    → |bottle-store.sk##+js(set-cookie, site-agreement, 1)
-    → |dobrepitie.sk##+js(set-cookie, site-agreement, 1)
-    → |walperdrinks.sk##+js(set-cookie, site-agreement, 1)
-    → |bumbaj.sk##+js(set-cookie, site-agreement, 1)
-✅ 多域名拆分: firebrandbrewing.co.uk,shop.gooddrop.co.nz##+js(set-local-storage-item, age_confirmed, true)
-    → |firebrandbrewing.co.uk##+js(set-local-storage-item, age_confirmed, true)
-    → |shop.gooddrop.co.nz##+js(set-local-storage-item, age_confirmed, true)
-✅ 多域名拆分: wachusettliquors.com,panheadcustomales.com,laughingbonesbrewing.com,radbeer.com,store.claptoncraft.co.uk,auziliquor.com.au,wandanabrewingco.com.au,hawkers.beer,grapengrain.com.au,hopheads.com.au,shop.harveys.org.uk,beershophq.uk,originalstormtrooperbeer.com,wanderlustdrinkscompany.com,shop.frankbeer.ca,pbexpressliquor.com,provenancecommissary.ca,fortgarry.com,bristolbeerfactory.co.uk,tumbleweedspirits.com,emersons.co.nz##+js(set-cookie, age-checked, 1)
-    → |wachusettliquors.com##+js(set-cookie, age-checked, 1)
-    → |panheadcustomales.com##+js(set-cookie, age-checked, 1)
-    → |laughingbonesbrewing.com##+js(set-cookie, age-checked, 1)
-    → |radbeer.com##+js(set-cookie, age-checked, 1)
-    → |store.claptoncraft.co.uk##+js(set-cookie, age-checked, 1)
+✅ 多域名拆分: eltomdistillery.com,winesale.co.nz##+js(set-cookie, _ageVerified, yes)
+    → |eltomdistillery.com##+js(set-cookie, _ageVerified, yes)
+    → |winesale.co.nz##+js(set-cookie, _ageVerified, yes)
+✅ 多域名拆分: auziliquor.com.au,beershophq.uk,bristolbeerfactory.co.uk,emersons.co.nz,fortgarry.com,grapengrain.com.au,hawkers.beer,hopheads.com.au,laughingbonesbrewing.com,originalstormtrooperbeer.com,panheadcustomales.com,pbexpressliquor.com,provenancecommissary.ca,radbeer.com,shop.frankbeer.ca,shop.harveys.org.uk,store.claptoncraft.co.uk,tumbleweedspirits.com,wachusettliquors.com,wandanabrewingco.com.au,wanderlustdrinkscompany.com##+js(set-cookie, age-checked, 1)
     → |auziliquor.com.au##+js(set-cookie, age-checked, 1)
-    → |wandanabrewingco.com.au##+js(set-cookie, age-checked, 1)
-    → |hawkers.beer##+js(set-cookie, age-checked, 1)
-    → |grapengrain.com.au##+js(set-cookie, age-checked, 1)
-    → |hopheads.com.au##+js(set-cookie, age-checked, 1)
-    → |shop.harveys.org.uk##+js(set-cookie, age-checked, 1)
     → |beershophq.uk##+js(set-cookie, age-checked, 1)
+    → |bristolbeerfactory.co.uk##+js(set-cookie, age-checked, 1)
+    → |emersons.co.nz##+js(set-cookie, age-checked, 1)
+    → |fortgarry.com##+js(set-cookie, age-checked, 1)
+    → |grapengrain.com.au##+js(set-cookie, age-checked, 1)
+    → |hawkers.beer##+js(set-cookie, age-checked, 1)
+    → |hopheads.com.au##+js(set-cookie, age-checked, 1)
+    → |laughingbonesbrewing.com##+js(set-cookie, age-checked, 1)
     → |originalstormtrooperbeer.com##+js(set-cookie, age-checked, 1)
-    → |wanderlustdrinkscompany.com##+js(set-cookie, age-checked, 1)
-    → |shop.frankbeer.ca##+js(set-cookie, age-checked, 1)
+    → |panheadcustomales.com##+js(set-cookie, age-checked, 1)
     → |pbexpressliquor.com##+js(set-cookie, age-checked, 1)
     → |provenancecommissary.ca##+js(set-cookie, age-checked, 1)
-    → |fortgarry.com##+js(set-cookie, age-checked, 1)
-    → |bristolbeerfactory.co.uk##+js(set-cookie, age-checked, 1)
+    → |radbeer.com##+js(set-cookie, age-checked, 1)
+    → |shop.frankbeer.ca##+js(set-cookie, age-checked, 1)
+    → |shop.harveys.org.uk##+js(set-cookie, age-checked, 1)
+    → |store.claptoncraft.co.uk##+js(set-cookie, age-checked, 1)
     → |tumbleweedspirits.com##+js(set-cookie, age-checked, 1)
-    → |emersons.co.nz##+js(set-cookie, age-checked, 1)
+    → |wachusettliquors.com##+js(set-cookie, age-checked, 1)
+    → |wandanabrewingco.com.au##+js(set-cookie, age-checked, 1)
+    → |wanderlustdrinkscompany.com##+js(set-cookie, age-checked, 1)
+✅ 多域名拆分: 107liquor.com,bottlenbrew.com,creeksidebeer.com,destinationwineandliquor.com,drinktuscany.com,grandwinespirits.com,interquestliquor.com,liquorcave.com,liquorcity.com,liquorjunction.com,lukesliquors.com,mcswineandliquors.com,myredcarpetliquors.com,napavalleybeverageco.com,peavinewineandspirit.com,prestobeer.com,primosfinewine.com,sendsips.com,sidedoorliquors.com,swigthis.com,universalliquors.net##+js(set-cookie, age_verification, 1)
+    → |107liquor.com##+js(set-cookie, age_verification, 1)
+    → |bottlenbrew.com##+js(set-cookie, age_verification, 1)
+    → |creeksidebeer.com##+js(set-cookie, age_verification, 1)
+    → |destinationwineandliquor.com##+js(set-cookie, age_verification, 1)
+    → |drinktuscany.com##+js(set-cookie, age_verification, 1)
+    → |grandwinespirits.com##+js(set-cookie, age_verification, 1)
+    → |interquestliquor.com##+js(set-cookie, age_verification, 1)
+    → |liquorcave.com##+js(set-cookie, age_verification, 1)
+    → |liquorcity.com##+js(set-cookie, age_verification, 1)
+    → |liquorjunction.com##+js(set-cookie, age_verification, 1)
+    → |lukesliquors.com##+js(set-cookie, age_verification, 1)
+    → |mcswineandliquors.com##+js(set-cookie, age_verification, 1)
+    → |myredcarpetliquors.com##+js(set-cookie, age_verification, 1)
+    → |napavalleybeverageco.com##+js(set-cookie, age_verification, 1)
+    → |peavinewineandspirit.com##+js(set-cookie, age_verification, 1)
+    → |prestobeer.com##+js(set-cookie, age_verification, 1)
+    → |primosfinewine.com##+js(set-cookie, age_verification, 1)
+    → |sendsips.com##+js(set-cookie, age_verification, 1)
+    → |sidedoorliquors.com##+js(set-cookie, age_verification, 1)
+    → |swigthis.com##+js(set-cookie, age_verification, 1)
+    → |universalliquors.net##+js(set-cookie, age_verification, 1)
+✅ 多域名拆分: heureka.sk,vinopolitan.sk##+js(set-cookie, h_adult, 1, , reload, 1)
+    → |heureka.sk##+js(set-cookie, h_adult, 1, , reload, 1)
+    → |vinopolitan.sk##+js(set-cookie, h_adult, 1, , reload, 1)
+✅ 多域名拆分: alphabottleshop.co.uk,arthurcantina.com,beerandwine.co.nz,beercellar.co.nz,drinkstore.ie,folsomwinespirits.com,francosliquorstore.com,fugglesbottleshop.co.uk,goodgeorge.kiwi.nz,harmanswineandspirits.com,kakaakowine.com,liquormart.co.nz,liquorstaronline.co.nz,mybevstore.com,realenglishdrinks.co.uk,regionalwines.co.nz,ridgerockbrewco.ca,sidelaunchbrewing.com,spearheadbeer.com,store.wellingtonbrewery.ca,taxfreespirits.nz,thebeerlibrary.co.nz,thehopvault.com,theonenz.co.nz,threesistersbrewery.store,winesonline.co.nz##+js(set-cookie, isAnAdult, true)
+    → |alphabottleshop.co.uk##+js(set-cookie, isAnAdult, true)
+    → |arthurcantina.com##+js(set-cookie, isAnAdult, true)
+    → |beerandwine.co.nz##+js(set-cookie, isAnAdult, true)
+    → |beercellar.co.nz##+js(set-cookie, isAnAdult, true)
+    → |drinkstore.ie##+js(set-cookie, isAnAdult, true)
+    → |folsomwinespirits.com##+js(set-cookie, isAnAdult, true)
+    → |francosliquorstore.com##+js(set-cookie, isAnAdult, true)
+    → |fugglesbottleshop.co.uk##+js(set-cookie, isAnAdult, true)
+    → |goodgeorge.kiwi.nz##+js(set-cookie, isAnAdult, true)
+    → |harmanswineandspirits.com##+js(set-cookie, isAnAdult, true)
+    → |kakaakowine.com##+js(set-cookie, isAnAdult, true)
+    → |liquormart.co.nz##+js(set-cookie, isAnAdult, true)
+    → |liquorstaronline.co.nz##+js(set-cookie, isAnAdult, true)
+    → |mybevstore.com##+js(set-cookie, isAnAdult, true)
+    → |realenglishdrinks.co.uk##+js(set-cookie, isAnAdult, true)
+    → |regionalwines.co.nz##+js(set-cookie, isAnAdult, true)
+    → |ridgerockbrewco.ca##+js(set-cookie, isAnAdult, true)
+    → |sidelaunchbrewing.com##+js(set-cookie, isAnAdult, true)
+    → |spearheadbeer.com##+js(set-cookie, isAnAdult, true)
+    → |store.wellingtonbrewery.ca##+js(set-cookie, isAnAdult, true)
+    → |taxfreespirits.nz##+js(set-cookie, isAnAdult, true)
+    → |thebeerlibrary.co.nz##+js(set-cookie, isAnAdult, true)
+    → |thehopvault.com##+js(set-cookie, isAnAdult, true)
+    → |theonenz.co.nz##+js(set-cookie, isAnAdult, true)
+    → |threesistersbrewery.store##+js(set-cookie, isAnAdult, true)
+    → |winesonline.co.nz##+js(set-cookie, isAnAdult, true)
 ✅ 多域名拆分: bittersandbottles.com,thebarreltap.com##+js(set-cookie, m_a_v, 1)
     → |bittersandbottles.com##+js(set-cookie, m_a_v, 1)
     → |thebarreltap.com##+js(set-cookie, m_a_v, 1)
-✅ 多域名拆分: sendsips.com,grandwinespirits.com,lukesliquors.com,peavinewineandspirit.com,napavalleybeverageco.com,107liquor.com,universalliquors.net,primosfinewine.com,mcswineandliquors.com,liquorjunction.com,interquestliquor.com,drinktuscany.com,liquorcave.com,bottlenbrew.com,creeksidebeer.com,prestobeer.com,swigthis.com,sidedoorliquors.com,destinationwineandliquor.com,liquorcity.com,myredcarpetliquors.com##+js(set-cookie, age_verification, 1)
-    → |sendsips.com##+js(set-cookie, age_verification, 1)
-    → |grandwinespirits.com##+js(set-cookie, age_verification, 1)
-    → |lukesliquors.com##+js(set-cookie, age_verification, 1)
-    → |peavinewineandspirit.com##+js(set-cookie, age_verification, 1)
-    → |napavalleybeverageco.com##+js(set-cookie, age_verification, 1)
-    → |107liquor.com##+js(set-cookie, age_verification, 1)
-    → |universalliquors.net##+js(set-cookie, age_verification, 1)
-    → |primosfinewine.com##+js(set-cookie, age_verification, 1)
-    → |mcswineandliquors.com##+js(set-cookie, age_verification, 1)
-    → |liquorjunction.com##+js(set-cookie, age_verification, 1)
-    → |interquestliquor.com##+js(set-cookie, age_verification, 1)
-    → |drinktuscany.com##+js(set-cookie, age_verification, 1)
-    → |liquorcave.com##+js(set-cookie, age_verification, 1)
-    → |bottlenbrew.com##+js(set-cookie, age_verification, 1)
-    → |creeksidebeer.com##+js(set-cookie, age_verification, 1)
-    → |prestobeer.com##+js(set-cookie, age_verification, 1)
-    → |swigthis.com##+js(set-cookie, age_verification, 1)
-    → |sidedoorliquors.com##+js(set-cookie, age_verification, 1)
-    → |destinationwineandliquor.com##+js(set-cookie, age_verification, 1)
-    → |liquorcity.com##+js(set-cookie, age_verification, 1)
-    → |myredcarpetliquors.com##+js(set-cookie, age_verification, 1)
+✅ 多域名拆分: bottle-store.sk,bumbaj.sk,dobrepitie.sk,walperdrinks.sk##+js(set-cookie, site-agreement, 1)
+    → |bottle-store.sk##+js(set-cookie, site-agreement, 1)
+    → |bumbaj.sk##+js(set-cookie, site-agreement, 1)
+    → |dobrepitie.sk##+js(set-cookie, site-agreement, 1)
+    → |walperdrinks.sk##+js(set-cookie, site-agreement, 1)
+✅ 多域名拆分: firebrandbrewing.co.uk,shop.gooddrop.co.nz##+js(set-local-storage-item, age_confirmed, true)
+    → |firebrandbrewing.co.uk##+js(set-local-storage-item, age_confirmed, true)
+    → |shop.gooddrop.co.nz##+js(set-local-storage-item, age_confirmed, true)
 🚫 去掉注释行: ! Tabacco/Vapeis/hemp/thc
 ✅ 多域名拆分: gocarbon.co,juicefly.com##+js(set-cookie, age-checked, 1)
     → |gocarbon.co##+js(set-cookie, age-checked, 1)
@@ -222123,31 +222071,31 @@
     → |spizoo.com##body,html:style(overflow: auto !important; position: initial !important;)
 🚫 去掉注释行: ! mikeadriano.com
 🚫 去掉注释行: ! dirtyauditions.com
-✅ 多域名拆分: dirtyauditions.com,benefitmonkey.com,lezkey.com,z-filmz-originals.com###warning-modal
-    → |dirtyauditions.com###warning-modal
+✅ 多域名拆分: benefitmonkey.com,dirtyauditions.com,lezkey.com,z-filmz-originals.com###warning-modal
     → |benefitmonkey.com###warning-modal
+    → |dirtyauditions.com###warning-modal
     → |lezkey.com###warning-modal
     → |z-filmz-originals.com###warning-modal
-✅ 多域名拆分: dirtyauditions.com,benefitmonkey.com,lezkey.com,z-filmz-originals.com##.modal-backdrop
-    → |dirtyauditions.com##.modal-backdrop
+✅ 多域名拆分: benefitmonkey.com,dirtyauditions.com,lezkey.com,z-filmz-originals.com##.modal-backdrop
     → |benefitmonkey.com##.modal-backdrop
+    → |dirtyauditions.com##.modal-backdrop
     → |lezkey.com##.modal-backdrop
     → |z-filmz-originals.com##.modal-backdrop
-✅ 多域名拆分: dirtyauditions.com,benefitmonkey.com,lezkey.com,z-filmz-originals.com##body,html:style(overflow: auto !important; position: initial !important;)
-    → |dirtyauditions.com##body,html:style(overflow: auto !important; position: initial !important;)
+✅ 多域名拆分: benefitmonkey.com,dirtyauditions.com,lezkey.com,z-filmz-originals.com##body,html:style(overflow: auto !important; position: initial !important;)
     → |benefitmonkey.com##body,html:style(overflow: auto !important; position: initial !important;)
+    → |dirtyauditions.com##body,html:style(overflow: auto !important; position: initial !important;)
     → |lezkey.com##body,html:style(overflow: auto !important; position: initial !important;)
     → |z-filmz-originals.com##body,html:style(overflow: auto !important; position: initial !important;)
 🚫 去掉注释行: ! goldmedalbeer.com
-✅ 多域名拆分: goldmedalbeer.com,forst.it##.mfp-bg
-    → |goldmedalbeer.com##.mfp-bg
+✅ 多域名拆分: forst.it,goldmedalbeer.com##.mfp-bg
     → |forst.it##.mfp-bg
-✅ 多域名拆分: goldmedalbeer.com,forst.it##.mfp-wrap
-    → |goldmedalbeer.com##.mfp-wrap
+    → |goldmedalbeer.com##.mfp-bg
+✅ 多域名拆分: forst.it,goldmedalbeer.com##.mfp-wrap
     → |forst.it##.mfp-wrap
-✅ 多域名拆分: goldmedalbeer.com,forst.it##body,html:style(overflow: auto !important; position: initial !important;)
-    → |goldmedalbeer.com##body,html:style(overflow: auto !important; position: initial !important;)
+    → |goldmedalbeer.com##.mfp-wrap
+✅ 多域名拆分: forst.it,goldmedalbeer.com##body,html:style(overflow: auto !important; position: initial !important;)
     → |forst.it##body,html:style(overflow: auto !important; position: initial !important;)
+    → |goldmedalbeer.com##body,html:style(overflow: auto !important; position: initial !important;)
 🚫 去掉注释行: ! openerotik.com#
 🚫 去掉注释行: ! artx.at
 🚫 去掉注释行: ! jeedoo.com
@@ -222156,10 +222104,24 @@
 🚫 去掉注释行: ! beacons.ai
 🚫 去掉注释行: ! 5kporn.com
 🚫 去掉注释行: ! royalunibrew.dk
+🚫 去掉注释行: ! sextvx.com
+✅ 多域名拆分: amateurtvx.com,milftvx.com,sextvx.com,teentvx.com,titstvx.com###ageVerificationModal
+    → |amateurtvx.com###ageVerificationModal
+    → |milftvx.com###ageVerificationModal
+    → |sextvx.com###ageVerificationModal
+    → |teentvx.com###ageVerificationModal
+    → |titstvx.com###ageVerificationModal
+✅ 多域名拆分: amateurtvx.com,milftvx.com,sextvx.com,teentvx.com,titstvx.com##body,html:style(overflow: auto !important; position: initial !important;)
+    → |amateurtvx.com##body,html:style(overflow: auto !important; position: initial !important;)
+    → |milftvx.com##body,html:style(overflow: auto !important; position: initial !important;)
+    → |sextvx.com##body,html:style(overflow: auto !important; position: initial !important;)
+    → |teentvx.com##body,html:style(overflow: auto !important; position: initial !important;)
+    → |titstvx.com##body,html:style(overflow: auto !important; position: initial !important;)
+🚫 去掉注释行: ! erome.com
 🚫 去掉注释行: ! fanboy_agegate_allowlist.txt
-🚫 去掉注释行: ! Checksum: uHQFoxnJ+MJtIa4cBFqjlQ
+🚫 去掉注释行: ! Checksum: KYVTsV1uFt2dIw5EB2/MzQ
 🚫 去掉注释行: ! Title: Easylist Cookie List
-🚫 去掉注释行: ! Last modified: 2026-12-04 09:00 UTC
+🚫 去掉注释行: ! Last modified: 2026-12-05 01:35 UTC
 🚫 去掉注释行: ! Expires: 9 days (update frequency)
 🚫 去掉注释行: ! License: http://creativecommons.org/licenses/by/3.0/
 🚫 去掉注释行: ! Please report any unblocked content or problems by email or in our forums
@@ -247079,7 +247041,7 @@
     → |rshb.ru##.bottom-0.right-0
 🚫 去掉注释行: !! .bottom-0.relative
 🚫 去掉注释行: !! .bottom-0.fixed
-✅ 多域名拆分: 1password.com,70mai.com,99app.com,aberrant.io,aci.dev,actievandedag.nl,adaptlypost.com,adspower.com,adspower.net,aksam.com.tr,androidide.com,animalpolitico.com,anjunadeep.com,aplikuj.pl,app.daily.dev,archestra.ai,archive.ics.uci.edu,auf1.info,auf1.tv,auroracloud.dev,ausbildung-in-der-it.de,autodiiler.ee,avemaria.edu,avislease.sk,back4app.com,ballonvaartcentrumvanmanen.nl,bbcrewind.co.uk,bcfc.com,bellevue-hamburg.de,bestsellers.hu,betterhome.com,betway.com.gh,bigcommerce.com,biggerthanallofus.com,biljardihuolto.fi,blickers.com,blog.appsignal.com,blomus.com,bookiply.com,boords.com,bouncecheck.email,bri.co.id,britishrenewables.com,bsbfashion.com,bulldogjob.com,bulldogjob.pl,business.x.com,canal1.com.co,canaries.co.uk,carzone.co.il,chat.inceptionlabs.ai,chipcitycookies.com,clickz.com,clipfarm.watch,clubmed.co.nz,clubmed.co.uk,clubmed.com.ar,clubmed.com.mx,clubmed.ru,clubmed.se,clubmed.us,codeanlabs.com,codeclimate.com,combokit.net,confi.com.vc,count.co,crosshairhub.com,cryptomaan.eu,curator.io,curiositystream.com,czepeku.com,delio.com.pl,dhakapost.com,discords.com,ditjesendatjes.nl,divvydiary.com,doctorweb.id,drank.nl,drweb-av.de,drweb-av.es,drweb-av.it,drweb-av.pl,drweb.by,drweb.cn,drweb.co.jp,drweb.com,drweb.fr,drweb.kz,drweb.ru,drweb.uz,easyswitch.co.il,elclasificado.com,elo7.com.br,eluniverso.com,elvah.de,emergency.wa.gov.au,emiratespost.ae,epic.com,epochtimes.se,espres.so,euroncap.com,everifin.com,eversafe.id.telus.com,evolutionary-insights.com,faceiqlabs.com,fakings.com,fanzo.com,femometer.com,fetch.ai,financestrategists.com,findaport.com,fireani.me,first-law.com,flakehub.com,fluxaiimagegenerator.com,focus-entmt.com,food52.com,form3.tech,fvd.nl,garbanzo.io,gauss.hr,glasp.co,glideapps.com,goafricaonline.com,goflink.com,greenmatch.co.uk,ground.news,gurusup.com,haproxy.com,hendy.co.uk,hrt.hr,icecat.biz,ideo.com,idprotect.trendmicro.com,inewi.pl,institute.global,institutoaocp.org.br,interdiscount.ch,invezz.com,iotworldtoday.com,ipon.hu,issf-sports.org,jdoodle.com,jimejinak.cz,jobicon.pracuj.pl,jobyaviation.com,kanobu.ru,keeb-finder.com,klipy.com,kode.diy,kyero.com,licenseglobal.com,liverpool.com.mx,lorde.co.nz,lounges.tv,luqee.net,madlifes.com,majorfood.com,makeship.com,mashiach-tech-build.com,matkakeisari.fi,mclarenstore.com,medimagazin.com.tr,mein-apothekenmanager.de,meyka.com,mintegral.com,mitec.net,mod.gov.ua,moises.ai,mybricklog.com,mynrma.com.au,nanobananas.ai,nationalprivacytest.org,nbg.gov.ge,nedicom.ru,newschecker.in,nigged.com,nis2vision.eu,nitronationworldtour.com,npistanbul.com,ntv.com.tr,numerologist.com,oberlo.com,oko.press,oldspitalfieldsmarket.com,onsk.no,opening-hours.today,parqet.com,payplus.co.il,penger.no,peoplematters.in,pepeporn.com,peppagame.com,perille.fi,pimax.com,podsqueeze.com,pornermates.com,postgrespro.ru,precysil.com,prettylittlething.com,pricempire.com,prime-bulk.com,procrosshairs.com,productpine.com,prographers.com,propello.bike,propelmusic.co.nz,publicsquare.com,puma.com,pump.fun,qogita.com,qr.nspk.ru,quartoideal.com,qwertee.com,qwickbirr.com,ranzijn.nl,raport.pse.pl,redcross.ee,regiojet.at,regiojet.com,regiojet.de,regiojet.hu,regiojet.pl,regiojet.sk,regiojet.ua,regiojethotels.at,regiojethotels.com,remarkable.com,runmercury.com,runtimewire.com,selfstock.com,shakuro.com,shopflavcity.com,sistic.com.sg,sitecore.com,skinsrestorer.net,skrtica.hr,skyfi.com,skynet.ru,sleep.me,slimsaas.com,smarticket.co.il,smartthingsfind.samsung.com,snoop.app,soniox.com,splav.ru,spletnik.ru,spotlighttheatres.com,ssrchat.com,standwithcrypto.org,startuphub.ai,stopkillingtheinternet.com,store.ligonier.org,store.playsum.live,streamawards.de,streamusk.com,stylesandpartners.com,suchef.co.il,summitward.com,surnamedb.com,symphony.is,synapse.patsnap.com,tekninen.fi,telescoped.com,teltonika-gps.com,teltonika-networks.com,tempgbox.net,temporal.io,thehappytoolbox.com,thewinner.co.il,threatlandscape.io,tierschutzverein-muenchen.de,tina.io,tinybird.co,trixit.cz,truthsocial.com,tweetyai.com,twitchcon.com,uc.pt,unikriviera.com.br,unox.com,vantilburgonline.nl,vaultcinemas.co.uk,vegetology.com,veryfront.com,voyageai.com,wcareviews.com,wizzair.com,wyylde.com,yunexpress.com,zehut.org.il,zubi.swiss##.bottom-0.fixed
+✅ 多域名拆分: 1password.com,70mai.com,99app.com,aberrant.io,aci.dev,actievandedag.nl,adaptlypost.com,adspower.com,adspower.net,aksam.com.tr,androidide.com,animalpolitico.com,anjunadeep.com,aplikuj.pl,app.daily.dev,archestra.ai,archive.ics.uci.edu,auf1.info,auf1.tv,auroracloud.dev,ausbildung-in-der-it.de,autodiiler.ee,avemaria.edu,avislease.sk,back4app.com,ballonvaartcentrumvanmanen.nl,bbcrewind.co.uk,bcfc.com,bellevue-hamburg.de,bestsellers.hu,betterhome.com,betway.com.gh,bigcommerce.com,biggerthanallofus.com,biljardihuolto.fi,blickers.com,blog.appsignal.com,blomus.com,bookiply.com,boords.com,bouncecheck.email,bri.co.id,britishrenewables.com,bsbfashion.com,bulldogjob.com,bulldogjob.pl,business.x.com,canal1.com.co,canaries.co.uk,carzone.co.il,chat.inceptionlabs.ai,chipcitycookies.com,clickz.com,clipfarm.watch,clubmed.co.nz,clubmed.co.uk,clubmed.com.ar,clubmed.com.mx,clubmed.ru,clubmed.se,clubmed.us,codeanlabs.com,codeclimate.com,combokit.net,confi.com.vc,count.co,crosshairhub.com,cryptomaan.eu,curator.io,curiositystream.com,czepeku.com,delio.com.pl,dhakapost.com,discords.com,ditjesendatjes.nl,divvydiary.com,doctorweb.id,drank.nl,drweb-av.de,drweb-av.es,drweb-av.it,drweb-av.pl,drweb.by,drweb.cn,drweb.co.jp,drweb.com,drweb.fr,drweb.kz,drweb.ru,drweb.uz,easyswitch.co.il,elclasificado.com,elo7.com.br,eluniverso.com,elvah.de,emergency.wa.gov.au,emiratespost.ae,epic.com,epochtimes.se,espres.so,euroncap.com,everifin.com,eversafe.id.telus.com,evolutionary-insights.com,faceiqlabs.com,fakings.com,fanzo.com,femometer.com,fetch.ai,financestrategists.com,findaport.com,fireani.me,first-law.com,flakehub.com,fluxaiimagegenerator.com,focus-entmt.com,food52.com,form3.tech,fvd.nl,garbanzo.io,gauss.hr,glasp.co,glideapps.com,goafricaonline.com,goflink.com,greenmatch.co.uk,ground.news,gurusup.com,haproxy.com,hendy.co.uk,hrt.hr,icecat.biz,ideo.com,idprotect.trendmicro.com,inewi.pl,institute.global,institutoaocp.org.br,interdiscount.ch,invezz.com,iotworldtoday.com,ipon.hu,issf-sports.org,jdoodle.com,jimejinak.cz,jobicon.pracuj.pl,jobyaviation.com,kanobu.ru,keeb-finder.com,klipy.com,kode.diy,kyero.com,licenseglobal.com,liverpool.com.mx,lorde.co.nz,lounges.tv,luqee.net,madlifes.com,majorfood.com,makeship.com,mashiach-tech-build.com,matkakeisari.fi,mclarenstore.com,medimagazin.com.tr,mein-apothekenmanager.de,meyka.com,mintegral.com,mitec.net,mod.gov.ua,moises.ai,mybricklog.com,mynrma.com.au,nanobananas.ai,nationalprivacytest.org,nbg.gov.ge,nedicom.ru,newschecker.in,nigged.com,nis2vision.eu,nitronationworldtour.com,npistanbul.com,ntv.com.tr,numerologist.com,oberlo.com,oko.press,oldspitalfieldsmarket.com,onsk.no,opening-hours.today,parqet.com,payplus.co.il,penger.no,peoplematters.in,pepeporn.com,peppagame.com,perille.fi,pimax.com,podsqueeze.com,pornermates.com,postgrespro.ru,precysil.com,prettylittlething.com,pricempire.com,prime-bulk.com,procrosshairs.com,productpine.com,prographers.com,propello.bike,propelmusic.co.nz,publicsquare.com,puma.com,pump.fun,qogita.com,qr.nspk.ru,quartoideal.com,qwertee.com,qwickbirr.com,ranzijn.nl,raport.pse.pl,redcross.ee,regiojet.at,regiojet.com,regiojet.de,regiojet.hu,regiojet.pl,regiojet.sk,regiojet.ua,regiojethotels.at,regiojethotels.com,remarkable.com,runmercury.com,runtimewire.com,secalerts.co,selfstock.com,shakuro.com,shopflavcity.com,sistic.com.sg,sitecore.com,skinsrestorer.net,skrtica.hr,skyfi.com,skynet.ru,sleep.me,slimsaas.com,smarticket.co.il,smartthingsfind.samsung.com,snoop.app,soniox.com,splav.ru,spletnik.ru,spotlighttheatres.com,ssrchat.com,standwithcrypto.org,startuphub.ai,stopkillingtheinternet.com,store.ligonier.org,store.playsum.live,streamawards.de,streamusk.com,stylesandpartners.com,suchef.co.il,summitward.com,surnamedb.com,symphony.is,synapse.patsnap.com,tekninen.fi,telescoped.com,teltonika-gps.com,teltonika-networks.com,tempgbox.net,temporal.io,thehappytoolbox.com,thewinner.co.il,threatlandscape.io,tierschutzverein-muenchen.de,tina.io,tinybird.co,trixit.cz,truthsocial.com,tweetyai.com,twitchcon.com,uc.pt,unikriviera.com.br,unox.com,vantilburgonline.nl,vaultcinemas.co.uk,vegetology.com,veryfront.com,voyageai.com,wcareviews.com,wizzair.com,wyylde.com,yunexpress.com,zehut.org.il,zubi.swiss##.bottom-0.fixed
     → |1password.com##.bottom-0.fixed
     → |70mai.com##.bottom-0.fixed
     → |99app.com##.bottom-0.fixed
@@ -247310,6 +247272,7 @@
     → |remarkable.com##.bottom-0.fixed
     → |runmercury.com##.bottom-0.fixed
     → |runtimewire.com##.bottom-0.fixed
+    → |secalerts.co##.bottom-0.fixed
     → |selfstock.com##.bottom-0.fixed
     → |shakuro.com##.bottom-0.fixed
     → |shopflavcity.com##.bottom-0.fixed
@@ -253245,8 +253208,8 @@
 🚫 去掉注释行: #
 🚫 去掉注释行: # For more information about this list, see: https://pgl.yoyo.org/adservers/
 🚫 去掉注释行: # ----
-🚫 去掉注释行: # last updated:           Thu, 03 Dec 2026 09:24:03 GMT
-🚫 去掉注释行: # entries:                3574
+🚫 去掉注释行: # last updated:           Sat, 05 Dec 2026 00:37:09 GMT
+🚫 去掉注释行: # entries:                3575
 🚫 去掉注释行: # format:                 hosts (hosts -- in hosts file format)
 🚫 去掉注释行: # credits:                Peter Lowe - pgl@yoyo.org - https://pgl.yoyo.org/ - https://twitter.com/pgl
 🚫 去掉注释行: # this URL:               https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext
@@ -253256,6 +253219,7 @@
 🚫 去掉注释行: # malicious c2 domains::  https://domainintelligence.uk/
 🚫 去掉注释行: #
 🚫 去掉注释行: # start date:    Fri, 06 Jun 2003 00:00:00
+✅ HOSTS 转换: 127.0.0.1 1-1ads.com → |1-1ads.com^
 ✅ HOSTS 转换: 127.0.0.1 101com.com → |101com.com^
 ✅ HOSTS 转换: 127.0.0.1 180hits.de → |180hits.de^
 ✅ HOSTS 转换: 127.0.0.1 180searchassistant.com → |180searchassistant.com^
