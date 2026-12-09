@@ -3,7 +3,7 @@
 🚫 去掉注释行: ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 🚫 去掉注释行: ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 🚫 去掉注释行: ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-🚫 去掉注释行: ! Last modified: 2026-12-08T16:11:03.047Z
+🚫 去掉注释行: ! Last modified: 2026-12-09T02:13:13.617Z
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Compiled by @adguard/hostlist-compiler v2.1.0
 🚫 去掉注释行: !
@@ -1430,6 +1430,8 @@
 🚫 去掉注释行: ! Source name: Exception rules
 🚫 去掉注释行: ! Source: Filters/exceptions.txt
 🚫 去掉注释行: !
+🚫 去掉注释行: ! https://github.com/AdguardTeam/AdguardFilters/issues/248403
+🚫 去掉注释行: ! Blocked by CNAME actonsoftware.com
 🚫 去掉注释行: ! https://github.com/AdguardTeam/AdGuardSDNSFilter/issues/2134
 🚫 去掉注释行: ! https://github.com/AdguardTeam/AdGuardSDNSFilter/issues/2128
 🚫 去掉注释行: ! Blocked by CNAME data.adobedc.net
@@ -1679,10 +1681,10 @@
 🚫 去掉注释行: !!!note! If you are using "AdGuard", please load https://anti-ad.net/adguard.txt
 🚫 去掉注释行: !!!This list only applies to "AdGuard Home".
 🚫 去掉注释行: !Total lines: 96340
-🚫 去掉注释行: ! Checksum: dTvPDoiFTDO6iJjqxTQoQQ
-🚫 去掉注释行: ! Version: 202612081642
+🚫 去掉注释行: ! Checksum: ADbV+mV6ZytTSYGZzfgWdQ
+🚫 去掉注释行: ! Version: 202612090202
 🚫 去掉注释行: ! Title: EasyList
-🚫 去掉注释行: ! Last modified: 08 Dec 2026 16:42 UTC
+🚫 去掉注释行: ! Last modified: 09 Dec 2026 02:02 UTC
 🚫 去掉注释行: ! Expires: 1 hours (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! Licence: https://easylist.to/pages/licence.html
@@ -17772,6 +17774,9 @@
 ✅ 多域名拆分: irishpost.com,theweekendsun.co.nz##.add-block
     → |irishpost.com##.add-block
     → |theweekendsun.co.nz##.add-block
+✅ 多域名拆分: arynews.tv,ians.in##.add-inner
+    → |arynews.tv##.add-inner
+    → |ians.in##.add-inner
 ✅ 多域名拆分: brandingmag.com,khaleejtimes.com##.add-wrap
     → |brandingmag.com##.add-wrap
     → |khaleejtimes.com##.add-wrap
@@ -18646,6 +18651,9 @@
     → |haitiantimes.com##.below-header-widgets
     → |renonr.com##.below-header-widgets
     → |wyofile.com##.below-header-widgets
+✅ 多域名拆分: gamesradar.com,pcgamer.com##.bf-banner
+    → |gamesradar.com##.bf-banner
+    → |pcgamer.com##.bf-banner
 ✅ 多域名拆分: charlieintel.com,dexerto.com##.bg-neutral-grey-4.items-center
     → |charlieintel.com##.bg-neutral-grey-4.items-center
     → |dexerto.com##.bg-neutral-grey-4.items-center
@@ -25431,10 +25439,10 @@
 🚫 去掉注释行: ! xhamster
 🚫 去掉注释行: ! Anti-Adblock
 🚫 去掉注释行: ! *** easylist:easylist_adult/adult_allowlist_popup.txt ***
-🚫 去掉注释行: ! Checksum: WycSQfE8KNxbEArYpMMBiQ
-🚫 去掉注释行: ! Version: 202612081642
+🚫 去掉注释行: ! Checksum: aW7uajIgN0hmY+kO95HBfg
+🚫 去掉注释行: ! Version: 202612090202
 🚫 去掉注释行: ! Title: EasyList China
-🚫 去掉注释行: ! Last modified: 08 Dec 2026 16:42 UTC
+🚫 去掉注释行: ! Last modified: 09 Dec 2026 02:02 UTC
 🚫 去掉注释行: ! Expires: 1 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://github.com/easylist/easylistchina/
 🚫 去掉注释行: !
@@ -28785,10 +28793,10 @@
 🚫 去掉注释行: !-------------------------------Fixed EasyPrivacy-----------------------------!
 🚫 去掉注释行: !---------------------------------Temporary-----------------------------------!
 🚫 去掉注释行: !----------------------------------The End------------------------------------!
-🚫 去掉注释行: ! Checksum: jmqrsdgSiS3uqr4YIbKlqw
-🚫 去掉注释行: ! Version: 202612081642
+🚫 去掉注释行: ! Checksum: S1YKZCLzIVLSZD4Iw6u5ow
+🚫 去掉注释行: ! Version: 202612090202
 🚫 去掉注释行: ! Title: EasyPrivacy
-🚫 去掉注释行: ! Last modified: 08 Dec 2026 16:42 UTC
+🚫 去掉注释行: ! Last modified: 09 Dec 2026 02:02 UTC
 🚫 去掉注释行: ! Expires: 1 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! Licence: https://easylist.to/pages/licence.html
@@ -29469,11 +29477,11 @@
 🚫 去掉注释行: !
 🚫 去掉注释行: !---------- Anti-Adblock ----------
 🚫 去掉注释行: !
-🚫 去掉注释行: ! Version: 202612081638
+🚫 去掉注释行: ! Version: 202612090208
 🚫 去掉注释行: ! Title: EasyList
-🚫 去掉注释行: ! Last modified: 08 Dec 2026 16:38 UTC
+🚫 去掉注释行: ! Last modified: 09 Dec 2026 02:08 UTC
 🚫 去掉注释行: ! Expires: 4 days (update frequency)
-🚫 去掉注释行: ! Commit: 9f0219a7ff7e4ded235d5b5834832f679cd85c74
+🚫 去掉注释行: ! Commit: 204e638eac6cade1867198cf87b4e41551576656
 🚫 去掉注释行: ! *** easylist:template_header.txt ***
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Please report any unblocked adverts or problems
@@ -45572,6 +45580,9 @@
 ✅ 多域名拆分: irishpost.com,theweekendsun.co.nz##.add-block
     → |irishpost.com##.add-block
     → |theweekendsun.co.nz##.add-block
+✅ 多域名拆分: arynews.tv,ians.in##.add-inner
+    → |arynews.tv##.add-inner
+    → |ians.in##.add-inner
 ✅ 多域名拆分: brandingmag.com,khaleejtimes.com##.add-wrap
     → |brandingmag.com##.add-wrap
     → |khaleejtimes.com##.add-wrap
@@ -46446,6 +46457,9 @@
     → |haitiantimes.com##.below-header-widgets
     → |renonr.com##.below-header-widgets
     → |wyofile.com##.below-header-widgets
+✅ 多域名拆分: gamesradar.com,pcgamer.com##.bf-banner
+    → |gamesradar.com##.bf-banner
+    → |pcgamer.com##.bf-banner
 ✅ 多域名拆分: charlieintel.com,dexerto.com##.bg-neutral-grey-4.items-center
     → |charlieintel.com##.bg-neutral-grey-4.items-center
     → |dexerto.com##.bg-neutral-grey-4.items-center
@@ -53257,11 +53271,11 @@
 🚫 去掉注释行: ! xhamster
 🚫 去掉注释行: ! Anti-Adblock
 🚫 去掉注释行: ! *** easylist:easylist_adult/adult_allowlist_popup.txt ***
-🚫 去掉注释行: ! Version: 202612081638
+🚫 去掉注释行: ! Version: 202612090208
 🚫 去掉注释行: ! Title: Fanboy's Social Blocking List
-🚫 去掉注释行: ! Last modified: 08 Dec 2026 16:38 UTC
+🚫 去掉注释行: ! Last modified: 09 Dec 2026 02:08 UTC
 🚫 去掉注释行: ! Expires: 4 days (update frequency)
-🚫 去掉注释行: ! Commit: 9f0219a7ff7e4ded235d5b5834832f679cd85c74
+🚫 去掉注释行: ! Commit: 204e638eac6cade1867198cf87b4e41551576656
 🚫 去掉注释行: ! *** easylist:template_header.txt ***
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Please report any unblocked adverts or problems
@@ -69690,10 +69704,10 @@
 🚫 去掉注释行: ! Issues: https://github.com/hagezi/dns-blocklists/issues
 🚫 去掉注释行: ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 🚫 去掉注释行: ! Expires: 8 hours
-🚫 去掉注释行: ! Last modified: 08 Dec 2026 15:01 UTC
-🚫 去掉注释行: ! Version: 2026.1208.1501.55
+🚫 去掉注释行: ! Last modified: 08 Dec 2026 23:01 UTC
+🚫 去掉注释行: ! Version: 2026.1208.2301.46
 🚫 去掉注释行: ! Syntax: AdBlock
-🚫 去掉注释行: ! Number of entries: 88446
+🚫 去掉注释行: ! Number of entries: 88429
 🚫 去掉注释行: !
 🚫 去掉注释行: !Title: anti-AD for AdGuard
 🚫 去掉注释行: !Version: 20261208060944081097939
@@ -69714,8 +69728,8 @@
 🚫 去掉注释行: !Homepage: https://github.com/REIJI007/Adblock-Rule-Collection
 🚫 去掉注释行: !LICENSE1: https://github.com/REIJI007/Adblock-Rule-Collection/blob/main/LICENSE-GPL%203.0
 🚫 去掉注释行: !LICENSE2: https://github.com/REIJI007/Adblock-Rule-Collection/blob/main/LICENSE-CC-BY-NC-SA%204.0
-🚫 去掉注释行: !Generated: 2026-12-09 00:14:38 +08
-🚫 去掉注释行: !RuleCount: 941666
+🚫 去掉注释行: !Generated: 2026-12-09 09:59:18 +08
+🚫 去掉注释行: !RuleCount: 941973
 🚫 去掉注释行: # Title: StevenBlack/hosts
 🚫 去掉注释行: #
 🚫 去掉注释行: # This hosts file is a merged collection of hosts from reputable sources,
@@ -154615,10 +154629,10 @@
 🚫 去掉注释行: ! Blocked domains: 8480
 🚫 去掉注释行: ! unBlocked domains: 16
 🚫 去掉注释行: !
-🚫 去掉注释行: ! Checksum: /StQtAei9qlFlx/PHmRr3w
-🚫 去掉注释行: ! Version: 202612081200
+🚫 去掉注释行: ! Checksum: GGmLncXYFCuQoFdi+hBUNw
+🚫 去掉注释行: ! Version: 202612090100
 🚫 去掉注释行: ! Title: Fanboy's Annoyance List
-🚫 去掉注释行: ! Last modified: 2026-12-08 12:00 UTC
+🚫 去掉注释行: ! Last modified: 2026-12-09 01:00 UTC
 🚫 去掉注释行: ! Expires: 9 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! License: http://creativecommons.org/licenses/by/3.0/
