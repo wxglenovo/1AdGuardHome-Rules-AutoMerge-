@@ -3,7 +3,7 @@
 🚫 去掉注释行: ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 🚫 去掉注释行: ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 🚫 去掉注释行: ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-🚫 去掉注释行: ! Last modified: 2026-12-11T10:11:11.815Z
+🚫 去掉注释行: ! Last modified: 2026-12-12T02:14:48.198Z
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Compiled by @adguard/hostlist-compiler v2.1.0
 🚫 去掉注释行: !
@@ -1681,10 +1681,10 @@
 🚫 去掉注释行: !!!note! If you are using "AdGuard", please load https://anti-ad.net/adguard.txt
 🚫 去掉注释行: !!!This list only applies to "AdGuard Home".
 🚫 去掉注释行: !Total lines: 97411
-🚫 去掉注释行: ! Checksum: 1FLGw5YcjjjpHoan3d7wuA
-🚫 去掉注释行: ! Version: 202612111042
+🚫 去掉注释行: ! Checksum: E5klv9g9XYwcldvz8UNfeA
+🚫 去掉注释行: ! Version: 202612120342
 🚫 去掉注释行: ! Title: EasyList
-🚫 去掉注释行: ! Last modified: 11 Dec 2026 10:42 UTC
+🚫 去掉注释行: ! Last modified: 12 Dec 2026 03:42 UTC
 🚫 去掉注释行: ! Expires: 1 hours (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! Licence: https://easylist.to/pages/licence.html
@@ -6508,7 +6508,6 @@
 🚫 去掉注释行: ##.ad-box1
 🚫 去掉注释行: ##.ad-box2
 🚫 去掉注释行: ##.ad-box3
-🚫 去掉注释行: ##.ad-box:not(#ad-banner):not(:empty)
 🚫 去掉注释行: ##.ad-box_h
 🚫 去掉注释行: ##.ad-boxamp-wrapper
 🚫 去掉注释行: ##.ad-boxbottom
@@ -14963,7 +14962,6 @@
 🚫 去掉注释行: ! baits
 🚫 去掉注释行: ###ads_top:not(a)
 🚫 去掉注释行: ##.Ad-Container:not(.adsbygoogle)
-🚫 去掉注释行: ##.ad-area:not(.text-ad)
 🚫 去掉注释行: ##.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
 🚫 去掉注释行: ##.ad_box:not(.text-ad)
 🚫 去掉注释行: ##.ads_container:not(.text-ad)
@@ -15471,18 +15469,10 @@
     → |shutterbug.com##topbannerad
     → |soundandvision.com##topbannerad
     → |stereophile.com#@##topbannerad
-✅ 多域名拆分: job.inshokuten.com,netmile.co.jp#@#.ad-area:not(.text-ad)
-    → |job.inshokuten.com#@#.ad-area:not(.text-ad)
-    → |netmile.co.jp#@#.ad-area:not(.text-ad)
 ✅ 多域名拆分: kincho.co.jp,niji-gazo.com,videosad.net#@#.ad-block
     → |kincho.co.jp#@#.ad-block
     → |niji-gazo.com#@#.ad-block
     → |videosad.net#@#.ad-block
-✅ 多域名拆分: job.inshokuten.com,sexgr.net,webbtelescope.org,websaver.ca#@#.ad-box:not(#ad-banner):not(:empty)
-    → |job.inshokuten.com#@#.ad-box:not(#ad-banner):not(:empty)
-    → |sexgr.net#@#.ad-box:not(#ad-banner):not(:empty)
-    → |webbtelescope.org#@#.ad-box:not(#ad-banner):not(:empty)
-    → |websaver.ca#@#.ad-box:not(#ad-banner):not(:empty)
 ✅ 多域名拆分: dbook.docomo.ne.jp,dmagazine.docomo.ne.jp#@#.ad-button
     → |dbook.docomo.ne.jp#@#.ad-button
     → |dmagazine.docomo.ne.jp#@#.ad-button
@@ -25446,10 +25436,10 @@
 🚫 去掉注释行: ! xhamster
 🚫 去掉注释行: ! Anti-Adblock
 🚫 去掉注释行: ! *** easylist:easylist_adult/adult_allowlist_popup.txt ***
-🚫 去掉注释行: ! Checksum: J5iDCJ+06S61BVcFilQirQ
-🚫 去掉注释行: ! Version: 202612111042
+🚫 去掉注释行: ! Checksum: XoGNRhWe17rDF8+V1hrovg
+🚫 去掉注释行: ! Version: 202612120351
 🚫 去掉注释行: ! Title: EasyList China
-🚫 去掉注释行: ! Last modified: 11 Dec 2026 10:42 UTC
+🚫 去掉注释行: ! Last modified: 12 Dec 2026 03:51 UTC
 🚫 去掉注释行: ! Expires: 1 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://github.com/easylist/easylistchina/
 🚫 去掉注释行: !
@@ -28800,10 +28790,10 @@
 🚫 去掉注释行: !-------------------------------Fixed EasyPrivacy-----------------------------!
 🚫 去掉注释行: !---------------------------------Temporary-----------------------------------!
 🚫 去掉注释行: !----------------------------------The End------------------------------------!
-🚫 去掉注释行: ! Checksum: Z6hkeJMVT9URSyLoMtFrnA
-🚫 去掉注释行: ! Version: 202612111042
+🚫 去掉注释行: ! Checksum: jCRsOiTTNxCCjthYTvOauw
+🚫 去掉注释行: ! Version: 202612120351
 🚫 去掉注释行: ! Title: EasyPrivacy
-🚫 去掉注释行: ! Last modified: 11 Dec 2026 10:42 UTC
+🚫 去掉注释行: ! Last modified: 12 Dec 2026 03:51 UTC
 🚫 去掉注释行: ! Expires: 1 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! Licence: https://easylist.to/pages/licence.html
@@ -29484,11 +29474,11 @@
 🚫 去掉注释行: !
 🚫 去掉注释行: !---------- Anti-Adblock ----------
 🚫 去掉注释行: !
-🚫 去掉注释行: ! Version: 202612111050
+🚫 去掉注释行: ! Version: 202612120348
 🚫 去掉注释行: ! Title: EasyList
-🚫 去掉注释行: ! Last modified: 11 Dec 2026 10:50 UTC
+🚫 去掉注释行: ! Last modified: 12 Dec 2026 03:48 UTC
 🚫 去掉注释行: ! Expires: 4 days (update frequency)
-🚫 去掉注释行: ! Commit: 79fc5a197e264e0788b7c4b7761780a7fb2e2472
+🚫 去掉注释行: ! Commit: dfe9c4979e53f915ac2db7dc49a72be1962d642f
 🚫 去掉注释行: ! *** easylist:template_header.txt ***
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Please report any unblocked adverts or problems
@@ -34315,7 +34305,6 @@
 🚫 去掉注释行: ##.ad-box1
 🚫 去掉注释行: ##.ad-box2
 🚫 去掉注释行: ##.ad-box3
-🚫 去掉注释行: ##.ad-box:not(#ad-banner):not(:empty)
 🚫 去掉注释行: ##.ad-box_h
 🚫 去掉注释行: ##.ad-boxamp-wrapper
 🚫 去掉注释行: ##.ad-boxbottom
@@ -42770,7 +42759,6 @@
 🚫 去掉注释行: ! baits
 🚫 去掉注释行: ###ads_top:not(a)
 🚫 去掉注释行: ##.Ad-Container:not(.adsbygoogle)
-🚫 去掉注释行: ##.ad-area:not(.text-ad)
 🚫 去掉注释行: ##.ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)
 🚫 去掉注释行: ##.ad_box:not(.text-ad)
 🚫 去掉注释行: ##.ads_container:not(.text-ad)
@@ -43279,18 +43267,10 @@
     → |shutterbug.com##topbannerad
     → |soundandvision.com##topbannerad
     → |stereophile.com#@##topbannerad
-✅ 多域名拆分: job.inshokuten.com,netmile.co.jp#@#.ad-area:not(.text-ad)
-    → |job.inshokuten.com#@#.ad-area:not(.text-ad)
-    → |netmile.co.jp#@#.ad-area:not(.text-ad)
 ✅ 多域名拆分: kincho.co.jp,niji-gazo.com,videosad.net#@#.ad-block
     → |kincho.co.jp#@#.ad-block
     → |niji-gazo.com#@#.ad-block
     → |videosad.net#@#.ad-block
-✅ 多域名拆分: job.inshokuten.com,sexgr.net,webbtelescope.org,websaver.ca#@#.ad-box:not(#ad-banner):not(:empty)
-    → |job.inshokuten.com#@#.ad-box:not(#ad-banner):not(:empty)
-    → |sexgr.net#@#.ad-box:not(#ad-banner):not(:empty)
-    → |webbtelescope.org#@#.ad-box:not(#ad-banner):not(:empty)
-    → |websaver.ca#@#.ad-box:not(#ad-banner):not(:empty)
 ✅ 多域名拆分: dbook.docomo.ne.jp,dmagazine.docomo.ne.jp#@#.ad-button
     → |dbook.docomo.ne.jp#@#.ad-button
     → |dmagazine.docomo.ne.jp#@#.ad-button
@@ -53285,11 +53265,11 @@
 🚫 去掉注释行: ! xhamster
 🚫 去掉注释行: ! Anti-Adblock
 🚫 去掉注释行: ! *** easylist:easylist_adult/adult_allowlist_popup.txt ***
-🚫 去掉注释行: ! Version: 202612111050
+🚫 去掉注释行: ! Version: 202612120348
 🚫 去掉注释行: ! Title: Fanboy's Social Blocking List
-🚫 去掉注释行: ! Last modified: 11 Dec 2026 10:50 UTC
+🚫 去掉注释行: ! Last modified: 12 Dec 2026 03:48 UTC
 🚫 去掉注释行: ! Expires: 4 days (update frequency)
-🚫 去掉注释行: ! Commit: 79fc5a197e264e0788b7c4b7761780a7fb2e2472
+🚫 去掉注释行: ! Commit: dfe9c4979e53f915ac2db7dc49a72be1962d642f
 🚫 去掉注释行: ! *** easylist:template_header.txt ***
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Please report any unblocked adverts or problems
@@ -69718,10 +69698,10 @@
 🚫 去掉注释行: ! Issues: https://github.com/hagezi/dns-blocklists/issues
 🚫 去掉注释行: ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 🚫 去掉注释行: ! Expires: 8 hours
-🚫 去掉注释行: ! Last modified: 11 Dec 2026 07:45 UTC
-🚫 去掉注释行: ! Version: 2026.1211.0745.51
+🚫 去掉注释行: ! Last modified: 12 Dec 2026 03:01 UTC
+🚫 去掉注释行: ! Version: 2026.1212.0301.57
 🚫 去掉注释行: ! Syntax: AdBlock
-🚫 去掉注释行: ! Number of entries: 90546
+🚫 去掉注释行: ! Number of entries: 90500
 🚫 去掉注释行: !
 🚫 去掉注释行: !Title: anti-AD for AdGuard
 🚫 去掉注释行: !Version: 20261211091904947429170
@@ -161714,10 +161694,10 @@
 🚫 去掉注释行: ! Blocked domains: 8480
 🚫 去掉注释行: ! unBlocked domains: 16
 🚫 去掉注释行: !
-🚫 去掉注释行: ! Checksum: BG0938h/EYMn8Pdyh5Op4Q
-🚫 去掉注释行: ! Version: 202612110835
+🚫 去掉注释行: ! Checksum: IUjVk4ASPRbjcHm31n3HdA
+🚫 去掉注释行: ! Version: 202612120035
 🚫 去掉注释行: ! Title: Fanboy's Annoyance List
-🚫 去掉注释行: ! Last modified: 2026-12-11 08:35 UTC
+🚫 去掉注释行: ! Last modified: 2026-12-12 00:35 UTC
 🚫 去掉注释行: ! Expires: 9 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! License: http://creativecommons.org/licenses/by/3.0/
@@ -212867,7 +212847,7 @@
     → |tsohost.com##body,html:style(height: auto !important; overflow: auto !important)
     → |wildwestdomains.com##body,html:style(height: auto !important; overflow: auto !important)
 🚫 去掉注释行: !! .mfp-wrap/.mfp-bg
-✅ 多域名拆分: 3di.it,altor.ws,archeologiapreventiva.com,atleticariccardi.it,ausbildung-weltweit.de,axa-im-usa.com,axa-im.co.uk,axa-im.com,axa-im.com.sg,axa-im.de,axa-im.fr,axa-im.it,blauesaenger.de,bne-portal.de,bund.de,bvp.ie,capsugel.com,casius.be,cavanmonaghansciencefestival.ie,chalkandnotch.com,cwanylis.pl,decolight.gr,deutschlandstipendium.de,dshi-otradnoe.ru,duesselraum.de,e-businessconsulting.it,elortzabotika.com,erkanlitatilkoyu.com,fastdeal.pl,fight-academy.eu,foma.cz,foodex.fr,gmc-media.com,gtv.com.pl,guiral.es,juchheim-methode.de,juliaestetica.com,kazi-tani.com,labrit.es,lhv.ee,martinsbrunn.it,mecos.es,minihof-liebau.at,nalgeneiberia.com,nest34.com,nfz-lodz.pl,ofpr.info,onlinecourses.ooo,orange-immobilien.de,passau.de,piratescove.ie,pizza-diana.de,poettinger.at,polizei.de,primaria-soldanu.ro,pro-doma.cz,schleswig-holstein.de,schulzmuseum.org,skm.pkp.pl,smartclinic.hu,solymarhoteles.bookinweb.es,tehamatech.com,terre-emerse.it,traffiq.de,travebook.net,verfassungsschutz.de,webonallestimenti.it,wir-sind-bund.de,xn--bafg-7qa.de,zkbs-online.de##.mfp-bg
+✅ 多域名拆分: 3di.it,altor.ws,archeologiapreventiva.com,atleticariccardi.it,ausbildung-weltweit.de,axa-im-usa.com,axa-im.co.uk,axa-im.com,axa-im.com.sg,axa-im.de,axa-im.fr,axa-im.it,blauesaenger.de,bne-portal.de,bund.de,bvp.ie,capsugel.com,casius.be,cavanmonaghansciencefestival.ie,chalkandnotch.com,cwanylis.pl,decolight.gr,deutschlandstipendium.de,dshi-otradnoe.ru,duesselraum.de,e-businessconsulting.it,elortzabotika.com,erkanlitatilkoyu.com,fastdeal.pl,fight-academy.eu,foma.cz,foodex.fr,gmc-media.com,gtv.com.pl,guiral.es,juchheim-methode.de,juliaestetica.com,kazi-tani.com,kinoundco.de,labrit.es,lhv.ee,martinsbrunn.it,mecos.es,minihof-liebau.at,nalgeneiberia.com,nest34.com,nfz-lodz.pl,ofpr.info,onlinecourses.ooo,orange-immobilien.de,passau.de,piratescove.ie,pizza-diana.de,poettinger.at,polizei.de,primaria-soldanu.ro,pro-doma.cz,schleswig-holstein.de,schulzmuseum.org,skm.pkp.pl,smartclinic.hu,solymarhoteles.bookinweb.es,tehamatech.com,terre-emerse.it,traffiq.de,travebook.net,verfassungsschutz.de,webonallestimenti.it,wir-sind-bund.de,xn--bafg-7qa.de,zkbs-online.de##.mfp-bg
     → |3di.it##.mfp-bg
     → |altor.ws##.mfp-bg
     → |archeologiapreventiva.com##.mfp-bg
@@ -212906,6 +212886,7 @@
     → |juchheim-methode.de##.mfp-bg
     → |juliaestetica.com##.mfp-bg
     → |kazi-tani.com##.mfp-bg
+    → |kinoundco.de##.mfp-bg
     → |labrit.es##.mfp-bg
     → |lhv.ee##.mfp-bg
     → |martinsbrunn.it##.mfp-bg
@@ -212938,7 +212919,7 @@
     → |wir-sind-bund.de##.mfp-bg
     → |xn--bafg-7qa.de##.mfp-bg
     → |zkbs-online.de##.mfp-bg
-✅ 多域名拆分: 3di.it,altor.ws,archeologiapreventiva.com,atleticariccardi.it,ausbildung-weltweit.de,axa-im-usa.com,axa-im.co.uk,axa-im.com,axa-im.com.sg,axa-im.de,axa-im.fr,axa-im.it,blauesaenger.de,bne-portal.de,bund.de,bvp.ie,capsugel.com,casius.be,cavanmonaghansciencefestival.ie,chalkandnotch.com,cwanylis.pl,decolight.gr,deutschlandstipendium.de,dshi-otradnoe.ru,duesselraum.de,e-businessconsulting.it,elortzabotika.com,erkanlitatilkoyu.com,fastdeal.pl,fight-academy.eu,foma.cz,foodex.fr,gmc-media.com,gtv.com.pl,guiral.es,juchheim-methode.de,juliaestetica.com,kazi-tani.com,labrit.es,lhv.ee,martinsbrunn.it,mecos.es,minihof-liebau.at,nalgeneiberia.com,nest34.com,nfz-lodz.pl,ofpr.info,onlinecourses.ooo,orange-immobilien.de,passau.de,piratescove.ie,pizza-diana.de,poettinger.at,polizei.de,primaria-soldanu.ro,pro-doma.cz,schleswig-holstein.de,schulzmuseum.org,skm.pkp.pl,smartclinic.hu,solymarhoteles.bookinweb.es,tehamatech.com,terre-emerse.it,traffiq.de,travebook.net,verfassungsschutz.de,webonallestimenti.it,wir-sind-bund.de,xn--bafg-7qa.de,zkbs-online.de##.mfp-wrap
+✅ 多域名拆分: 3di.it,altor.ws,archeologiapreventiva.com,atleticariccardi.it,ausbildung-weltweit.de,axa-im-usa.com,axa-im.co.uk,axa-im.com,axa-im.com.sg,axa-im.de,axa-im.fr,axa-im.it,blauesaenger.de,bne-portal.de,bund.de,bvp.ie,capsugel.com,casius.be,cavanmonaghansciencefestival.ie,chalkandnotch.com,cwanylis.pl,decolight.gr,deutschlandstipendium.de,dshi-otradnoe.ru,duesselraum.de,e-businessconsulting.it,elortzabotika.com,erkanlitatilkoyu.com,fastdeal.pl,fight-academy.eu,foma.cz,foodex.fr,gmc-media.com,gtv.com.pl,guiral.es,juchheim-methode.de,juliaestetica.com,kazi-tani.com,kinoundco.de,labrit.es,lhv.ee,martinsbrunn.it,mecos.es,minihof-liebau.at,nalgeneiberia.com,nest34.com,nfz-lodz.pl,ofpr.info,onlinecourses.ooo,orange-immobilien.de,passau.de,piratescove.ie,pizza-diana.de,poettinger.at,polizei.de,primaria-soldanu.ro,pro-doma.cz,schleswig-holstein.de,schulzmuseum.org,skm.pkp.pl,smartclinic.hu,solymarhoteles.bookinweb.es,tehamatech.com,terre-emerse.it,traffiq.de,travebook.net,verfassungsschutz.de,webonallestimenti.it,wir-sind-bund.de,xn--bafg-7qa.de,zkbs-online.de##.mfp-wrap
     → |3di.it##.mfp-wrap
     → |altor.ws##.mfp-wrap
     → |archeologiapreventiva.com##.mfp-wrap
@@ -212977,6 +212958,7 @@
     → |juchheim-methode.de##.mfp-wrap
     → |juliaestetica.com##.mfp-wrap
     → |kazi-tani.com##.mfp-wrap
+    → |kinoundco.de##.mfp-wrap
     → |labrit.es##.mfp-wrap
     → |lhv.ee##.mfp-wrap
     → |martinsbrunn.it##.mfp-wrap
@@ -213009,7 +212991,7 @@
     → |wir-sind-bund.de##.mfp-wrap
     → |xn--bafg-7qa.de##.mfp-wrap
     → |zkbs-online.de##.mfp-wrap
-✅ 多域名拆分: 3di.it,altor.ws,archeologiapreventiva.com,atleticariccardi.it,ausbildung-weltweit.de,axa-im-usa.com,axa-im.co.uk,axa-im.com,axa-im.com.sg,axa-im.de,axa-im.fr,axa-im.it,blauesaenger.de,bne-portal.de,bund.de,bvp.ie,capsugel.com,casius.be,cavanmonaghansciencefestival.ie,chalkandnotch.com,cwanylis.pl,decolight.gr,deutschlandstipendium.de,dshi-otradnoe.ru,duesselraum.de,e-businessconsulting.it,elortzabotika.com,erkanlitatilkoyu.com,fastdeal.pl,fight-academy.eu,foma.cz,foodex.fr,gmc-media.com,gtv.com.pl,guiral.es,juchheim-methode.de,juliaestetica.com,kazi-tani.com,labrit.es,lhv.ee,martinsbrunn.it,mecos.es,minihof-liebau.at,nalgeneiberia.com,nest34.com,nfz-lodz.pl,ofpr.info,onlinecourses.ooo,orange-immobilien.de,passau.de,piratescove.ie,pizza-diana.de,poettinger.at,polizei.de,primaria-soldanu.ro,pro-doma.cz,schleswig-holstein.de,schulzmuseum.org,skm.pkp.pl,smartclinic.hu,solymarhoteles.bookinweb.es,tehamatech.com,terre-emerse.it,traffiq.de,travebook.net,verfassungsschutz.de,webonallestimenti.it,wir-sind-bund.de,xn--bafg-7qa.de,zkbs-online.de##body,html:style(overflow: auto !important; position: initial !important;)
+✅ 多域名拆分: 3di.it,altor.ws,archeologiapreventiva.com,atleticariccardi.it,ausbildung-weltweit.de,axa-im-usa.com,axa-im.co.uk,axa-im.com,axa-im.com.sg,axa-im.de,axa-im.fr,axa-im.it,blauesaenger.de,bne-portal.de,bund.de,bvp.ie,capsugel.com,casius.be,cavanmonaghansciencefestival.ie,chalkandnotch.com,cwanylis.pl,decolight.gr,deutschlandstipendium.de,dshi-otradnoe.ru,duesselraum.de,e-businessconsulting.it,elortzabotika.com,erkanlitatilkoyu.com,fastdeal.pl,fight-academy.eu,foma.cz,foodex.fr,gmc-media.com,gtv.com.pl,guiral.es,juchheim-methode.de,juliaestetica.com,kazi-tani.com,kinoundco.de,labrit.es,lhv.ee,martinsbrunn.it,mecos.es,minihof-liebau.at,nalgeneiberia.com,nest34.com,nfz-lodz.pl,ofpr.info,onlinecourses.ooo,orange-immobilien.de,passau.de,piratescove.ie,pizza-diana.de,poettinger.at,polizei.de,primaria-soldanu.ro,pro-doma.cz,schleswig-holstein.de,schulzmuseum.org,skm.pkp.pl,smartclinic.hu,solymarhoteles.bookinweb.es,tehamatech.com,terre-emerse.it,traffiq.de,travebook.net,verfassungsschutz.de,webonallestimenti.it,wir-sind-bund.de,xn--bafg-7qa.de,zkbs-online.de##body,html:style(overflow: auto !important; position: initial !important;)
     → |3di.it##body,html:style(overflow: auto !important; position: initial !important;)
     → |altor.ws##body,html:style(overflow: auto !important; position: initial !important;)
     → |archeologiapreventiva.com##body,html:style(overflow: auto !important; position: initial !important;)
@@ -213048,6 +213030,7 @@
     → |juchheim-methode.de##body,html:style(overflow: auto !important; position: initial !important;)
     → |juliaestetica.com##body,html:style(overflow: auto !important; position: initial !important;)
     → |kazi-tani.com##body,html:style(overflow: auto !important; position: initial !important;)
+    → |kinoundco.de##body,html:style(overflow: auto !important; position: initial !important;)
     → |labrit.es##body,html:style(overflow: auto !important; position: initial !important;)
     → |lhv.ee##body,html:style(overflow: auto !important; position: initial !important;)
     → |martinsbrunn.it##body,html:style(overflow: auto !important; position: initial !important;)
@@ -222759,6 +222742,15 @@
     → |nutritioncare.net##.et_bloom_popup
     → |online-tech-tips.com##.et_bloom_popup
     → |onthegotours.com##.et_bloom_popup
+✅ 多域名拆分: androidcentral.com,cyclingnews.com,nexttv.com,realhomes.com,t3.com,techradar.com,whathifi.com,whattowatch.com##.exit-intent
+    → |androidcentral.com##.exit-intent
+    → |cyclingnews.com##.exit-intent
+    → |nexttv.com##.exit-intent
+    → |realhomes.com##.exit-intent
+    → |t3.com##.exit-intent
+    → |techradar.com##.exit-intent
+    → |whathifi.com##.exit-intent
+    → |whattowatch.com##.exit-intent
 ✅ 多域名拆分: crypto-insiders.de,crypto-insiders.es,crypto-insiders.nl##.exp-newsletter
     → |crypto-insiders.de##.exp-newsletter
     → |crypto-insiders.es##.exp-newsletter
@@ -229274,9 +229266,9 @@
     → |titstvx.com##body,html:style(overflow: auto !important; position: initial !important;)
 🚫 去掉注释行: ! erome.com
 🚫 去掉注释行: ! fanboy_agegate_allowlist.txt
-🚫 去掉注释行: ! Checksum: 5y4HZj2a7LLAQHmx6bpNmQ
+🚫 去掉注释行: ! Checksum: f8YjLnUWeQtDiErN0i8chQ
 🚫 去掉注释行: ! Title: Easylist Cookie List
-🚫 去掉注释行: ! Last modified: 2026-12-11 08:35 UTC
+🚫 去掉注释行: ! Last modified: 2026-12-12 00:35 UTC
 🚫 去掉注释行: ! Expires: 9 days (update frequency)
 🚫 去掉注释行: ! License: http://creativecommons.org/licenses/by/3.0/
 🚫 去掉注释行: ! Please report any unblocked content or problems by email or in our forums
@@ -260390,10 +260382,10 @@
 🚫 去掉注释行: # For more information about this list, see: https://pgl.yoyo.org/adservers/
 🚫 去掉注释行: # ----
 🚫 去掉注释行: # last updated:           Fri, 11 Dec 2026 08:29:11 GMT
-🚫 去掉注释行: # entries:                3581
+🚫 去掉注释行: # entries:                3575
 🚫 去掉注释行: # format:                 hosts (hosts -- in hosts file format)
 🚫 去掉注释行: # credits:                Peter Lowe - pgl@yoyo.org - https://pgl.yoyo.org/ - https://twitter.com/pgl
-🚫 去掉注释行: # this URL:               https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext
+🚫 去掉注释行: # this URL:               https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&_=5
 🚫 去掉注释行: # Patreon:                https://patreon.com/blocklist
 🚫 去掉注释行: # other formats:          https://pgl.yoyo.org/adservers/formats.php
 🚫 去掉注释行: # policy:                 https://pgl.yoyo.org/adservers/policy.php
@@ -260593,7 +260585,6 @@
 ✅ HOSTS 转换: 127.0.0.1 adcel.co → |adcel.co^
 ✅ HOSTS 转换: 127.0.0.1 adcell.de → |adcell.de^
 ✅ HOSTS 转换: 127.0.0.1 adcenter.net → |adcenter.net^
-✅ HOSTS 转换: 127.0.0.1 adclick.com → |adclick.com^
 ✅ HOSTS 转换: 127.0.0.1 adclient1.tucows.com → |adclient1.tucows.com^
 ✅ HOSTS 转换: 127.0.0.1 adcolony.com → |adcolony.com^
 ✅ HOSTS 转换: 127.0.0.1 adcomplete.com → |adcomplete.com^
@@ -261073,7 +261064,6 @@
 ✅ HOSTS 转换: 127.0.0.1 adserver.pressboard.ca → |adserver.pressboard.ca^
 ✅ HOSTS 转换: 127.0.0.1 adserver.sanomawsoy.fi → |adserver.sanomawsoy.fi^
 ✅ HOSTS 转换: 127.0.0.1 adserver.sciflicks.com → |adserver.sciflicks.com^
-✅ HOSTS 转换: 127.0.0.1 adserver.scr.sk → |adserver.scr.sk^
 ✅ HOSTS 转换: 127.0.0.1 adserver.smgfiles.com → |adserver.smgfiles.com^
 ✅ HOSTS 转换: 127.0.0.1 adserver.trojaner-info.de → |adserver.trojaner-info.de^
 ✅ HOSTS 转换: 127.0.0.1 adserver.tupolska.com → |adserver.tupolska.com^
@@ -261093,6 +261083,7 @@
 ✅ HOSTS 转换: 127.0.0.1 adservingfront.com → |adservingfront.com^
 ✅ HOSTS 转换: 127.0.0.1 adservrs.com → |adservrs.com^
 ✅ HOSTS 转换: 127.0.0.1 adservrs.com.edgekey.net → |adservrs.com.edgekey.net^
+✅ HOSTS 转换: 127.0.0.1 adsfac.eu → |adsfac.eu^
 ✅ HOSTS 转换: 127.0.0.1 adsfac.net → |adsfac.net^
 ✅ HOSTS 转换: 127.0.0.1 adshrink.it → |adshrink.it^
 ✅ HOSTS 转换: 127.0.0.1 adside.com → |adside.com^
@@ -261253,7 +261244,6 @@
 ✅ HOSTS 转换: 127.0.0.1 amazingcounters.com → |amazingcounters.com^
 ✅ HOSTS 转换: 127.0.0.1 amazon-adsystem.com → |amazon-adsystem.com^
 ✅ HOSTS 转换: 127.0.0.1 americash.com → |americash.com^
-✅ HOSTS 转换: 127.0.0.1 amidsttruly.com → |amidsttruly.com^
 ✅ HOSTS 转换: 127.0.0.1 ampscamp.net → |ampscamp.net^
 ✅ HOSTS 转换: 127.0.0.1 amung.us → |amung.us^
 ✅ HOSTS 转换: 127.0.0.1 analytics-fe.digital-cloud-prem.medallia.eu → |analytics-fe.digital-cloud-prem.medallia.eu^
@@ -261619,7 +261609,6 @@
 ✅ HOSTS 转换: 127.0.0.1 cherriescare.com → |cherriescare.com^
 ✅ HOSTS 转换: 127.0.0.1 childlikecrowd.com → |childlikecrowd.com^
 ✅ HOSTS 转换: 127.0.0.1 chillingtofu.com → |chillingtofu.com^
-✅ HOSTS 转换: 127.0.0.1 chitika.net → |chitika.net^
 ✅ HOSTS 转换: 127.0.0.1 chubbycreature.com → |chubbycreature.com^
 ✅ HOSTS 转换: 127.0.0.1 citrusad.net → |citrusad.net^
 ✅ HOSTS 转换: 127.0.0.1 cityads.telus.net → |cityads.telus.net^
@@ -261744,7 +261733,6 @@
 ✅ HOSTS 转换: 127.0.0.1 compactbanner.com → |compactbanner.com^
 ✅ HOSTS 转换: 127.0.0.1 comparereaction.com → |comparereaction.com^
 ✅ HOSTS 转换: 127.0.0.1 compilework.com → |compilework.com^
-✅ HOSTS 转换: 127.0.0.1 comprabanner.it → |comprabanner.it^
 ✅ HOSTS 转换: 127.0.0.1 conditionchange.com → |conditionchange.com^
 ✅ HOSTS 转换: 127.0.0.1 conductrics.com → |conductrics.com^
 ✅ HOSTS 转换: 127.0.0.1 confiant-integrations.net → |confiant-integrations.net^
@@ -261879,7 +261867,6 @@
 ✅ HOSTS 转换: 127.0.0.1 dev.visualwebsiteoptimizer.com → |dev.visualwebsiteoptimizer.com^
 ✅ HOSTS 转换: 127.0.0.1 dewdroplagoon.com → |dewdroplagoon.com^
 ✅ HOSTS 转换: 127.0.0.1 dianomi.com → |dianomi.com^
-✅ HOSTS 转换: 127.0.0.1 dicecandies.com → |dicecandies.com^
 ✅ HOSTS 转换: 127.0.0.1 didtheyreadit.com → |didtheyreadit.com^
 ✅ HOSTS 转换: 127.0.0.1 digestiondrawer.com → |digestiondrawer.com^
 ✅ HOSTS 转换: 127.0.0.1 digital-ads.s3.amazonaws.com → |digital-ads.s3.amazonaws.com^
@@ -262685,6 +262672,7 @@
 ✅ HOSTS 转换: 127.0.0.1 monkeyapes.com → |monkeyapes.com^
 ✅ HOSTS 转换: 127.0.0.1 monsterpops.com → |monsterpops.com^
 ✅ HOSTS 转换: 127.0.0.1 mookie1.com → |mookie1.com^
+✅ HOSTS 转换: 127.0.0.1 moonwager.com → |moonwager.com^
 ✅ HOSTS 转换: 127.0.0.1 mopub.com → |mopub.com^
 ✅ HOSTS 转换: 127.0.0.1 morefolks.com → |morefolks.com^
 ✅ HOSTS 转换: 127.0.0.1 motionlessmeeting.com → |motionlessmeeting.com^
@@ -262987,7 +262975,6 @@
 ✅ HOSTS 转换: 127.0.0.1 powerium.net → |powerium.net^
 ✅ HOSTS 转换: 127.0.0.1 ppc.adhere.marchex.com → |ppc.adhere.marchex.com^
 ✅ HOSTS 转换: 127.0.0.1 pr-star.de → |pr-star.de^
-✅ HOSTS 转换: 127.0.0.1 praddpro.de → |praddpro.de^
 ✅ HOSTS 转换: 127.0.0.1 prchecker.info → |prchecker.info^
 ✅ HOSTS 转换: 127.0.0.1 prebid.org → |prebid.org^
 ✅ HOSTS 转换: 127.0.0.1 predictad.com → |predictad.com^
@@ -263305,7 +263292,6 @@
 ✅ HOSTS 转换: 127.0.0.1 shrillspoon.com → |shrillspoon.com^
 ✅ HOSTS 转换: 127.0.0.1 shxtrk.com → |shxtrk.com^
 ✅ HOSTS 转换: 127.0.0.1 sicksmash.com → |sicksmash.com^
-✅ HOSTS 转换: 127.0.0.1 sidebar.angelfire.com → |sidebar.angelfire.com^
 ✅ HOSTS 转换: 127.0.0.1 signalayer.com → |signalayer.com^
 ✅ HOSTS 转换: 127.0.0.1 signalszone.com → |signalszone.com^
 ✅ HOSTS 转换: 127.0.0.1 sillyscrew.com → |sillyscrew.com^
@@ -263982,5 +263968,5 @@
 ✅ HOSTS 转换: 127.0.0.1 zqtk.net → |zqtk.net^
 ✅ HOSTS 转换: 127.0.0.1 zzhc.vnet.cn → |zzhc.vnet.cn^
 🚫 去掉注释行: ! 生成时间: 自动构建
-🚫 去掉注释行: ! 原始规则数: 102453
-🚫 去掉注释行: ! 压缩后规则数: 102453
+🚫 去掉注释行: ! 原始规则数: 103529
+🚫 去掉注释行: ! 压缩后规则数: 103529
