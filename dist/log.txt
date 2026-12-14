@@ -3,7 +3,7 @@
 🚫 去掉注释行: ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 🚫 去掉注释行: ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 🚫 去掉注释行: ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-🚫 去掉注释行: ! Last modified: 2026-12-13T22:10:30.398Z
+🚫 去掉注释行: ! Last modified: 2026-12-14T10:11:55.199Z
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Compiled by @adguard/hostlist-compiler v2.1.0
 🚫 去掉注释行: !
@@ -1676,15 +1676,15 @@
 🚫 去掉注释行: ! Watson News App for iOS https://github.com/AdguardTeam/AdguardFilters/issues/4524
 🚫 去掉注释行: ! Fixing Walmart
 🚫 去掉注释行: !Title: anti-AD
-🚫 去掉注释行: !Version: 20261211171903
+🚫 去掉注释行: !Version: 20261214160508
 🚫 去掉注释行: !Homepage: https://github.com/privacy-protection-tools/anti-AD
 🚫 去掉注释行: !!!note! If you are using "AdGuard", please load https://anti-ad.net/adguard.txt
 🚫 去掉注释行: !!!This list only applies to "AdGuard Home".
-🚫 去掉注释行: !Total lines: 97411
-🚫 去掉注释行: ! Checksum: RQBeznU/bhoSyVj+qEYD3A
-🚫 去掉注释行: ! Version: 202612132321
+🚫 去掉注释行: !Total lines: 95804
+🚫 去掉注释行: ! Checksum: OjxKTNSTSjgE5TC6hiEBcA
+🚫 去掉注释行: ! Version: 202612141042
 🚫 去掉注释行: ! Title: EasyList
-🚫 去掉注释行: ! Last modified: 13 Dec 2026 23:21 UTC
+🚫 去掉注释行: ! Last modified: 14 Dec 2026 10:42 UTC
 🚫 去掉注释行: ! Expires: 1 hours (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! Licence: https://easylist.to/pages/licence.html
@@ -23875,9 +23875,8 @@
 ✅ 多域名拆分: pussycatxx.com,zhentube.com###tracking-url
     → |pussycatxx.com###tracking-url
     → |zhentube.com###tracking-url
-✅ 多域名拆分: 7mmtv.sx,7tv045.com,7tv047.com##.a-d-block
+✅ 多域名拆分: 7mmtv.sx,7tv047.com##.a-d-block
     → |7mmtv.sx##.a-d-block
-    → |7tv045.com##.a-d-block
     → |7tv047.com##.a-d-block
 ✅ 多域名拆分: porngem.com,uiporn.com##.a-d-v
     → |porngem.com##.a-d-v
@@ -23966,8 +23965,7 @@
     → |w1mp.com##.asside-link
     → |w4nkr.com##.asside-link
     → |xmateur.com##.asside-link
-✅ 多域名拆分: firstincest.com,hentaienglish.com,hentaiporno.xxx,hentaitk.com##.ays-pb-modals
-    → |firstincest.com##.ays-pb-modals
+✅ 多域名拆分: hentaienglish.com,hentaiporno.xxx,hentaitk.com##.ays-pb-modals
     → |hentaienglish.com##.ays-pb-modals
     → |hentaiporno.xxx##.ays-pb-modals
     → |hentaitk.com##.ays-pb-modals
@@ -24035,14 +24033,13 @@
 ✅ 多域名拆分: dominationworld.com,femdomzzz.com##.ban-tezf
     → |dominationworld.com##.ban-tezf
     → |femdomzzz.com##.ban-tezf
-✅ 多域名拆分: 18teensex.tv,3movs.xxx,adultdeepfakes.com,babesmachine.com,chaturbate.com,daftporn.com,fboomporn.com,freepornpicss.com,gramateurs.com,happysex.ch,hdtube.porn,its.porn,kawaiihentai.com,milffox.com,oldies.name,paradisehill.cc,playporngames.com,playsexgames.xxx,playvids.com,porngames.com,private.com,submittedgf.com,teenextrem.com,video.laxd.com,vikiporn.com,vjav.com,watchhentaivideo.com,waybig.com,xbabe.com,xcum.com,xnudepics.com,youcanfaptothis.com,yourdailygirls.com,youx.xxx##.banner
+✅ 多域名拆分: 18teensex.tv,3movs.xxx,adultdeepfakes.com,babesmachine.com,chaturbate.com,daftporn.com,freepornpicss.com,gramateurs.com,happysex.ch,hdtube.porn,its.porn,kawaiihentai.com,milffox.com,oldies.name,paradisehill.cc,playporngames.com,playsexgames.xxx,playvids.com,porngames.com,private.com,submittedgf.com,teenextrem.com,video.laxd.com,vikiporn.com,vjav.com,watchhentaivideo.com,waybig.com,xbabe.com,xcum.com,xnudepics.com,youcanfaptothis.com,yourdailygirls.com,youx.xxx##.banner
     → |18teensex.tv##.banner
     → |3movs.xxx##.banner
     → |adultdeepfakes.com##.banner
     → |babesmachine.com##.banner
     → |chaturbate.com##.banner
     → |daftporn.com##.banner
-    → |fboomporn.com##.banner
     → |freepornpicss.com##.banner
     → |gramateurs.com##.banner
     → |happysex.ch##.banner
@@ -24613,16 +24610,9 @@
 ✅ 多域名拆分: forums.socialmediagirls.com,titsintops.com##.samCodeUnit
     → |forums.socialmediagirls.com##.samCodeUnit
     → |titsintops.com##.samCodeUnit
-✅ 多域名拆分: 7mmtv.sx,7tv045.com,7tv047.com##.set_height_250
+✅ 多域名拆分: 7mmtv.sx,7tv047.com##.set_height_250
     → |7mmtv.sx##.set_height_250
-    → |7tv045.com##.set_height_250
     → |7tv047.com##.set_height_250
-✅ 多域名拆分: gay-streaming.com,gayvideo.me##.sgpb-popup-dialog-main-div-wrapper
-    → |gay-streaming.com##.sgpb-popup-dialog-main-div-wrapper
-    → |gayvideo.me##.sgpb-popup-dialog-main-div-wrapper
-✅ 多域名拆分: gay-streaming.com,gayvideo.me##.sgpb-popup-overlay
-    → |gay-streaming.com##.sgpb-popup-overlay
-    → |gayvideo.me##.sgpb-popup-overlay
 ✅ 多域名拆分: familyporn.tv,mywebcamsluts.com,transhero.com##.side_spot
     → |familyporn.tv##.side_spot
     → |mywebcamsluts.com##.side_spot
@@ -25441,10 +25431,10 @@
 🚫 去掉注释行: ! xhamster
 🚫 去掉注释行: ! Anti-Adblock
 🚫 去掉注释行: ! *** easylist:easylist_adult/adult_allowlist_popup.txt ***
-🚫 去掉注释行: ! Checksum: VCESzojzxy3zYWPP4MpWiQ
-🚫 去掉注释行: ! Version: 202612132321
+🚫 去掉注释行: ! Checksum: LC0yE9jWs9tJth3RGx0JGw
+🚫 去掉注释行: ! Version: 202612141042
 🚫 去掉注释行: ! Title: EasyList China
-🚫 去掉注释行: ! Last modified: 13 Dec 2026 23:21 UTC
+🚫 去掉注释行: ! Last modified: 14 Dec 2026 10:42 UTC
 🚫 去掉注释行: ! Expires: 1 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://github.com/easylist/easylistchina/
 🚫 去掉注释行: !
@@ -28795,10 +28785,10 @@
 🚫 去掉注释行: !-------------------------------Fixed EasyPrivacy-----------------------------!
 🚫 去掉注释行: !---------------------------------Temporary-----------------------------------!
 🚫 去掉注释行: !----------------------------------The End------------------------------------!
-🚫 去掉注释行: ! Checksum: mYz6ufFN8MwscS1Or8iPrQ
-🚫 去掉注释行: ! Version: 202612132321
+🚫 去掉注释行: ! Checksum: P5Jup+VPUHn18c9/vkJlWA
+🚫 去掉注释行: ! Version: 202612141042
 🚫 去掉注释行: ! Title: EasyPrivacy
-🚫 去掉注释行: ! Last modified: 13 Dec 2026 23:21 UTC
+🚫 去掉注释行: ! Last modified: 14 Dec 2026 10:42 UTC
 🚫 去掉注释行: ! Expires: 1 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! Licence: https://easylist.to/pages/licence.html
@@ -29479,11 +29469,11 @@
 🚫 去掉注释行: !
 🚫 去掉注释行: !---------- Anti-Adblock ----------
 🚫 去掉注释行: !
-🚫 去掉注释行: ! Version: 202612132313
+🚫 去掉注释行: ! Version: 202612141055
 🚫 去掉注释行: ! Title: EasyList
-🚫 去掉注释行: ! Last modified: 13 Dec 2026 23:13 UTC
+🚫 去掉注释行: ! Last modified: 14 Dec 2026 10:55 UTC
 🚫 去掉注释行: ! Expires: 4 days (update frequency)
-🚫 去掉注释行: ! Commit: 3a47d0e675d89eb8a3fd8a250b9609aee6b731f8
+🚫 去掉注释行: ! Commit: 1ee55c9410d74081ea40999521f972b7f30a4a2a
 🚫 去掉注释行: ! *** easylist:template_header.txt ***
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Please report any unblocked adverts or problems
@@ -51684,9 +51674,8 @@
 ✅ 多域名拆分: pussycatxx.com,zhentube.com###tracking-url
     → |pussycatxx.com###tracking-url
     → |zhentube.com###tracking-url
-✅ 多域名拆分: 7mmtv.sx,7tv045.com,7tv047.com##.a-d-block
+✅ 多域名拆分: 7mmtv.sx,7tv047.com##.a-d-block
     → |7mmtv.sx##.a-d-block
-    → |7tv045.com##.a-d-block
     → |7tv047.com##.a-d-block
 ✅ 多域名拆分: porngem.com,uiporn.com##.a-d-v
     → |porngem.com##.a-d-v
@@ -51775,8 +51764,7 @@
     → |w1mp.com##.asside-link
     → |w4nkr.com##.asside-link
     → |xmateur.com##.asside-link
-✅ 多域名拆分: firstincest.com,hentaienglish.com,hentaiporno.xxx,hentaitk.com##.ays-pb-modals
-    → |firstincest.com##.ays-pb-modals
+✅ 多域名拆分: hentaienglish.com,hentaiporno.xxx,hentaitk.com##.ays-pb-modals
     → |hentaienglish.com##.ays-pb-modals
     → |hentaiporno.xxx##.ays-pb-modals
     → |hentaitk.com##.ays-pb-modals
@@ -51844,14 +51832,13 @@
 ✅ 多域名拆分: dominationworld.com,femdomzzz.com##.ban-tezf
     → |dominationworld.com##.ban-tezf
     → |femdomzzz.com##.ban-tezf
-✅ 多域名拆分: 18teensex.tv,3movs.xxx,adultdeepfakes.com,babesmachine.com,chaturbate.com,daftporn.com,fboomporn.com,freepornpicss.com,gramateurs.com,happysex.ch,hdtube.porn,its.porn,kawaiihentai.com,milffox.com,oldies.name,paradisehill.cc,playporngames.com,playsexgames.xxx,playvids.com,porngames.com,private.com,submittedgf.com,teenextrem.com,video.laxd.com,vikiporn.com,vjav.com,watchhentaivideo.com,waybig.com,xbabe.com,xcum.com,xnudepics.com,youcanfaptothis.com,yourdailygirls.com,youx.xxx##.banner
+✅ 多域名拆分: 18teensex.tv,3movs.xxx,adultdeepfakes.com,babesmachine.com,chaturbate.com,daftporn.com,freepornpicss.com,gramateurs.com,happysex.ch,hdtube.porn,its.porn,kawaiihentai.com,milffox.com,oldies.name,paradisehill.cc,playporngames.com,playsexgames.xxx,playvids.com,porngames.com,private.com,submittedgf.com,teenextrem.com,video.laxd.com,vikiporn.com,vjav.com,watchhentaivideo.com,waybig.com,xbabe.com,xcum.com,xnudepics.com,youcanfaptothis.com,yourdailygirls.com,youx.xxx##.banner
     → |18teensex.tv##.banner
     → |3movs.xxx##.banner
     → |adultdeepfakes.com##.banner
     → |babesmachine.com##.banner
     → |chaturbate.com##.banner
     → |daftporn.com##.banner
-    → |fboomporn.com##.banner
     → |freepornpicss.com##.banner
     → |gramateurs.com##.banner
     → |happysex.ch##.banner
@@ -52422,16 +52409,9 @@
 ✅ 多域名拆分: forums.socialmediagirls.com,titsintops.com##.samCodeUnit
     → |forums.socialmediagirls.com##.samCodeUnit
     → |titsintops.com##.samCodeUnit
-✅ 多域名拆分: 7mmtv.sx,7tv045.com,7tv047.com##.set_height_250
+✅ 多域名拆分: 7mmtv.sx,7tv047.com##.set_height_250
     → |7mmtv.sx##.set_height_250
-    → |7tv045.com##.set_height_250
     → |7tv047.com##.set_height_250
-✅ 多域名拆分: gay-streaming.com,gayvideo.me##.sgpb-popup-dialog-main-div-wrapper
-    → |gay-streaming.com##.sgpb-popup-dialog-main-div-wrapper
-    → |gayvideo.me##.sgpb-popup-dialog-main-div-wrapper
-✅ 多域名拆分: gay-streaming.com,gayvideo.me##.sgpb-popup-overlay
-    → |gay-streaming.com##.sgpb-popup-overlay
-    → |gayvideo.me##.sgpb-popup-overlay
 ✅ 多域名拆分: familyporn.tv,mywebcamsluts.com,transhero.com##.side_spot
     → |familyporn.tv##.side_spot
     → |mywebcamsluts.com##.side_spot
@@ -53275,11 +53255,11 @@
 🚫 去掉注释行: ! xhamster
 🚫 去掉注释行: ! Anti-Adblock
 🚫 去掉注释行: ! *** easylist:easylist_adult/adult_allowlist_popup.txt ***
-🚫 去掉注释行: ! Version: 202612132313
+🚫 去掉注释行: ! Version: 202612141055
 🚫 去掉注释行: ! Title: Fanboy's Social Blocking List
-🚫 去掉注释行: ! Last modified: 13 Dec 2026 23:13 UTC
+🚫 去掉注释行: ! Last modified: 14 Dec 2026 10:55 UTC
 🚫 去掉注释行: ! Expires: 4 days (update frequency)
-🚫 去掉注释行: ! Commit: 3a47d0e675d89eb8a3fd8a250b9609aee6b731f8
+🚫 去掉注释行: ! Commit: 1ee55c9410d74081ea40999521f972b7f30a4a2a
 🚫 去掉注释行: ! *** easylist:template_header.txt ***
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Please report any unblocked adverts or problems
@@ -64592,12 +64572,13 @@
     → |dexerto.com##[href^="https://news.google.com/publications/"]
     → |newskarnataka.com##[href^="https://news.google.com/publications/"]
     → |psypost.org##[href^="https://news.google.com/publications/"]
-✅ 多域名拆分: dataconomy.com,dexerto.com,digitaltrends.com,driveteslacanada.ca,mothership.sg##[href^="https://www.google.com/preferences/source"]
-    → |dataconomy.com##[href^="https://www.google.com/preferences/source"]
-    → |dexerto.com##[href^="https://www.google.com/preferences/source"]
-    → |digitaltrends.com##[href^="https://www.google.com/preferences/source"]
-    → |driveteslacanada.ca##[href^="https://www.google.com/preferences/source"]
-    → |mothership.sg##[href^="https://www.google.com/preferences/source"]
+✅ 多域名拆分: dataconomy.com,dexerto.com,digitaltrends.com,driveteslacanada.ca,gizmodo.com,mothership.sg##[href^="https://www.google.com/preferences/"]
+    → |dataconomy.com##[href^="https://www.google.com/preferences/"]
+    → |dexerto.com##[href^="https://www.google.com/preferences/"]
+    → |digitaltrends.com##[href^="https://www.google.com/preferences/"]
+    → |driveteslacanada.ca##[href^="https://www.google.com/preferences/"]
+    → |gizmodo.com##[href^="https://www.google.com/preferences/"]
+    → |mothership.sg##[href^="https://www.google.com/preferences/"]
 ✅ 多域名拆分: player.amperwavepodcasting.com,stockx.com##button[aria-label="Share"]
     → |player.amperwavepodcasting.com##button[aria-label="Share"]
     → |stockx.com##button[aria-label="Share"]
@@ -69709,32 +69690,32 @@
 🚫 去掉注释行: ! Issues: https://github.com/hagezi/dns-blocklists/issues
 🚫 去掉注释行: ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 🚫 去掉注释行: ! Expires: 8 hours
-🚫 去掉注释行: ! Last modified: 13 Dec 2026 23:00 UTC
-🚫 去掉注释行: ! Version: 2026.1213.2300.45
+🚫 去掉注释行: ! Last modified: 14 Dec 2026 03:01 UTC
+🚫 去掉注释行: ! Version: 2026.1214.0301.47
 🚫 去掉注释行: ! Syntax: AdBlock
 🚫 去掉注释行: ! Number of entries: 91018
 🚫 去掉注释行: !
 🚫 去掉注释行: !Title: anti-AD for AdGuard
-🚫 去掉注释行: !Version: 20261211091904947429170
-🚫 去掉注释行: !Last modified: Fri Dec 11 09:19:04 UTC 2026
-🚫 去掉注释行: !Updated: 2026-12-11T09:19:04+00:00
+🚫 去掉注释行: !Version: 20261214080510123455229
+🚫 去掉注释行: !Last modified: Mon Dec 14 08:05:10 UTC 2026
+🚫 去掉注释行: !Updated: 2026-12-14T08:05:10+00:00
 🚫 去掉注释行: !Expires: 4 days
 🚫 去掉注释行: !Homepage: https://anti-ad.net/
 🚫 去掉注释行: !!!note! If you are using "AdGuard Home", please load https://anti-ad.net/easylist.txt
-🚫 去掉注释行: !Total lines: 102999
+🚫 去掉注释行: !Total lines: 101391
 🚫 去掉注释行: !Title: anti-AD
-🚫 去掉注释行: !Version: 20261211171903
+🚫 去掉注释行: !Version: 20261214160508
 🚫 去掉注释行: !Homepage: https://github.com/privacy-protection-tools/anti-AD
 🚫 去掉注释行: !!!note! If you are using "AdGuard", please load https://anti-ad.net/adguard.txt
 🚫 去掉注释行: !!!This list only applies to "AdGuard Home".
-🚫 去掉注释行: !Total lines: 97411
+🚫 去掉注释行: !Total lines: 95804
 🚫 去掉注释行: !Title: Adblock-Rule-Collection-DNS
 🚫 去掉注释行: !Description: 一个汇总了多个DNS过滤器规则的DNS过滤器，每20分钟更新一次，确保即时同步上游减少误杀
 🚫 去掉注释行: !Homepage: https://github.com/REIJI007/Adblock-Rule-Collection
 🚫 去掉注释行: !LICENSE1: https://github.com/REIJI007/Adblock-Rule-Collection/blob/main/LICENSE-GPL%203.0
 🚫 去掉注释行: !LICENSE2: https://github.com/REIJI007/Adblock-Rule-Collection/blob/main/LICENSE-CC-BY-NC-SA%204.0
-🚫 去掉注释行: !Generated: 2026-12-13 16:04:21 +08
-🚫 去掉注释行: !RuleCount: 943368
+🚫 去掉注释行: !Generated: 2026-12-14 07:47:02 +08
+🚫 去掉注释行: !RuleCount: 943509
 🚫 去掉注释行: # Title: StevenBlack/hosts
 🚫 去掉注释行: #
 🚫 去掉注释行: # This hosts file is a merged collection of hosts from reputable sources,
@@ -164782,10 +164763,10 @@
 🚫 去掉注释行: ! Blocked domains: 8480
 🚫 去掉注释行: ! unBlocked domains: 16
 🚫 去掉注释行: !
-🚫 去掉注释行: ! Checksum: tcDwPbDEU5C7Xz8oqn4oHQ
-🚫 去掉注释行: ! Version: 202612130435
+🚫 去掉注释行: ! Checksum: kBfSDIJJm/ZVYfCNdX3CaQ
+🚫 去掉注释行: ! Version: 202612140600
 🚫 去掉注释行: ! Title: Fanboy's Annoyance List
-🚫 去掉注释行: ! Last modified: 2026-12-13 04:35 UTC
+🚫 去掉注释行: ! Last modified: 2026-12-14 06:00 UTC
 🚫 去掉注释行: ! Expires: 9 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! License: http://creativecommons.org/licenses/by/3.0/
@@ -179057,12 +179038,13 @@
     → |dexerto.com##[href^="https://news.google.com/publications/"]
     → |newskarnataka.com##[href^="https://news.google.com/publications/"]
     → |psypost.org##[href^="https://news.google.com/publications/"]
-✅ 多域名拆分: dataconomy.com,dexerto.com,digitaltrends.com,driveteslacanada.ca,mothership.sg##[href^="https://www.google.com/preferences/source"]
-    → |dataconomy.com##[href^="https://www.google.com/preferences/source"]
-    → |dexerto.com##[href^="https://www.google.com/preferences/source"]
-    → |digitaltrends.com##[href^="https://www.google.com/preferences/source"]
-    → |driveteslacanada.ca##[href^="https://www.google.com/preferences/source"]
-    → |mothership.sg##[href^="https://www.google.com/preferences/source"]
+✅ 多域名拆分: dataconomy.com,dexerto.com,digitaltrends.com,driveteslacanada.ca,gizmodo.com,mothership.sg##[href^="https://www.google.com/preferences/"]
+    → |dataconomy.com##[href^="https://www.google.com/preferences/"]
+    → |dexerto.com##[href^="https://www.google.com/preferences/"]
+    → |digitaltrends.com##[href^="https://www.google.com/preferences/"]
+    → |driveteslacanada.ca##[href^="https://www.google.com/preferences/"]
+    → |gizmodo.com##[href^="https://www.google.com/preferences/"]
+    → |mothership.sg##[href^="https://www.google.com/preferences/"]
 ✅ 多域名拆分: player.amperwavepodcasting.com,stockx.com##button[aria-label="Share"]
     → |player.amperwavepodcasting.com##button[aria-label="Share"]
     → |stockx.com##button[aria-label="Share"]
@@ -263543,7 +263525,7 @@
 🚫 去掉注释行: # entries:                3582
 🚫 去掉注释行: # format:                 hosts (hosts -- in hosts file format)
 🚫 去掉注释行: # credits:                Peter Lowe - pgl@yoyo.org - https://pgl.yoyo.org/ - https://twitter.com/pgl
-🚫 去掉注释行: # this URL:               https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext&_=9
+🚫 去掉注释行: # this URL:               https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext
 🚫 去掉注释行: # Patreon:                https://patreon.com/blocklist
 🚫 去掉注释行: # other formats:          https://pgl.yoyo.org/adservers/formats.php
 🚫 去掉注释行: # policy:                 https://pgl.yoyo.org/adservers/policy.php

@@ -5904,6 +5904,7 @@ androidpolice.com##.btn-x
 consumerreports.org##.btn__social
 bu.edu##.bu-sharing
 channelnewsasia.com##.button--google-preferred
+autoblog.com##.button--secondary
 notateslaapp.com##.button-follow
 unz.com##.button-holder
 healthline.com##.button-wrapper
@@ -7993,11 +7994,12 @@ goodyfeed.com##[href^="https://t.me/"]
 hentai-moon.com##[href^="https://telegram.me/"]
 hentai-moon.com##[href^="https://twitter.com/"]
 irishnews.com##[href^="https://whatsapp.com/channel/"]
-|dataconomy.com##[href^="https://www.google.com/preferences/source"]
-|dexerto.com##[href^="https://www.google.com/preferences/source"]
-|digitaltrends.com##[href^="https://www.google.com/preferences/source"]
-|driveteslacanada.ca##[href^="https://www.google.com/preferences/source"]
-|mothership.sg##[href^="https://www.google.com/preferences/source"]
+|dataconomy.com##[href^="https://www.google.com/preferences/"]
+|dexerto.com##[href^="https://www.google.com/preferences/"]
+|digitaltrends.com##[href^="https://www.google.com/preferences/"]
+|driveteslacanada.ca##[href^="https://www.google.com/preferences/"]
+|gizmodo.com##[href^="https://www.google.com/preferences/"]
+|mothership.sg##[href^="https://www.google.com/preferences/"]
 militarywatchmagazine.com##[href^="https://x.com/MilitaryWatchM"]
 ynetnews.com##[style="display: flex; justify-content: center; width:100%;height:65px;border: 1px solid #e6e6e6;border-radius: 5px;background-color: #fff;box-sizing: border-box; margin: 20px auto;"]
 startuphub.ai##[title="Follow us on Google News"]
