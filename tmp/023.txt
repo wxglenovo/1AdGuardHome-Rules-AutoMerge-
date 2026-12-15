@@ -61,6 +61,7 @@
 /no-right-click-images.js
 /no-right-click.js
 /norightclick.js
+/plugins/right-click-disable-orignal/*
 /plugins/rightclick/*
 /t42-content-protector/js/protector.min.js
 /cf-christmasification-public.js
@@ -2722,6 +2723,7 @@ shameless.com###b2t
 |leakedzone.com###back-to-top
 |manhwabtt.cc###back-to-top
 |neue-impulse-verlag.de###back-to-top
+|news.med.miami.edu###back-to-top
 |partijvoorzeeland.nl###back-to-top
 |qatar-tribune.com###back-to-top
 |qualisseg.com.br###back-to-top
@@ -4400,6 +4402,8 @@ americanaffairsjournal.org##+js(cookie-remover, AAJPaywall)
 americanaffairsjournal.org##.paywall-notification-bar-wrapper
 t-nation.com##.toggle_lb_scrolling_mobile
 t-nation.com##body:style(position: static !important; overflow: auto !important; width: auto !important;)
+|denysa.ro##*:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
+|sexlab.ro##*:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
 banistmo.com##+js(ra, oncontextmenu|onselectstart|ondragstart|oncopy|oncut|onpaste|onbeforecopy)
 fantasyfootballhub.co.uk##+js(set-session-storage-item, modalViewed, true)
 theintercept.com##+js(rmnt, script, userData_)
@@ -4797,7 +4801,6 @@ votes.decisiondeskhq.com##+js(set-session-storage-item, login-wall-dismissed, tr
 /shareit.js
 /shareon.iife.js
 /shareon.min.css
-/sharer.js
 /sharethis-buttons.js
 /sharethis.js
 /shareThisIcons.png
@@ -12865,7 +12868,6 @@ playswellwithbutter.com#@#a[href^="https://www.pinterest.com/pin/create/button/"
 @@||iconspedia.com/icon/$image,~third-party
 @@||inscience.news/svc/getscript.aspx$script,~third-party
 @@||instagram.com/p/$subdocument,third-party
-@@||jsdelivr.net/npm/sharer.js
 @@||kinogoo.cc/engine/classes/min/index.php$~third-party,xmlhttprequest
 @@||livesicilia.it/wp-content/plugins/digistream/digiplayer/js/videojs-share.min.js?$script,~third-party
 @@||login.kataweb.it^*/sprite-social.png

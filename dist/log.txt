@@ -3,7 +3,7 @@
 🚫 去掉注释行: ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 🚫 去掉注释行: ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 🚫 去掉注释行: ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-🚫 去掉注释行: ! Last modified: 2026-12-14T10:11:55.199Z
+🚫 去掉注释行: ! Last modified: 2026-12-15T08:14:58.869Z
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Compiled by @adguard/hostlist-compiler v2.1.0
 🚫 去掉注释行: !
@@ -1681,10 +1681,10 @@
 🚫 去掉注释行: !!!note! If you are using "AdGuard", please load https://anti-ad.net/adguard.txt
 🚫 去掉注释行: !!!This list only applies to "AdGuard Home".
 🚫 去掉注释行: !Total lines: 95804
-🚫 去掉注释行: ! Checksum: OjxKTNSTSjgE5TC6hiEBcA
-🚫 去掉注释行: ! Version: 202612141042
+🚫 去掉注释行: ! Checksum: vhyo84yMGk4I7AgiarYnAw
+🚫 去掉注释行: ! Version: 202612150812
 🚫 去掉注释行: ! Title: EasyList
-🚫 去掉注释行: ! Last modified: 14 Dec 2026 10:42 UTC
+🚫 去掉注释行: ! Last modified: 15 Dec 2026 08:12 UTC
 🚫 去掉注释行: ! Expires: 1 hours (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! Licence: https://easylist.to/pages/licence.html
@@ -11167,6 +11167,7 @@
 🚫 去掉注释行: ##.dcmads
 🚫 去掉注释行: ##.dd-ad
 🚫 去掉注释行: ##.dd-ad-container
+🚫 去掉注释行: ##.dd-dialog-wrapper .response__promoted
 🚫 去掉注释行: ##.deckAd
 🚫 去掉注释行: ##.deckads
 🚫 去掉注释行: ##.demand-supply
@@ -25431,10 +25432,10 @@
 🚫 去掉注释行: ! xhamster
 🚫 去掉注释行: ! Anti-Adblock
 🚫 去掉注释行: ! *** easylist:easylist_adult/adult_allowlist_popup.txt ***
-🚫 去掉注释行: ! Checksum: LC0yE9jWs9tJth3RGx0JGw
-🚫 去掉注释行: ! Version: 202612141042
+🚫 去掉注释行: ! Checksum: MytmzFLwhHm4hjv+8l1Haw
+🚫 去掉注释行: ! Version: 202612150812
 🚫 去掉注释行: ! Title: EasyList China
-🚫 去掉注释行: ! Last modified: 14 Dec 2026 10:42 UTC
+🚫 去掉注释行: ! Last modified: 15 Dec 2026 08:12 UTC
 🚫 去掉注释行: ! Expires: 1 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://github.com/easylist/easylistchina/
 🚫 去掉注释行: !
@@ -28785,10 +28786,10 @@
 🚫 去掉注释行: !-------------------------------Fixed EasyPrivacy-----------------------------!
 🚫 去掉注释行: !---------------------------------Temporary-----------------------------------!
 🚫 去掉注释行: !----------------------------------The End------------------------------------!
-🚫 去掉注释行: ! Checksum: P5Jup+VPUHn18c9/vkJlWA
-🚫 去掉注释行: ! Version: 202612141042
+🚫 去掉注释行: ! Checksum: wYtsNNQnEVS55+KSxW0jsQ
+🚫 去掉注释行: ! Version: 202612150812
 🚫 去掉注释行: ! Title: EasyPrivacy
-🚫 去掉注释行: ! Last modified: 14 Dec 2026 10:42 UTC
+🚫 去掉注释行: ! Last modified: 15 Dec 2026 08:12 UTC
 🚫 去掉注释行: ! Expires: 1 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! Licence: https://easylist.to/pages/licence.html
@@ -29469,11 +29470,11 @@
 🚫 去掉注释行: !
 🚫 去掉注释行: !---------- Anti-Adblock ----------
 🚫 去掉注释行: !
-🚫 去掉注释行: ! Version: 202612141055
+🚫 去掉注释行: ! Version: 202612150815
 🚫 去掉注释行: ! Title: EasyList
-🚫 去掉注释行: ! Last modified: 14 Dec 2026 10:55 UTC
+🚫 去掉注释行: ! Last modified: 15 Dec 2026 08:15 UTC
 🚫 去掉注释行: ! Expires: 4 days (update frequency)
-🚫 去掉注释行: ! Commit: 1ee55c9410d74081ea40999521f972b7f30a4a2a
+🚫 去掉注释行: ! Commit: 78d3b06d95452d35c6f031a371dedd37e02b9cff
 🚫 去掉注释行: ! *** easylist:template_header.txt ***
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Please report any unblocked adverts or problems
@@ -38959,6 +38960,7 @@
 🚫 去掉注释行: ##.dcmads
 🚫 去掉注释行: ##.dd-ad
 🚫 去掉注释行: ##.dd-ad-container
+🚫 去掉注释行: ##.dd-dialog-wrapper .response__promoted
 🚫 去掉注释行: ##.deckAd
 🚫 去掉注释行: ##.deckads
 🚫 去掉注释行: ##.demand-supply
@@ -53255,11 +53257,11 @@
 🚫 去掉注释行: ! xhamster
 🚫 去掉注释行: ! Anti-Adblock
 🚫 去掉注释行: ! *** easylist:easylist_adult/adult_allowlist_popup.txt ***
-🚫 去掉注释行: ! Version: 202612141055
+🚫 去掉注释行: ! Version: 202612150802
 🚫 去掉注释行: ! Title: Fanboy's Social Blocking List
-🚫 去掉注释行: ! Last modified: 14 Dec 2026 10:55 UTC
+🚫 去掉注释行: ! Last modified: 15 Dec 2026 08:02 UTC
 🚫 去掉注释行: ! Expires: 4 days (update frequency)
-🚫 去掉注释行: ! Commit: 1ee55c9410d74081ea40999521f972b7f30a4a2a
+🚫 去掉注释行: ! Commit: a1e3455c6b4ea89d2f5d06da87489681435ba7e6
 🚫 去掉注释行: ! *** easylist:template_header.txt ***
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Please report any unblocked adverts or problems
@@ -69690,10 +69692,10 @@
 🚫 去掉注释行: ! Issues: https://github.com/hagezi/dns-blocklists/issues
 🚫 去掉注释行: ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 🚫 去掉注释行: ! Expires: 8 hours
-🚫 去掉注释行: ! Last modified: 14 Dec 2026 03:01 UTC
-🚫 去掉注释行: ! Version: 2026.1214.0301.47
+🚫 去掉注释行: ! Last modified: 15 Dec 2026 07:49 UTC
+🚫 去掉注释行: ! Version: 2026.1215.0749.25
 🚫 去掉注释行: ! Syntax: AdBlock
-🚫 去掉注释行: ! Number of entries: 91018
+🚫 去掉注释行: ! Number of entries: 91409
 🚫 去掉注释行: !
 🚫 去掉注释行: !Title: anti-AD for AdGuard
 🚫 去掉注释行: !Version: 20261214080510123455229
@@ -69714,8 +69716,8 @@
 🚫 去掉注释行: !Homepage: https://github.com/REIJI007/Adblock-Rule-Collection
 🚫 去掉注释行: !LICENSE1: https://github.com/REIJI007/Adblock-Rule-Collection/blob/main/LICENSE-GPL%203.0
 🚫 去掉注释行: !LICENSE2: https://github.com/REIJI007/Adblock-Rule-Collection/blob/main/LICENSE-CC-BY-NC-SA%204.0
-🚫 去掉注释行: !Generated: 2026-12-14 07:47:02 +08
-🚫 去掉注释行: !RuleCount: 943509
+🚫 去掉注释行: !Generated: 2026-12-14 20:16:59 +08
+🚫 去掉注释行: !RuleCount: 943789
 🚫 去掉注释行: # Title: StevenBlack/hosts
 🚫 去掉注释行: #
 🚫 去掉注释行: # This hosts file is a merged collection of hosts from reputable sources,
@@ -164763,10 +164765,10 @@
 🚫 去掉注释行: ! Blocked domains: 8480
 🚫 去掉注释行: ! unBlocked domains: 16
 🚫 去掉注释行: !
-🚫 去掉注释行: ! Checksum: kBfSDIJJm/ZVYfCNdX3CaQ
-🚫 去掉注释行: ! Version: 202612140600
+🚫 去掉注释行: ! Checksum: 6GvQ7eoCan5jzFUs+wgFmQ
+🚫 去掉注释行: ! Version: 202612150400
 🚫 去掉注释行: ! Title: Fanboy's Annoyance List
-🚫 去掉注释行: ! Last modified: 2026-12-14 06:00 UTC
+🚫 去掉注释行: ! Last modified: 2026-12-15 04:00 UTC
 🚫 去掉注释行: ! Expires: 9 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! License: http://creativecommons.org/licenses/by/3.0/
@@ -166503,7 +166505,7 @@
 ✅ 多域名拆分: news.tvbs.com.tw,whtop.com###back
     → |news.tvbs.com.tw###back
     → |whtop.com###back
-✅ 多域名拆分: accessnow.org,al-watan.com,appdate.lk,brevzin.github.io,coinedcuisine.com,datamation.com,duhuliye.com,enotecapirovano.com,internetdrogist.nl,krdb.com,leakedzone.com,manhwabtt.cc,neue-impulse-verlag.de,partijvoorzeeland.nl,qatar-tribune.com,qualisseg.com.br,rbatv.com.br,sandordargo.com,sfu.ca,slocounty.ca.gov,sportando.basketball,tagliapasta.com,tfn.scot,volexity.com###back-to-top
+✅ 多域名拆分: accessnow.org,al-watan.com,appdate.lk,brevzin.github.io,coinedcuisine.com,datamation.com,duhuliye.com,enotecapirovano.com,internetdrogist.nl,krdb.com,leakedzone.com,manhwabtt.cc,neue-impulse-verlag.de,news.med.miami.edu,partijvoorzeeland.nl,qatar-tribune.com,qualisseg.com.br,rbatv.com.br,sandordargo.com,sfu.ca,slocounty.ca.gov,sportando.basketball,tagliapasta.com,tfn.scot,volexity.com###back-to-top
     → |accessnow.org###back-to-top
     → |al-watan.com###back-to-top
     → |appdate.lk###back-to-top
@@ -166517,6 +166519,7 @@
     → |leakedzone.com###back-to-top
     → |manhwabtt.cc###back-to-top
     → |neue-impulse-verlag.de###back-to-top
+    → |news.med.miami.edu###back-to-top
     → |partijvoorzeeland.nl###back-to-top
     → |qatar-tribune.com###back-to-top
     → |qualisseg.com.br###back-to-top
@@ -167625,6 +167628,9 @@
 🚫 去掉注释行: ! americanaffairsjournal.org
 🚫 去掉注释行: ! t-nation.com
 🚫 去掉注释行: ! Disabling copy/paste
+✅ 多域名拆分: denysa.ro,sexlab.ro##*:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
+    → |denysa.ro##*:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
+    → |sexlab.ro##*:style(-webkit-touch-callout: default !important; -webkit-user-select: text !important; -moz-user-select: text !important; -ms-user-select: text !important; user-select: text !important;)
 🚫 去掉注释行: ! https://github.com/uBlockOrigin/uAssets/issues/20636
 🚫 去掉注释行: ! https://github.com/uBlockOrigin/uAssets/issues/5281#issuecomment-3688539281
 🚫 去掉注释行: ! login nag + fix top element on mobile
@@ -267115,5 +267121,5 @@
 ✅ HOSTS 转换: 127.0.0.1 zqtk.net → |zqtk.net^
 ✅ HOSTS 转换: 127.0.0.1 zzhc.vnet.cn → |zzhc.vnet.cn^
 🚫 去掉注释行: ! 生成时间: 自动构建
-🚫 去掉注释行: ! 原始规则数: 103529
-🚫 去掉注释行: ! 压缩后规则数: 103529
+🚫 去掉注释行: ! 原始规则数: 101921
+🚫 去掉注释行: ! 压缩后规则数: 101921
