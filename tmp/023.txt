@@ -16944,6 +16944,7 @@ audi.com##.ensPrivacyManager
 crunchyroll.com##.erc-anonymous-consent
 communitymarkethub.com##.et-cookies-popup-wrapper
 ml-quant.com##.ettof6h4
+blog.vvauban.com##.eu-cookie-notification-dialog
 airproducts.co.uk##.eu-dp
 componentsearchengine.com##.eu-message
 |hotelesmares.com##.eu-popup
@@ -43840,6 +43841,7 @@ avtocod.ru##cookie-accept-terms
 vmeste.mosreg.ru##dd-cookie-accept-banner
 sostav.ru##div:has(> p>a[href$="/page/policy"])
 rabota.sber.ru##div[class*="styled__CookieWrapper-"]
+mos.ru##div[class^="AcceptCookies_acceptCookies_"]
 |meta-ratings.kz##div[class^="CookieAllowance-module-"]
 |metarating.com.ua##div[class^="CookieAllowance-module-"]
 |metaratings.by##div[class^="CookieAllowance-module-"]
@@ -48185,7 +48187,9 @@ unremarkable.ai##.esub-section-wrap
 realestatemagazine.ca##.et_newsletter_area
 sammyguru.com##.et_pb_row_0_tb_footer
 cocktailsaway.com##.et_pb_widget
+|advnture.com##.exit-intent
 |androidcentral.com##.exit-intent
+|coachweb.com##.exit-intent
 |cyclingnews.com##.exit-intent
 |nexttv.com##.exit-intent
 |realhomes.com##.exit-intent
