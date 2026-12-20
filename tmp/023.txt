@@ -5837,6 +5837,7 @@ tuta.com##.blog__share
 crowdstrike.com##.blog_main_navigation_top
 butwhytho.net##.bm-social-sharing
 9to5linux.com##.bm-social-top
+bmwblog.com##.bmw-search-follow-widget
 betanews.com##.bn-follow
 betanews.com##.bn-share__inner
 breitbart.com##.bnn-social-share
@@ -6458,6 +6459,7 @@ techspot.com##.google-preferred
 |thehealthsite.com##.google-preferred-btn
 |tmz.com##.google-preferred-btn
 realestate.com.au##.google-preferred-link
+bmwblog.com##.google-preferred-mini
 sammobile.com##.google-preferred-news-source-cta
 |cultofmac.com##.google-preferred-source
 |mlive.com##.google-preferred-source
@@ -6902,6 +6904,7 @@ ipolitics.ca##.postshare
 psypost.org##.pp-follow-card
 atlantablackstar.com##.pre-footer
 lifestyleasia.com##.pre-footer_instagram
+bonus-xp.com##.pref
 coywolf.com##.preferred
 |gsmarena.com##.preferred-source
 |ign.com##.preferred-source
@@ -9493,6 +9496,7 @@ miruro.*##section[class^="_noticeSection_"]
 |az.nl##.socials
 |bazar.it##.socials
 |bildderfrau.de##.socials
+|bonus-xp.com##.socials
 |brocabrac.fr##.socials
 |candidat.news##.socials
 |carscoops.com##.socials
@@ -14705,7 +14709,8 @@ roguefitness.com###cookie-agree
 |klook.com###cookie-agreement
 |opl.co.il###cookie-agreement
 shop.naturtrend.com###cookie-appliance-popup-box
-bing.com###cookie-banner
+|bing.com###cookie-banner
+|peachymango.org###cookie-banner
 team.repair###cookie-banner-ID
 vehgroshop.be###cookie-bar-modal
 velosure.co.uk###cookie-bar-template
@@ -49093,6 +49098,7 @@ gothamist.com##.newsletter-home
 |musictimes.com##.newsletter-in-article
 almanac.com##.newsletter-incontent
 |carbonbrief.org##.newsletter-inline
+|carsauce.com##.newsletter-inline
 |pbs.org##.newsletter-inline
 forbes.com##.newsletter-inline-flex
 pressgazette.co.uk##.newsletter-inner-container
