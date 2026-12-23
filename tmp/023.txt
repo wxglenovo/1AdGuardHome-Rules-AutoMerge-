@@ -1197,6 +1197,7 @@ celebified.com##footer
 |makeagif.com##uvTab
 |post-gazette.com##uvTab
 |tldrlegal.com##uvTab
+www.youtube.com##ytd-brand-video-shelf-renderer:has(a[href*="/channel_memberships"])
 ms.now###GLOBAL_POPUP__container
 opb.org###OPB-slideup
 therealnews.com###XCSCGNVU
@@ -9291,6 +9292,7 @@ miruro.*##section[class^="_noticeSection_"]
 |money.com##.share
 |moonlock.com##.share
 |mr-jatt.im##.share
+|multcloud.com##.share
 |mynorthwest.com##.share
 |naomesmo.com.br##.share
 |neoplan.com##.share
@@ -14692,7 +14694,6 @@ wedely.com###consent_cont
 pkgs.org###consent_notice
 |mtlfab.com###consentdiv
 |sporx.com###consentdiv
-quebec.ca###consentement-ip
 hampel-auctions.com###consentmanager
 dovizborsa.com###container > #tools._h4
 mozio.com###container > .dd
@@ -15832,6 +15833,7 @@ lareviewofbooks.org##.Toastify
 fotor.com##.UseCookie_useCookieModle__6d4kz
 vermontcountrystore.com##.VCSCookieControl
 hydratecinc.com##.Vue-Toastification__container
+cloudprice.net##.WDmvpW_container
 wurmonline.com##.WurmCookieBanner
 clipchamp.com##.Xlovq
 tabii.com##.\!bottom-0.lg\:opacity-100
@@ -16495,6 +16497,7 @@ pinpointproperties.com##.cookie-authority
 dola.com##.cookie-banner-GvGlIh
 team.repair##.cookie-banner-inner
 businesscomparison.com##.cookie-banner-mask
+commbank.com.au##.cookie-banner-module
 powerbox-systems.com##.cookie-banner-overlay
 avaloniaui.net##.cookie-banner-position
 flickr.com##.cookie-banner-view
@@ -16900,6 +16903,7 @@ formstack.com##.drift
 piensasolutions.com##.drop
 questclimate.com##.ds-gdpr
 buffcoach.net##.dsgvowpplugin-globaloptin
+|ny.eater.com##.duet--navigation--pmc-privacy-banner
 |sbnation.com##.duet--navigation--pmc-privacy-banner
 |theverge.com##.duet--navigation--pmc-privacy-banner
 singaporeair.com##.dwc--SiaCookie__PopupCookie
@@ -18119,6 +18123,7 @@ pixiv.net##.terms-of-use-header
 machinations.io##.terms-privacy
 |freeprivacypolicy.com##.termsfeed-pc1-notice-banner
 |jangmidiamonds.com##.termsfeed-pc1-notice-banner
+|termsfeed.com##.termsfeed-pc1-notice-banner
 1news.co.nz##.test-notificationPopup
 trilogyfs.com##.tf-full-screen-search-wrap
 |adelaidenow.com.au##.tgc-footer_disclaimer
@@ -18740,6 +18745,7 @@ context.dev##div[data-testid="consent-banner-root"]
 ssense.com##div[data-testid="cookie-banner-overlay"]
 |expo.dev##div[data-testid="cookie-banner-root"]
 |ssense.com##div[data-testid="cookie-banner-root"]
+|tacticalgear.com##div[data-testid="cookie-banner-root"]
 theinfinitebookshelf.com##div[data-testid="cookie-consent"]
 link.com##div[data-testid="cookie-consent-cookie-consent-notification"]
 developers.eyeo.com##div[data-testid="cookies-dialog"]
@@ -20605,6 +20611,7 @@ nawozy.eu##[class^="CookieBox"]
 |klartale.no##.consent
 |learn.uof.digital##.consent
 |mbc.net##.consent
+|mediamelon.com##.consent
 |megfoglak.hu##.consent
 |onzetaal.nl##.consent
 |pinterestacademy.com##.consent
@@ -21906,6 +21913,7 @@ dryg.pl##div[class^="CookiesNoti"]
 |measurementlab.net###cookie-notice
 |mgjinx.com###cookie-notice
 |mostlogin.com###cookie-notice
+|neatbytes.com###cookie-notice
 |news.climate.columbia.edu###cookie-notice
 |news.dyne.org###cookie-notice
 |novelbuddy.com###cookie-notice
@@ -23454,6 +23462,7 @@ decovarrubias.es###sliding-popup-cookies
 |abconcerts.be##.cookie-consent
 |adbro.com##.cookie-consent
 |adrianlimani.com##.cookie-consent
+|alicesw.com##.cookie-consent
 |altinkaynak.com##.cookie-consent
 |ascoltareradio.com##.cookie-consent
 |authorized.by##.cookie-consent
@@ -50464,6 +50473,7 @@ minds.com##M-MODAL
 |wsls.com##[aria-label*="newsletter"]
 mashable.com##[aria-label="Newsletter Sign-Up"]
 usatoday.com##[aria-label="Newsletter signup form"]
+blog.github.com##[aria-label="Subscribe to our developer newsletter"]
 piratewires.com##[aria-label="Subscribe"]
 rnz.co.nz##[aria-labelledby="election-newsletter-promo-heading-_r_3_"]
 github.com##[aria-labelledby="subscribe-to-newsletter"]
@@ -57452,6 +57462,7 @@ lesbianstate.com##+js(set-cookie, Age, 1)
 fifthgate.shop##+js(set-cookie, AgeVerificationPopup-sections--14858278141988__age-verification-popup, 1)
 lesbianstate.com##+js(set-cookie, Cookie, 1)
 placercams.com##+js(set-cookie, OldAdultContent, 1)
+nijie.info##+js(set-cookie, R18, 1, , reload, 1)
 pornhub.com##+js(set-cookie, accessAgeDisclaimerPH, 2, , reload, 1)
 javhd.com##+js(set-cookie, adult-warning-popup, disabled)
 alrincon.com##+js(set-cookie, adult_cookie, 1)
