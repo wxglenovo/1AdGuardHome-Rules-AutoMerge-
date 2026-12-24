@@ -300,6 +300,7 @@
 /analytics/click?
 /analytics/collect?
 /analytics/comscore.js
+/analytics/data-collector.
 /analytics/dist/analytics.min.js
 /analytics/embed/*
 /analytics/event$domain=~app.diagrams.net
@@ -5342,6 +5343,7 @@ omni.soundestlink.com$image
 ||loginfra.com^$third-party
 ||logmatic.io^$third-party
 ||lognormal.net^$third-party
+||logr-in.com^$third-party
 ||logr-ingest.com^$third-party
 ||logrocket.com^$third-party
 ||logrocket.io^$third-party
@@ -8027,6 +8029,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||analytics.favcy.com^
 ||analytics.firespring.com^
 ||analytics.foresee.com^
+||analytics.formassembly.com^
 ||analytics.formstack.com^
 ||analytics.genial.ly^
 ||analytics.getlimy.ai^
@@ -10388,6 +10391,7 @@ $third-party,xmlhttprequest,domain=opensubtitles.org
 ||static.parsely.com^$third-party
 ||static.rebelboost.com/tracking/
 ||static.shopmy.us/Affiliates/sms_aff_clicktrack.js
+||static.slatecdn.net/mixpanel/
 ||staticmoly.me/metric.php
 ||statistics.tattermedia.com^
 ||statistics.wibiya.com^
