@@ -16319,9 +16319,11 @@ ruijie.com##.cke2022fr
 stayinwales.co.uk##.ckinfo-panel
 computercity.com##.cky-box-top-right
 |anyclip.com##.cky-consent-bar
+|appliednutrition.uk##.cky-consent-bar
 |ignitedfitness.com##.cky-consent-bar
 |adresowo.pl##.cky-consent-container
 |app.fanfix.io##.cky-consent-container
+|appliednutrition.uk##.cky-consent-container
 |becleverwithyourcash.com##.cky-consent-container
 |betplay.com.co##.cky-consent-container
 |cactusclubcafe.com##.cky-consent-container
@@ -16354,6 +16356,7 @@ computercity.com##.cky-box-top-right
 |vertaa.fi##.cky-consent-container
 |yakutia-daily.ru##.cky-consent-container
 |adresowo.pl##.cky-overlay
+|appliednutrition.uk##.cky-overlay
 |becleverwithyourcash.com##.cky-overlay
 |betplay.com.co##.cky-overlay
 |bluebird.hu##.cky-overlay
@@ -32500,6 +32503,7 @@ fiberlogy.com##+js(set-local-storage-item, consents.show_consent_modal, 1)
 |nationalexpress.de##+js(set-local-storage-item, contao-privacy-center.hidden, 1)
 |eyefitu.com##+js(set-local-storage-item, cookie, true)
 |femibion.rs##+js(set-local-storage-item, cookie, true)
+|hrti.hrt.hr##+js(set-local-storage-item, cookie, true)
 |metro1.com.br##+js(set-local-storage-item, cookie, true)
 |nove.fr##+js(set-local-storage-item, cookie, true)
 rozklady.bielsko.pl##+js(set-local-storage-item, cookie-accepted, 1)
@@ -52956,7 +52960,6 @@ medium.com##+js(aeld, scroll)
 |broadbandbreakfast.com##body,html:style(overflow: auto !important; position: initial !important;)
 press.princeton.edu##+js(set-cookie, block-popuproadblock, true)
 sweet-shop.si##+js(set-cookie, aonehidepopupnewsletter1727208240, 1)
-gwr.com##.chakra-modal__content-container
 gwr.com##.chakra-modal__overlay
 gwr.com##body,html:style(overflow: auto !important; position: initial !important;)
 diastixo.gr##+js(set-cookie, the_cookie719, true)
