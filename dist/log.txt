@@ -3,7 +3,7 @@
 🚫 去掉注释行: ! Description: Filter composed of several other filters (AdGuard Base filter, Tracking Protection filter, Mobile ads filter, EasyList, EasyPrivacy, etc) and simplified specifically to be better compatible with DNS-level ad blocking.
 🚫 去掉注释行: ! Homepage: https://github.com/AdguardTeam/AdguardSDNSFilter
 🚫 去掉注释行: ! License: https://github.com/AdguardTeam/AdguardSDNSFilter/blob/master/LICENSE
-🚫 去掉注释行: ! Last modified: 2026-12-25T06:15:33.223Z
+🚫 去掉注释行: ! Last modified: 2026-12-25T14:08:27.496Z
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Compiled by @adguard/hostlist-compiler v2.1.0
 🚫 去掉注释行: !
@@ -904,6 +904,7 @@
 🚫 去掉注释行: ! included to BaseFilter/sections/cname_adservers.txt
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Ingenious Technologies : affex.org disguised trackers
+🚫 去掉注释行: ! disabled due to the very large file size https://adguardteam.github.io/cname-trackers/data/trackers/ingenious-technologies.txt
 🚫 去掉注释行: !
 🚫 去掉注释行: ! INFOnline : iocnt.net disguised trackers
 🚫 去掉注释行: !
@@ -1682,10 +1683,10 @@
 🚫 去掉注释行: !!!note! If you are using "AdGuard", please load https://anti-ad.net/adguard.txt
 🚫 去掉注释行: !!!This list only applies to "AdGuard Home".
 🚫 去掉注释行: !Total lines: 98451
-🚫 去掉注释行: ! Checksum: aofTnd21VEo7I2vVrgr/VA
-🚫 去掉注释行: ! Version: 202612250751
+🚫 去掉注释行: ! Checksum: phucuS5g/sIwilhGsjIQPQ
+🚫 去掉注释行: ! Version: 202612251542
 🚫 去掉注释行: ! Title: EasyList
-🚫 去掉注释行: ! Last modified: 25 Dec 2026 07:51 UTC
+🚫 去掉注释行: ! Last modified: 25 Dec 2026 15:42 UTC
 🚫 去掉注释行: ! Expires: 1 hours (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! Licence: https://easylist.to/pages/licence.html
@@ -6922,7 +6923,6 @@
 🚫 去掉注释行: ##.ad-notice-small
 🚫 去掉注释行: ##.ad-observer
 🚫 去掉注释行: ##.ad-oms
-🚫 去掉注释行: ##.ad-on
 🚫 去掉注释行: ##.ad-on-top
 🚫 去掉注释行: ##.ad-one
 🚫 去掉注释行: ##.ad-other
@@ -19431,6 +19431,9 @@
 ✅ 多域名拆分: lolalytics.com,thenewdaily.com.au##.h-\[100px\]
     → |lolalytics.com##.h-\[100px\]
     → |thenewdaily.com.au##.h-\[100px\]
+✅ 多域名拆分: posemaniacs.com,pros.lol##.h-\[250px\]
+    → |posemaniacs.com##.h-\[250px\]
+    → |pros.lol##.h-\[250px\]
 ✅ 多域名拆分: bluejaysnation.com,canucksarmy.com,coincheckup.com,dailyfaceoff.com,ffnews.com,flamesnation.ca,lolalytics.com,merchantseye.com,oilersnation.com,theleafsnation.com,tradetecheye.com,xe.com##.h-\[90px\]
     → |bluejaysnation.com##.h-\[90px\]
     → |canucksarmy.com##.h-\[90px\]
@@ -20067,9 +20070,10 @@
     → |theproxy.lol##.nrd-general-d-box
     → |unblock-it.com##.nrd-general-d-box
     → |uproxy2.biz##.nrd-general-d-box
-✅ 多域名拆分: english.nv.ua,kyivindependent.com##.nts-ad
+✅ 多域名拆分: english.nv.ua,kyivindependent.com,mezha.ua##.nts-ad
     → |english.nv.ua##.nts-ad
     → |kyivindependent.com##.nts-ad
+    → |mezha.ua##.nts-ad
 ✅ 多域名拆分: marineelectronics.com,marinetechnologynews.com##.nwm-banner
     → |marineelectronics.com##.nwm-banner
     → |marinetechnologynews.com##.nwm-banner
@@ -21219,7 +21223,7 @@
 ✅ 多域名拆分: gizmodo.com,kotaku.com##.widget_keleops-ad
     → |gizmodo.com##.widget_keleops-ad
     → |kotaku.com##.widget_keleops-ad
-✅ 多域名拆分: appleworld.today,arcadeheroes.com,athleticsillustrated.com,betakit.com,businessaccountingbasics.co.uk,circuitbasics.com,closerweekly.com,coincodecap.com,cozyberries.com,dbknews.com,deshdoaba.com,developer-tech.com,electricbikereport.com,foreverconscious.com,friendsjournal.org,glitched.online,globalgovernancenews.com,intouchweekly.com,jharkhandmirror.net,kashmirreader.com,kkfm.com,levittownnow.com,lifeandstylemag.com,manhuatop.org,marqueesportsnetwork.com,mensjournal.com,nikonrumors.com,ognsc.com,palipost.com,patriotfetch.com,pctechmag.com,postwrestling.com,potatonewstoday.com,prajwaldesai.com,pstribune.com,raspians.com,robinhoodnews.com,rok.guide,rsbnetwork.com,salesforcegeek.in,showbiz411.com,spokesman-recorder.com,sportsspectrum.com,stacyknows.com,supertotobet90.com,teksyndicate.com,thecatholictravelguide.com,thedefensepost.com,theoverclocker.com,theyucatantimes.com,tronweekly.com,ubuntu101.co.za,wakingtimes.com,washingtonmonthly.com,webscrypto.com,wgow.com,wgowam.com,wlevradio.com##.widget_media_image
+✅ 多域名拆分: appleworld.today,arcadeheroes.com,athleticsillustrated.com,betakit.com,businessaccountingbasics.co.uk,circuitbasics.com,closerweekly.com,coincodecap.com,cozyberries.com,dbknews.com,deshdoaba.com,developer-tech.com,electricbikereport.com,foreverconscious.com,friendsjournal.org,glitched.online,globalgovernancenews.com,greekreporter.com,intouchweekly.com,jharkhandmirror.net,kashmirreader.com,kkfm.com,levittownnow.com,lifeandstylemag.com,manhuatop.org,marqueesportsnetwork.com,mensjournal.com,nikonrumors.com,ognsc.com,palipost.com,patriotfetch.com,pctechmag.com,postwrestling.com,potatonewstoday.com,prajwaldesai.com,pstribune.com,raspians.com,robinhoodnews.com,rok.guide,rsbnetwork.com,salesforcegeek.in,showbiz411.com,spokesman-recorder.com,sportsspectrum.com,stacyknows.com,supertotobet90.com,teksyndicate.com,thecatholictravelguide.com,thedefensepost.com,theoverclocker.com,theyucatantimes.com,tronweekly.com,ubuntu101.co.za,wakingtimes.com,washingtonmonthly.com,webscrypto.com,wgow.com,wgowam.com,wlevradio.com##.widget_media_image
     → |appleworld.today##.widget_media_image
     → |arcadeheroes.com##.widget_media_image
     → |athleticsillustrated.com##.widget_media_image
@@ -21237,6 +21241,7 @@
     → |friendsjournal.org##.widget_media_image
     → |glitched.online##.widget_media_image
     → |globalgovernancenews.com##.widget_media_image
+    → |greekreporter.com##.widget_media_image
     → |intouchweekly.com##.widget_media_image
     → |jharkhandmirror.net##.widget_media_image
     → |kashmirreader.com##.widget_media_image
@@ -25713,10 +25718,10 @@
 🚫 去掉注释行: ! xhamster
 🚫 去掉注释行: ! Anti-Adblock
 🚫 去掉注释行: ! *** easylist:easylist_adult/adult_allowlist_popup.txt ***
-🚫 去掉注释行: ! Checksum: rgEOwWRH3ZlaRw+4kliJbQ
-🚫 去掉注释行: ! Version: 202612250751
+🚫 去掉注释行: ! Checksum: EtGKmf0Ol2ETYeKzCmdRgA
+🚫 去掉注释行: ! Version: 202612251542
 🚫 去掉注释行: ! Title: EasyList China
-🚫 去掉注释行: ! Last modified: 25 Dec 2026 07:51 UTC
+🚫 去掉注释行: ! Last modified: 25 Dec 2026 15:42 UTC
 🚫 去掉注释行: ! Expires: 1 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://github.com/easylist/easylistchina/
 🚫 去掉注释行: !
@@ -29058,10 +29063,10 @@
 🚫 去掉注释行: !-------------------------------Fixed EasyPrivacy-----------------------------!
 🚫 去掉注释行: !---------------------------------Temporary-----------------------------------!
 🚫 去掉注释行: !----------------------------------The End------------------------------------!
-🚫 去掉注释行: ! Checksum: 3W3/2Po38mDPrMjPh+d7MQ
-🚫 去掉注释行: ! Version: 202612250751
+🚫 去掉注释行: ! Checksum: VDWnPkOeqYmzGYHxnG9PIg
+🚫 去掉注释行: ! Version: 202612251542
 🚫 去掉注释行: ! Title: EasyPrivacy
-🚫 去掉注释行: ! Last modified: 25 Dec 2026 07:51 UTC
+🚫 去掉注释行: ! Last modified: 25 Dec 2026 15:42 UTC
 🚫 去掉注释行: ! Expires: 1 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! Licence: https://easylist.to/pages/licence.html
@@ -29745,11 +29750,11 @@
 🚫 去掉注释行: !
 🚫 去掉注释行: !---------- Anti-Adblock ----------
 🚫 去掉注释行: !
-🚫 去掉注释行: ! Version: 202612250752
+🚫 去掉注释行: ! Version: 202612251535
 🚫 去掉注释行: ! Title: EasyList
-🚫 去掉注释行: ! Last modified: 25 Dec 2026 07:52 UTC
+🚫 去掉注释行: ! Last modified: 25 Dec 2026 15:35 UTC
 🚫 去掉注释行: ! Expires: 4 days (update frequency)
-🚫 去掉注释行: ! Commit: daea01aa9238f9d4977dc50206f299171171510f
+🚫 去掉注释行: ! Commit: be11ae5be6505ac41828fcc8495425951e0e593d
 🚫 去掉注释行: ! *** easylist:template_header.txt ***
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Please report any unblocked adverts or problems
@@ -34989,7 +34994,6 @@
 🚫 去掉注释行: ##.ad-notice-small
 🚫 去掉注释行: ##.ad-observer
 🚫 去掉注释行: ##.ad-oms
-🚫 去掉注释行: ##.ad-on
 🚫 去掉注释行: ##.ad-on-top
 🚫 去掉注释行: ##.ad-one
 🚫 去掉注释行: ##.ad-other
@@ -48143,9 +48147,10 @@
     → |theproxy.lol##.nrd-general-d-box
     → |unblock-it.com##.nrd-general-d-box
     → |uproxy2.biz##.nrd-general-d-box
-✅ 多域名拆分: english.nv.ua,kyivindependent.com##.nts-ad
+✅ 多域名拆分: english.nv.ua,kyivindependent.com,mezha.ua##.nts-ad
     → |english.nv.ua##.nts-ad
     → |kyivindependent.com##.nts-ad
+    → |mezha.ua##.nts-ad
 ✅ 多域名拆分: marineelectronics.com,marinetechnologynews.com##.nwm-banner
     → |marineelectronics.com##.nwm-banner
     → |marinetechnologynews.com##.nwm-banner
@@ -49295,7 +49300,7 @@
 ✅ 多域名拆分: gizmodo.com,kotaku.com##.widget_keleops-ad
     → |gizmodo.com##.widget_keleops-ad
     → |kotaku.com##.widget_keleops-ad
-✅ 多域名拆分: appleworld.today,arcadeheroes.com,athleticsillustrated.com,betakit.com,businessaccountingbasics.co.uk,circuitbasics.com,closerweekly.com,coincodecap.com,cozyberries.com,dbknews.com,deshdoaba.com,developer-tech.com,electricbikereport.com,foreverconscious.com,friendsjournal.org,glitched.online,globalgovernancenews.com,intouchweekly.com,jharkhandmirror.net,kashmirreader.com,kkfm.com,levittownnow.com,lifeandstylemag.com,manhuatop.org,marqueesportsnetwork.com,mensjournal.com,nikonrumors.com,ognsc.com,palipost.com,patriotfetch.com,pctechmag.com,postwrestling.com,potatonewstoday.com,prajwaldesai.com,pstribune.com,raspians.com,robinhoodnews.com,rok.guide,rsbnetwork.com,salesforcegeek.in,showbiz411.com,spokesman-recorder.com,sportsspectrum.com,stacyknows.com,supertotobet90.com,teksyndicate.com,thecatholictravelguide.com,thedefensepost.com,theoverclocker.com,theyucatantimes.com,tronweekly.com,ubuntu101.co.za,wakingtimes.com,washingtonmonthly.com,webscrypto.com,wgow.com,wgowam.com,wlevradio.com##.widget_media_image
+✅ 多域名拆分: appleworld.today,arcadeheroes.com,athleticsillustrated.com,betakit.com,businessaccountingbasics.co.uk,circuitbasics.com,closerweekly.com,coincodecap.com,cozyberries.com,dbknews.com,deshdoaba.com,developer-tech.com,electricbikereport.com,foreverconscious.com,friendsjournal.org,glitched.online,globalgovernancenews.com,greekreporter.com,intouchweekly.com,jharkhandmirror.net,kashmirreader.com,kkfm.com,levittownnow.com,lifeandstylemag.com,manhuatop.org,marqueesportsnetwork.com,mensjournal.com,nikonrumors.com,ognsc.com,palipost.com,patriotfetch.com,pctechmag.com,postwrestling.com,potatonewstoday.com,prajwaldesai.com,pstribune.com,raspians.com,robinhoodnews.com,rok.guide,rsbnetwork.com,salesforcegeek.in,showbiz411.com,spokesman-recorder.com,sportsspectrum.com,stacyknows.com,supertotobet90.com,teksyndicate.com,thecatholictravelguide.com,thedefensepost.com,theoverclocker.com,theyucatantimes.com,tronweekly.com,ubuntu101.co.za,wakingtimes.com,washingtonmonthly.com,webscrypto.com,wgow.com,wgowam.com,wlevradio.com##.widget_media_image
     → |appleworld.today##.widget_media_image
     → |arcadeheroes.com##.widget_media_image
     → |athleticsillustrated.com##.widget_media_image
@@ -49313,6 +49318,7 @@
     → |friendsjournal.org##.widget_media_image
     → |glitched.online##.widget_media_image
     → |globalgovernancenews.com##.widget_media_image
+    → |greekreporter.com##.widget_media_image
     → |intouchweekly.com##.widget_media_image
     → |jharkhandmirror.net##.widget_media_image
     → |kashmirreader.com##.widget_media_image
@@ -53815,11 +53821,11 @@
 🚫 去掉注释行: ! xhamster
 🚫 去掉注释行: ! Anti-Adblock
 🚫 去掉注释行: ! *** easylist:easylist_adult/adult_allowlist_popup.txt ***
-🚫 去掉注释行: ! Version: 202612250757
+🚫 去掉注释行: ! Version: 202612251535
 🚫 去掉注释行: ! Title: Fanboy's Social Blocking List
-🚫 去掉注释行: ! Last modified: 25 Dec 2026 07:57 UTC
+🚫 去掉注释行: ! Last modified: 25 Dec 2026 15:35 UTC
 🚫 去掉注释行: ! Expires: 4 days (update frequency)
-🚫 去掉注释行: ! Commit: fb55d49b19c65d89f800338cd72997236138431e
+🚫 去掉注释行: ! Commit: be11ae5be6505ac41828fcc8495425951e0e593d
 🚫 去掉注释行: ! *** easylist:template_header.txt ***
 🚫 去掉注释行: !
 🚫 去掉注释行: ! Please report any unblocked adverts or problems
@@ -70252,10 +70258,10 @@
 🚫 去掉注释行: ! Issues: https://github.com/hagezi/dns-blocklists/issues
 🚫 去掉注释行: ! Disclaimer: https://github.com/hagezi/dns-blocklists/blob/main/README.md#disclaimer
 🚫 去掉注释行: ! Expires: 8 hours
-🚫 去掉注释行: ! Last modified: 24 Dec 2026 19:02 UTC
-🚫 去掉注释行: ! Version: 2026.1224.1902.44
+🚫 去掉注释行: ! Last modified: 25 Dec 2026 15:03 UTC
+🚫 去掉注释行: ! Version: 2026.1225.1503.53
 🚫 去掉注释行: ! Syntax: AdBlock
-🚫 去掉注释行: ! Number of entries: 103998
+🚫 去掉注释行: ! Number of entries: 103778
 🚫 去掉注释行: !
 🚫 去掉注释行: !Title: anti-AD for AdGuard
 🚫 去掉注释行: !Version: 20261222232445173588444
@@ -70276,8 +70282,8 @@
 🚫 去掉注释行: !Homepage: https://github.com/REIJI007/Adblock-Rule-Collection
 🚫 去掉注释行: !LICENSE1: https://github.com/REIJI007/Adblock-Rule-Collection/blob/main/LICENSE-GPL%203.0
 🚫 去掉注释行: !LICENSE2: https://github.com/REIJI007/Adblock-Rule-Collection/blob/main/LICENSE-CC-BY-NC-SA%204.0
-🚫 去掉注释行: !Generated: 2026-12-25 10:11:53 +08
-🚫 去掉注释行: !RuleCount: 961163
+🚫 去掉注释行: !Generated: 2026-12-25 17:12:52 +08
+🚫 去掉注释行: !RuleCount: 961259
 🚫 去掉注释行: # Title: StevenBlack/hosts
 🚫 去掉注释行: #
 🚫 去掉注释行: # This hosts file is a merged collection of hosts from reputable sources,
@@ -166545,10 +166551,10 @@
 🚫 去掉注释行: ! Blocked domains: 8480
 🚫 去掉注释行: ! unBlocked domains: 16
 🚫 去掉注释行: !
-🚫 去掉注释行: ! Checksum: zNK3RtdKniDgEB46aYSwCg
-🚫 去掉注释行: ! Version: 202612250700
+🚫 去掉注释行: ! Checksum: /nEIci7grAAhKpNLrDHtRA
+🚫 去掉注释行: ! Version: 202612251035
 🚫 去掉注释行: ! Title: Fanboy's Annoyance List
-🚫 去掉注释行: ! Last modified: 2026-12-25 07:00 UTC
+🚫 去掉注释行: ! Last modified: 2026-12-25 10:35 UTC
 🚫 去掉注释行: ! Expires: 9 days (update frequency)
 🚫 去掉注释行: ! Homepage: https://easylist.to/
 🚫 去掉注释行: ! License: http://creativecommons.org/licenses/by/3.0/
@@ -234413,9 +234419,9 @@
     → |titstvx.com##body,html:style(overflow: auto !important; position: initial !important;)
 🚫 去掉注释行: ! erome.com
 🚫 去掉注释行: ! fanboy_agegate_allowlist.txt
-🚫 去掉注释行: ! Checksum: xfC7hiWqNG2myWczTgHl8Q
+🚫 去掉注释行: ! Checksum: vu8qKArr7/jeKpcrUkMetg
 🚫 去掉注释行: ! Title: Easylist Cookie List
-🚫 去掉注释行: ! Last modified: 2026-12-24 21:35 UTC
+🚫 去掉注释行: ! Last modified: 2026-12-25 08:35 UTC
 🚫 去掉注释行: ! Expires: 9 days (update frequency)
 🚫 去掉注释行: ! License: http://creativecommons.org/licenses/by/3.0/
 🚫 去掉注释行: ! Please report any unblocked content or problems by email or in our forums
@@ -265811,7 +265817,7 @@
 🚫 去掉注释行: # For more information about this list, see: https://pgl.yoyo.org/adservers/
 🚫 去掉注释行: # ----
 🚫 去掉注释行: # last updated:           Fri, 18 Dec 2026 18:55:06 GMT
-🚫 去掉注释行: # entries:                3580
+🚫 去掉注释行: # entries:                3571
 🚫 去掉注释行: # format:                 hosts (hosts -- in hosts file format)
 🚫 去掉注释行: # credits:                Peter Lowe - pgl@yoyo.org - https://pgl.yoyo.org/ - https://twitter.com/pgl
 🚫 去掉注释行: # this URL:               https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=1&mimetype=plaintext
@@ -266152,8 +266158,6 @@
 ✅ HOSTS 转换: 127.0.0.1 ads-dev.pinterest.com → |ads-dev.pinterest.com^
 ✅ HOSTS 转换: 127.0.0.1 ads-game-187f4.firebaseapp.com → |ads-game-187f4.firebaseapp.com^
 ✅ HOSTS 转换: 127.0.0.1 ads-img.mozilla.org → |ads-img.mozilla.org^
-✅ HOSTS 转换: 127.0.0.1 ads-impressions.com → |ads-impressions.com^
-✅ HOSTS 转换: 127.0.0.1 ads-monitor.xyz → |ads-monitor.xyz^
 ✅ HOSTS 转换: 127.0.0.1 ads-twitter.com → |ads-twitter.com^
 ✅ HOSTS 转换: 127.0.0.1 ads.365.mk → |ads.365.mk^
 ✅ HOSTS 转换: 127.0.0.1 ads.5ci.lt → |ads.5ci.lt^
@@ -266410,7 +266414,6 @@
 ✅ HOSTS 转换: 127.0.0.1 ads.yldmgrimg.net → |ads.yldmgrimg.net^
 ✅ HOSTS 转换: 127.0.0.1 ads.youtube.com → |ads.youtube.com^
 ✅ HOSTS 转换: 127.0.0.1 ads.yumenetworks.com → |ads.yumenetworks.com^
-✅ HOSTS 转换: 127.0.0.1 ads.zorvec.name → |ads.zorvec.name^
 ✅ HOSTS 转换: 127.0.0.1 ads1-adnow.com → |ads1-adnow.com^
 ✅ HOSTS 转换: 127.0.0.1 ads1.msn.com → |ads1.msn.com^
 ✅ HOSTS 转换: 127.0.0.1 ads1.virtual-nights.com → |ads1.virtual-nights.com^
@@ -266630,7 +266633,6 @@
 ✅ HOSTS 转换: 127.0.0.1 aerserv.com → |aerserv.com^
 ✅ HOSTS 转换: 127.0.0.1 af-ad.co.uk → |af-ad.co.uk^
 ✅ HOSTS 转换: 127.0.0.1 affec.tv → |affec.tv^
-✅ HOSTS 转换: 127.0.0.1 affectionknit.com → |affectionknit.com^
 ✅ HOSTS 转换: 127.0.0.1 affili.net → |affili.net^
 ✅ HOSTS 转换: 127.0.0.1 affiliate.1800flowers.com → |affiliate.1800flowers.com^
 ✅ HOSTS 转换: 127.0.0.1 affiliate.dtiserv.com → |affiliate.dtiserv.com^
@@ -266754,7 +266756,6 @@
 ✅ HOSTS 转换: 127.0.0.1 as.webmd.com → |as.webmd.com^
 ✅ HOSTS 转换: 127.0.0.1 as2.adserverhd.com → |as2.adserverhd.com^
 ✅ HOSTS 转换: 127.0.0.1 aserv.motorsgate.com → |aserv.motorsgate.com^
-✅ HOSTS 转换: 127.0.0.1 asewlfjqwlflkew.com → |asewlfjqwlflkew.com^
 ✅ HOSTS 转换: 127.0.0.1 askdriver.com → |askdriver.com^
 ✅ HOSTS 转换: 127.0.0.1 aso1.net → |aso1.net^
 ✅ HOSTS 转换: 127.0.0.1 assets1.exgfnetwork.com → |assets1.exgfnetwork.com^
@@ -266916,6 +266917,7 @@
 ✅ HOSTS 转换: 127.0.0.1 blueconic.net → |blueconic.net^
 ✅ HOSTS 转换: 127.0.0.1 bluekai.com → |bluekai.com^
 ✅ HOSTS 转换: 127.0.0.1 bluelithium.com → |bluelithium.com^
+✅ HOSTS 转换: 127.0.0.1 bluenest.net → |bluenest.net^
 ✅ HOSTS 转换: 127.0.0.1 bluewhaleweb.com → |bluewhaleweb.com^
 ✅ HOSTS 转换: 127.0.0.1 blushingbeast.com → |blushingbeast.com^
 ✅ HOSTS 转换: 127.0.0.1 blushingbread.com → |blushingbread.com^
@@ -267033,7 +267035,6 @@
 ✅ HOSTS 转换: 127.0.0.1 chartbeat.com → |chartbeat.com^
 ✅ HOSTS 转换: 127.0.0.1 chartbeat.net → |chartbeat.net^
 ✅ HOSTS 转换: 127.0.0.1 chartboost.com → |chartboost.com^
-✅ HOSTS 转换: 127.0.0.1 checkmyimp.com → |checkmyimp.com^
 ✅ HOSTS 转换: 127.0.0.1 checkstat.nl → |checkstat.nl^
 ✅ HOSTS 转换: 127.0.0.1 cherriescare.com → |cherriescare.com^
 ✅ HOSTS 转换: 127.0.0.1 childlikecrowd.com → |childlikecrowd.com^
@@ -267248,7 +267249,6 @@
 ✅ HOSTS 转换: 127.0.0.1 curiousmetal.com → |curiousmetal.com^
 ✅ HOSTS 转换: 127.0.0.1 curtaincows.com → |curtaincows.com^
 ✅ HOSTS 转换: 127.0.0.1 curveshore.com → |curveshore.com^
-✅ HOSTS 转换: 127.0.0.1 cushiondrum.com → |cushiondrum.com^
 ✅ HOSTS 转换: 127.0.0.1 customad.cnn.com → |customad.cnn.com^
 ✅ HOSTS 转换: 127.0.0.1 customads.co → |customads.co^
 ✅ HOSTS 转换: 127.0.0.1 customerevents.netflix.com → |customerevents.netflix.com^
@@ -267304,7 +267304,6 @@
 ✅ HOSTS 转换: 127.0.0.1 directaclick.com → |directaclick.com^
 ✅ HOSTS 转换: 127.0.0.1 directorym.com → |directorym.com^
 ✅ HOSTS 转换: 127.0.0.1 discountclick.com → |discountclick.com^
-✅ HOSTS 转换: 127.0.0.1 discover-tech.io → |discover-tech.io^
 ✅ HOSTS 转换: 127.0.0.1 discreetfield.com → |discreetfield.com^
 ✅ HOSTS 转换: 127.0.0.1 displayvertising.com → |displayvertising.com^
 ✅ HOSTS 转换: 127.0.0.1 disqusads.com → |disqusads.com^
@@ -268113,7 +268112,6 @@
 ✅ HOSTS 转换: 127.0.0.1 mstrlytcs.com → |mstrlytcs.com^
 ✅ HOSTS 转换: 127.0.0.1 mtrcs.samba.tv → |mtrcs.samba.tv^
 ✅ HOSTS 转换: 127.0.0.1 mtree.com → |mtree.com^
-✅ HOSTS 转换: 127.0.0.1 mtrtb.com → |mtrtb.com^
 ✅ HOSTS 转换: 127.0.0.1 munchkin.marketo.net → |munchkin.marketo.net^
 ✅ HOSTS 转换: 127.0.0.1 mundanenail.com → |mundanenail.com^
 ✅ HOSTS 转换: 127.0.0.1 mushroomgods.com → |mushroomgods.com^
@@ -268138,7 +268136,6 @@
 ✅ HOSTS 转换: 127.0.0.1 mystat-in.net → |mystat-in.net^
 ✅ HOSTS 转换: 127.0.0.1 mystat.pl → |mystat.pl^
 ✅ HOSTS 转换: 127.0.0.1 mytop-in.net → |mytop-in.net^
-✅ HOSTS 转换: 127.0.0.1 myweb3id.io → |myweb3id.io^
 ✅ HOSTS 转换: 127.0.0.1 n69.com → |n69.com^
 ✅ HOSTS 转换: 127.0.0.1 naj.sk → |naj.sk^
 ✅ HOSTS 转换: 127.0.0.1 nakedly.ai → |nakedly.ai^
@@ -268359,7 +268356,6 @@
 ✅ HOSTS 转换: 127.0.0.1 placed.com → |placed.com^
 ✅ HOSTS 转换: 127.0.0.1 placeframe.com → |placeframe.com^
 ✅ HOSTS 转换: 127.0.0.1 placidactivity.com → |placidactivity.com^
-✅ HOSTS 转换: 127.0.0.1 platc-tester.com → |platc-tester.com^
 ✅ HOSTS 转换: 127.0.0.1 plausible.avris.it → |plausible.avris.it^
 ✅ HOSTS 转换: 127.0.0.1 plausibleio.workers.dev → |plausibleio.workers.dev^
 ✅ HOSTS 转换: 127.0.0.1 play4traffic.com → |play4traffic.com^
@@ -268715,6 +268711,7 @@
 ✅ HOSTS 转换: 127.0.0.1 shockinggrass.com → |shockinggrass.com^
 ✅ HOSTS 转换: 127.0.0.1 shoppingads.com → |shoppingads.com^
 ✅ HOSTS 转换: 127.0.0.1 showads.pubmatic.com → |showads.pubmatic.com^
+✅ HOSTS 转换: 127.0.0.1 shredform.com → |shredform.com^
 ✅ HOSTS 转换: 127.0.0.1 shrillspoon.com → |shrillspoon.com^
 ✅ HOSTS 转换: 127.0.0.1 shxtrk.com → |shxtrk.com^
 ✅ HOSTS 转换: 127.0.0.1 sicksmash.com → |sicksmash.com^
@@ -269250,7 +269247,6 @@
 ✅ HOSTS 转换: 127.0.0.1 view4cash.de → |view4cash.de^
 ✅ HOSTS 转换: 127.0.0.1 viglink.com → |viglink.com^
 ✅ HOSTS 转换: 127.0.0.1 vilenexus.com → |vilenexus.com^
-✅ HOSTS 转换: 127.0.0.1 virtualvincent.com → |virtualvincent.com^
 ✅ HOSTS 转换: 127.0.0.1 visiblemeasures.com → |visiblemeasures.com^
 ✅ HOSTS 转换: 127.0.0.1 visistat.com → |visistat.com^
 ✅ HOSTS 转换: 127.0.0.1 visitbox.de → |visitbox.de^
@@ -269314,6 +269310,7 @@
 ✅ HOSTS 转换: 127.0.0.1 widget.privy.com → |widget.privy.com^
 ✅ HOSTS 转换: 127.0.0.1 widgets.teads-xo.com → |widgets.teads-xo.com^
 ✅ HOSTS 转换: 127.0.0.1 wikia-ads.wikia.com → |wikia-ads.wikia.com^
+✅ HOSTS 转换: 127.0.0.1 wikiquotations.com → |wikiquotations.com^
 ✅ HOSTS 转换: 127.0.0.1 win.iqm.com → |win.iqm.com^
 ✅ HOSTS 转换: 127.0.0.1 window.nixnet.cz → |window.nixnet.cz^
 ✅ HOSTS 转换: 127.0.0.1 wintricksbanner.googlepages.com → |wintricksbanner.googlepages.com^
