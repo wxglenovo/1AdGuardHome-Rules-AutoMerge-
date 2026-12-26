@@ -5084,7 +5084,6 @@ colormango.com##.setprivacy
 |simonsfoundation.org##.sf-fixed-bar
 |thetransmitter.org##.sf-fixed-bar
 player.streamguys.com##.sg-gdpr
-thisvegangirl.com##.sgcc-main-wrapper
 chitika.com##.sh-page-notice
 coderland.com##.shadow-cookiesbanner
 liveblocks.io##.shadow-marketing-elevation-popover
@@ -5660,6 +5659,7 @@ jingdaily.com##div[aria-label="Cookie consent banner"]
 |storeboard.com##div[aria-label="Cookie consent"]
 |streamelements.com##div[aria-label="Cookie consent"]
 |therealmediang.com##div[aria-label="Cookie consent"]
+|thumio.com##div[aria-label="Cookie consent"]
 webex.com##div[aria-label="Cookie information"]
 tooldock.dev##div[aria-label="Cookie preferences"]
 lowyinstitute.org##div[aria-label="Privacy notice"]
@@ -6257,6 +6257,7 @@ wayfair.*##div[data-hb-id="Modal"] > div > [data-test-id="CookiePreferenceNotifi
 |susanwheelerprints.co.uk##.cookies-notification
 |swindon.co.za##.cookies-notification
 |tv3.ru##.cookies-notification
+|wargamings.net##.cookies-notification
 airbnb.*##[data-testid="main-cookies-banner-container"]
 |advmusic.com###privacy-popup
 |kidmah.co.il###privacy-popup
@@ -6546,6 +6547,12 @@ sogeti.*###popup-cookieConsent
 |ku.dk###ccc
 |mazeikiai.lt###ccc
 |msi.com###ccc
+|adalliance.nl##.sgcc-main-wrapper
+|bleeckerbakery.co.il##.sgcc-main-wrapper
+|million-kisot.co.il##.sgcc-main-wrapper
+|podiumil.co.il##.sgcc-main-wrapper
+|remazim.co.il##.sgcc-main-wrapper
+|thisvegangirl.com##.sgcc-main-wrapper
 |coniaprofumi.com##.wt-cli-cookie-bar-container
 |ganassa.com##.wt-cli-cookie-bar-container
 |kd.fi##.wt-cli-cookie-bar-container
@@ -6741,6 +6748,7 @@ sogeti.*###popup-cookieConsent
 |electroclick.co.il###cookie-consent-popup
 |electroline.co.il###cookie-consent-popup
 |emiliz.com###cookie-consent-popup
+|enigma-av.co.il###cookie-consent-popup
 |ertzcamping.co.il###cookie-consent-popup
 |finam.ru###cookie-consent-popup
 |finambank.ru###cookie-consent-popup
@@ -6748,9 +6756,11 @@ sogeti.*###popup-cookieConsent
 |foodappeal-online.com###cookie-consent-popup
 |freshcafe.co.il###cookie-consent-popup
 |galeykor.co.il###cookie-consent-popup
+|gan-li.co.il###cookie-consent-popup
 |gevaram.co.il###cookie-consent-popup
 |graphor87.co.il###cookie-consent-popup
 |halalit.co.il###cookie-consent-popup
+|hamama-shop.co.il###cookie-consent-popup
 |hameir.co.il###cookie-consent-popup
 |harishon-labinyan.co.il###cookie-consent-popup
 |house-design.shop###cookie-consent-popup
@@ -6789,6 +6799,7 @@ sogeti.*###popup-cookieConsent
 |projector.co.il###cookie-consent-popup
 |puah.org.il###cookie-consent-popup
 |r-k.co.il###cookie-consent-popup
+|ronix.co.il###cookie-consent-popup
 |rsm.co.il###cookie-consent-popup
 |run2gain.co.il###cookie-consent-popup
 |salielectric.co.il###cookie-consent-popup
@@ -6803,6 +6814,7 @@ sogeti.*###popup-cookieConsent
 |telepeled.co.il###cookie-consent-popup
 |threesixty.co.il###cookie-consent-popup
 |toolman.co.il###cookie-consent-popup
+|toyskids.co.il###cookie-consent-popup
 |tudo.co.il###cookie-consent-popup
 |universe.co.il###cookie-consent-popup
 |vero-cafe.co.il###cookie-consent-popup
@@ -7006,6 +7018,7 @@ experianidentityservice.co.uk###ensBannerBG
 |creamher.com###cookie-popup
 |dorotheum.com###cookie-popup
 |inform-ua.info###cookie-popup
+|kfarkatzrin.co.il###cookie-popup
 |klops.ru###cookie-popup
 |mrluckyraw.com###cookie-popup
 |rospotrebnadzor.ru###cookie-popup
@@ -8784,6 +8797,7 @@ morningstar.com###additionalInfoe
 |lightningmaps.org##.cc-window
 |lpderecho.pe##.cc-window
 |malaysiaairlines.com##.cc-window
+|memtest.org##.cc-window
 |michaels.com##.cc-window
 |mingpao.com##.cc-window
 |monochrome-watches.com##.cc-window
@@ -10087,6 +10101,7 @@ clarochile.cl##.cookieModal
 |euroweldgroup.lt##.cookie
 |evaapp.ai##.cookie
 |everpharma.ru##.cookie
+|exite.co.il##.cookie
 |fahrschule-schoeps.de##.cookie
 |fairfair.at##.cookie
 |farecompare.com##.cookie
@@ -10461,6 +10476,7 @@ clarochile.cl##.cookieModal
 |vigszinhaz.hu##.cookie
 |visitorscoverage.com##.cookie
 |visserensmitbouw.nl##.cookie
+|vitals.app##.cookie
 |volkergroundengineering.co.uk##.cookie
 |volkerhighways.co.uk##.cookie
 |volkerlaser.co.uk##.cookie
@@ -12143,6 +12159,7 @@ cancerfonden.se##div[class^="CookieDisclaimer"]
 |coinpaprika.com##.cookie-banner
 |comfrt.com##.cookie-banner
 |commonwealthfund.org##.cookie-banner
+|compguy.co.il##.cookie-banner
 |crumb.pet##.cookie-banner
 |cumlaudeimmobilia.com##.cookie-banner
 |cursos.io##.cookie-banner
@@ -12207,6 +12224,7 @@ cancerfonden.se##div[class^="CookieDisclaimer"]
 |mmsportsstore.dk##.cookie-banner
 |modworkshop.net##.cookie-banner
 |momentumdash.com##.cookie-banner
+|movix.ru##.cookie-banner
 |mydash.ru##.cookie-banner
 |news.nntp4.net##.cookie-banner
 |news.ru##.cookie-banner
@@ -13882,6 +13900,7 @@ royalpanda.com##.MuiContainer-maxWidthMd
 |avis.fr###__tealiumGDPRecModal
 |bahia-principe.com###__tealiumGDPRecModal
 |bahiaprinciperesidences.com###__tealiumGDPRecModal
+|carhartt.com###__tealiumGDPRecModal
 |centrimedicidyadea.it###__tealiumGDPRecModal
 |centrum24.pl###__tealiumGDPRecModal
 |chs.net###__tealiumGDPRecModal
@@ -17539,7 +17558,6 @@ vanderlindentandartsen.nl##.row-md-split
 meistershof.nl##.rstboxes
 plenion.be##.s-cookie__modal32
 iservoetbalvanavond.nl##.sc-hGPBjI
-adalliance.nl##.sgcc-main-wrapper
 moderndentalcare.nl##.sh-page-notice
 claudiakookt.nl##.show.dark
 studiobybo.com##.site-notification
@@ -17760,12 +17778,14 @@ myofer.co.il###bottom-toasts-layer
 balons.co.il###cb-cookie-bar
 |dacia.co.il###cc-banner
 |renault.co.il###cc-banner
-uriyaganor.com###ccb-root
+|deshanit.co.il###ccb-root
+|uriyaganor.com###ccb-root
 lubinskitrade.co.il###ccm-cookie-banner
 coverlam.co.il###cl-cookies
 cmotors.co.il###cm-consent-banner
 scent.co.il###cooikeNotice
 ortcolleges.org.il###cookie-alert-dialog
+etzhaoren.co.il###cookie-banner-custom
 tambour.co.il###cookie-consent-acf-backdrop
 |impress-stores.co.il###cookie-consent-acf-modal
 |tambour.co.il###cookie-consent-acf-modal
@@ -17795,6 +17815,7 @@ a101.co.il###elementor-popup-modal-25983
 haidakstudios.com###elementor-popup-modal-3251
 ambulance.co.il###elementor-popup-modal-46719
 rokach.co.il###elementor-popup-modal-53008
+extra.co.il###ex-cookie-notice
 mizraney-olympia.co.il###flexiblecookies_container
 kleibait.com###floating_privacy_notice
 jfc.org.il###footer_cookies_message_wrap
@@ -17845,6 +17866,7 @@ ipo.co.il###rg-privacy-wrap
 |18comp.co.il###sb_privacy_policy_notice
 |an-cooling.com###sb_privacy_policy_notice
 |autotire.co.il###sb_privacy_policy_notice
+|bowandarrow5.com###sb_privacy_policy_notice
 |dpirzul.com###sb_privacy_policy_notice
 |dsfiga.co.il###sb_privacy_policy_notice
 |egopower.co.il###sb_privacy_policy_notice
@@ -17855,6 +17877,7 @@ ipo.co.il###rg-privacy-wrap
 |gsil.co.il###sb_privacy_policy_notice
 |hobby-3.co.il###sb_privacy_policy_notice
 |hrsena.com###sb_privacy_policy_notice
+|kav-isr.com###sb_privacy_policy_notice
 |kfargiladi.co.il###sb_privacy_policy_notice
 |matov.co.il###sb_privacy_policy_notice
 |matrefa.com###sb_privacy_policy_notice
@@ -17876,6 +17899,7 @@ ipo.co.il###rg-privacy-wrap
 |ari-g.co.il###scb-banner
 |divinesites.co.il###scb-banner
 |funkiershop.co.il###scb-banner
+|gadgetsandmore.co.il###scb-banner
 |goldline.co.il###scb-banner
 |kmc-hotel.co.il###scb-banner
 |landers.co.il###scb-banner
@@ -17884,6 +17908,7 @@ ipo.co.il###rg-privacy-wrap
 |marble-elchai.co.il###scb-banner
 |mrs-clean.co.il###scb-banner
 |mylist.co.il###scb-banner
+|nextstock.co.il###scb-banner
 |nyga.co.il###scb-banner
 |peledlocks.co.il###scb-banner
 |trucksmuseum.org.il###scb-banner
@@ -17898,11 +17923,13 @@ divinesites.co.il###scb-overlay
 |willi-food.co.il###scm-custom
 |bike.co.il###scn-banner-root
 |bniyah.co.il###scn-banner-root
+decogarden.co.il###shopify-pc__banner
 |climma.co.il###sp-consent
 |derech-eretz.co.il###sp-consent
 |health-comfort.co.il###sp-consent
 sport1.maariv.co.il###sport1-cookie-banner
 brurya.co.il###tera-cookie-consent
+tengift.co.il###tgcc
 |dan-marble.co.il###tp-cookie-consent
 |israel-extreme.com###tp-cookie-consent
 |la-bama.co.il###tp-cookie-consent
@@ -17918,6 +17945,7 @@ ballon.co.il###twg-cookie-bar
 |kidstv.co.il###upnext-cookie-notice
 |upnext.co.il###upnext-cookie-notice
 vidms.co.il###vidms-cookie-notice
+yigal-allon-centre.org.il###visuali-cc-wrap
 webify.co.il###wbc-banner
 cal-online.co.il###wc-using-cookies
 |cellfi.co.il###wdcl-banner
@@ -17925,13 +17953,15 @@ cal-online.co.il###wc-using-cookies
 |itech-store.co.il###wdcl-banner
 |mmobile.co.il###wdcl-banner
 elitagallery.com###weactive_cookie_banner
+bemobile.co.il###website-cookie-notice
 s-medic.co.il###website_cookies_bar
 |lubit.co.il###www-cookies-consent-banner
 |talronbatt.co.il###www-cookies-consent-banner
 iroads.co.il##.CookiePolicyDisclaimer
 fattal.co.il##.CookiesApprovalPopup_container__T9DF_
 amot.co.il##.Cookies__StyledSnackbar-sc-1o4gw82-1
-intelligence.org.il##.GDPR_popup
+|elicohen-museum.co.il##.GDPR_popup
+|intelligence.org.il##.GDPR_popup
 lastprice.co.il##.PCConsent
 |shop.sano.co.il##.accept_cookies_wrapper
 |sportsale-online.com##.accept_cookies_wrapper
@@ -17976,6 +18006,7 @@ pazgas.co.il##.cookies-popup-overlay
 |bakerytlv.co.il##.cookies_modal_container
 |landwercafe.co.il##.cookies_modal_container
 pais.co.il##.cookies_sec
+gordoniahotels.com##.cookies_wrapper
 erroca.co.il##.custom-cookie-bar
 |bursteinstore.co.il##.custom-cookie-outer
 |kitchenware.co.il##.custom-cookie-outer
@@ -18047,6 +18078,7 @@ oomame.co.il##.oomame-privacy
 |isuzu-dmax.co.il##.p13-banner
 lightin.co.il##.pcs-short-strip
 super-pharm.co.il##.phcBlockCookiesWrap
+pinkapp.co.il##.pk-consent
 gomobile.co.il##.popup-contents
 colmobil.co.il##.popup-privacy
 |meex.co.il##.popup-privacy-policy
@@ -18070,9 +18102,6 @@ ksp.co.il##.rtl-1075xo6
 |arad-ac.co.il##.sbb-sticky-bar
 |tlvmall.com##.sbb-sticky-bar
 mazda.co.il##.sc-26e57d0b-0.hsLpSr
-|bleeckerbakery.co.il##.sgcc-main-wrapper
-|million-kisot.co.il##.sgcc-main-wrapper
-|podiumil.co.il##.sgcc-main-wrapper
 my.mor.org.il##.shadow-consent-banner
 |jspca.org.il##.site-consent-banner
 |letlive.org.il##.site-consent-banner
@@ -18081,6 +18110,7 @@ israelprintcenter.co.il##.sux-cb-backdrop
 tzilzul.co.il##.tzilzul-cookies
 htrl.co.il##.w3d-cb-banner
 mgweb.co.il##.widget_privacy_alert
+thebursa.co.il##.ws-ckn
 sancar.co.il##.xtra-cookie
 zabilo.com##.zbcc
 dominos.co.il##[class^="CloseableDisclaimer_"]
@@ -18093,13 +18123,16 @@ mymusach.co.il##div[aria-label="הגדרות עוגיות"]
 |hamal.co.il##div[aria-label="הודעה על שימוש בעוגיות"]
 |iwp.co.il##div[aria-label="הודעה על שימוש בעוגיות"]
 |walla.co.il##div[aria-label="הודעה על שימוש בעוגיות"]
+caro.co.il##div[aria-label="הודעת עוגיות"]
 tzalul-water.co.il##div[aria-label="הודעת פרטיות באתר צלול"]
 kamazeole.co.il##div[aria-label="הודעת שימוש בקבצי Cookie"]
 aluf-delivery.com##div[aria-label="הסכמה לקוקיז"]
 |morfix.co.il##div[aria-label="הסכמה לשימוש בעוגיות"]
 |on-the-way-two.vercel.app##div[aria-label="הסכמה לשימוש בעוגיות"]
+|vintory.co.il##div[aria-label="הסכמה לשימוש בעוגיות"]
 zig-zag.co.il##div[aria-label="הצהרת cookies"]
 foodiepedia.co.il##div[aria-label="עוגיות"]
+truescontrol.org##div[aria-labelledby="cookie-banner-text"]
 nokdimapp.co.il##div[aria-labelledby="cookie-consent-title"]
 mispar1.co.il##div[aria-labelledby="cookie-title"]
 azrielimalls.co.il##div[class$="_cookies-banner"]
@@ -18130,6 +18163,7 @@ dutyfree.co.il##div[class^="cookieRestriction-module__root-"]
 |freedio.co.il##div[class^="cookiesPopup"]
 |grillmaster.co.il##div[class^="cookiesPopup"]
 |hacontainer.co.il##div[class^="cookiesPopup"]
+|home360.co.il##div[class^="cookiesPopup"]
 |hotbuy.co.il##div[class^="cookiesPopup"]
 |iwtools.co.il##div[class^="cookiesPopup"]
 |j-sale.co.il##div[class^="cookiesPopup"]
@@ -18137,18 +18171,21 @@ dutyfree.co.il##div[class^="cookieRestriction-module__root-"]
 |kfar.co.il##div[class^="cookiesPopup"]
 |kilombo.co.il##div[class^="cookiesPopup"]
 |knaani.co.il##div[class^="cookiesPopup"]
+|kolkliatar.co.il##div[class^="cookiesPopup"]
 |ktech.co.il##div[class^="cookiesPopup"]
 |laserline.co.il##div[class^="cookiesPopup"]
 |lcdeal.co.il##div[class^="cookiesPopup"]
 |levhabait.co.il##div[class^="cookiesPopup"]
 |mabudi.co.il##div[class^="cookiesPopup"]
 |mai-art.co.il##div[class^="cookiesPopup"]
+|malysonline.co.il##div[class^="cookiesPopup"]
 |mnmltd.co.il##div[class^="cookiesPopup"]
 |motoline.co.il##div[class^="cookiesPopup"]
 |msport.co.il##div[class^="cookiesPopup"]
 |mugrabi.co.il##div[class^="cookiesPopup"]
 |musicol-shop.co.il##div[class^="cookiesPopup"]
 |musicworld.co.il##div[class^="cookiesPopup"]
+|olamhashalatim.co.il##div[class^="cookiesPopup"]
 |orpc.co.il##div[class^="cookiesPopup"]
 |out-of-the-box.co.il##div[class^="cookiesPopup"]
 |owlmarket.co.il##div[class^="cookiesPopup"]
@@ -18156,6 +18193,7 @@ dutyfree.co.il##div[class^="cookieRestriction-module__root-"]
 |pokito.co.il##div[class^="cookiesPopup"]
 |pro-safety.co.il##div[class^="cookiesPopup"]
 |selaram.co.il##div[class^="cookiesPopup"]
+|skl.co.il##div[class^="cookiesPopup"]
 |speedio.co.il##div[class^="cookiesPopup"]
 |sportcenter.co.il##div[class^="cookiesPopup"]
 |studioland.co.il##div[class^="cookiesPopup"]
@@ -18163,6 +18201,7 @@ dutyfree.co.il##div[class^="cookieRestriction-module__root-"]
 |taflaya.co.il##div[class^="cookiesPopup"]
 |tapro.co.il##div[class^="cookiesPopup"]
 |technoshlomo.co.il##div[class^="cookiesPopup"]
+|thermostar.co.il##div[class^="cookiesPopup"]
 |totalsport.co.il##div[class^="cookiesPopup"]
 |toysandmore.co.il##div[class^="cookiesPopup"]
 |victor-arizot.co.il##div[class^="cookiesPopup"]
